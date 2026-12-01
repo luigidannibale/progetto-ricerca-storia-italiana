@@ -8,11 +8,11 @@ sys.path.insert(0, str(qui / 'strumenti'))
 from indice import genera
 d = Path(tempfile.mkdtemp()); shutil.copy(qui / 'index.html', d)
 (d / 'casi').mkdir(); (d / 'casi-di-studio').mkdir()
-(d / 'casi-di-studio/a.md').write_text('# Prova\n\n<img src=x onerror="window.PWN=1"> [x](javascript:window.PWN=1)\n\nvedi `casi-di-studio/b.md`\n\n| a | b |\n|---|---|\n| ✅ | testo |\n')
+(d / 'casi-di-studio/a.md').write_text('# Prova\n\n## Cronologia\n\n| Data | Evento | Stato |\n|---|---|---|\n| 1974 | primo <img src=x onerror="window.PWN=1"> | ✅ |\n| anni \'80 | secondo | ⚖️ |\n' + ''.join(f'| 1990-0{i} | fitto {i} | ✅ |\n' for i in range(1,10)) + '\n\n<img src=x onerror="window.PWN=1"> [x](javascript:window.PWN=1)\n\nvedi `casi-di-studio/b.md`\n\n| a | b |\n|---|---|\n| ✅ | testo |\n')
 (d / 'casi-di-studio/b.md').write_text('# Seconda\n')
 def caso(s, f, fili=()):
     return dict(sigla=s, titolo=s + ' <img src=x onerror="window.PWN=1">', verificatoIl='2026-12-01',
-                file=[dict(percorso=f, titolo=s, pubblicatoIl='2026-12-01')], tag={'luoghi': ['Milano']}, fili=list(fili))
+                file=[dict(percorso=f, titolo=s, pubblicatoIl='2026-12-01')], tag={'luoghi': ['Milano'], 'persone': ['Comune, X'], 'temi': ['mafia']}, fili=list(fili))
 for c in [caso('DEL', 'casi-di-studio/a.md', [dict(id='f1', a='caso:PRE', certezza='ipotesi', motivo='Motivo di prova', file='casi-di-studio/a.md')]), caso('PRE', 'casi-di-studio/b.md')]:
     (d / f'casi/{c["sigla"]}.json').write_text(json.dumps(c))
 (d / 'indice.json').write_text(json.dumps(genera(d)))
@@ -37,6 +37,16 @@ with sync_playwright() as p:
             print('pannello:', g.inner_text('#pannello').replace('\n', ' | ')[:200])
             g.goto(url + '#archivio-DEL'); g.wait_for_timeout(400); g.click('#lettore a[href^="#file-"]'); g.wait_for_timeout(400)
             print('rimando:', g.inner_text('#lettore')[:20]); print('PWN:', g.evaluate('window.PWN || null'))
+    for w in (1280, 390):
+        g = pagina(w); g.goto(url); g.wait_for_timeout(600)
+        g.screenshot(path=str(qui / f'.superpowers/scrivania-{w}.png'), full_page=True)
+        print('scrivania', w, 'larghezza', g.evaluate('document.querySelector("main").scrollWidth'), '|', g.inner_text('#biglietto').replace('\n', ' ')[:60])
+        g.click('[data-ev="0"]'); print('punto:', g.inner_text('#biglietto').replace('\n', ' ')[:60])
+        g.click('[data-anno="1990"]'); print('anno:', g.locator('#biglietto li').count())
+        g.focus('[data-ev="1"]'); g.keyboard.press('Enter'); print('tastiera:', g.inner_text('#biglietto').replace('\n', ' ')[:40])
+        g.click('#temi a >> nth=0') if g.locator('#temi a').count() else g.click('#nomi a >> nth=0'); g.wait_for_timeout(400)
+        print('nodo:', g.inner_text('#pannello').replace('\n', ' | ')[:80]); print('PWN:', g.evaluate('window.PWN || null'))
+        g.goto(url + '#lavagna-%E0%A4'); g.wait_for_timeout(300)
     (d / 'casi-di-studio/a.md').unlink(); g = pagina(); g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500); print('manca:', g.inner_text('#lettore'))
     for testo in (None, '{', '{"casi":1}'):
         (d / 'indice.json').unlink(missing_ok=True)

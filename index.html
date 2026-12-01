@@ -51,13 +51,30 @@ blockquote{border-left:4px solid var(--cartella);margin:8px 0;padding:2px 12px}p
 .tratto{display:inline-block;width:30px;align-self:center;border-top:3px solid var(--filo)}.tratto.ipotesi{border-top-style:dashed}.tratto.tematico{border-top:1px solid var(--grigio)}
 #pannello{position:absolute;right:10px;bottom:10px;width:min(360px,calc(100% - 20px));max-height:60%;overflow:auto}
 #pannello li{margin-bottom:10px}
-@media(max-width:760px){.archivio{grid-template-columns:1fr}#elenco{max-height:230px;overflow:auto}}
+#scrivania{display:grid;gap:18px;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}#scrivania>section{min-width:0}
+.tempo{grid-column:1/-1}.fascicoli,.mini{grid-column:span 7;color:var(--carta)}.nomi,.temi{grid-column:span 5}.mini,.temi{align-self:stretch}
+.testa{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}#scrivania h2{font-size:24px}
+.fascicoli .cartella{color:var(--inchiostro)}.cartella .timbro{font-size:12px;white-space:nowrap}
+#legendaTempo{margin:0;font-size:14px}.scorri{overflow-x:auto}.scorri svg{display:block;width:100%;min-width:760px}.scorri text{font:15px var(--timbro);fill:var(--inchiostro)}
+.punto{cursor:pointer}.punto circle{stroke-width:2.5}.punto.spento{opacity:.2}.punto .anello{fill:none;stroke:none}.punto.scelto .anello,.punto:focus-visible .anello{stroke:var(--cartella);stroke-width:4}.punto:focus{outline:0}
+.biglietto{border-top:1px dashed #1f2a4466;padding-top:12px;margin-top:8px}.biglietto ul{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto}.biglietto li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;padding:4px 0}
+.marca{font:700 13px var(--timbro);color:var(--foglio);padding:1px 6px;border-radius:2px;white-space:nowrap}
+.lista{list-style:none;margin:0;padding:0}.lista li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;padding:7px 0;border-bottom:1px solid #1f2a4422}.lista li span{display:flex;gap:4px;flex-wrap:wrap}
+details summary{cursor:pointer;padding:6px 0}
+#mini{display:block;border:1px solid #fff3;border-radius:3px;background:radial-gradient(#ffffff14 1px,transparent 1.5px) 0 0/22px 22px;min-height:120px}#mini svg{display:block;width:100%;max-height:340px}#mini p{padding:12px;color:var(--carta)}#mini text{font-family:var(--titoli);fill:var(--inchiostro)}
+@media(max-width:760px){#scrivania>section{grid-column:1/-1}.biglietto li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}#elenco{max-height:230px;overflow:auto}}
 </style></head><body>
-<header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
+<header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#scrivania">Scrivania</a><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
 <details class="avvertenza"><summary>Studio personale: le schede vanno verificate sulle fonti citate. Legenda dei simboli</summary><p>✅ confermato · 🟡 parziale o impreciso · ❓ non verificato · ⚠️ fonti in disaccordo · ❌ smentito · ⚖️ verità giudiziaria · 📰 ricostruzione giornalistica · 💬 giudizio.<br>Fili: <b>accertato</b> è un fatto dichiarato tale dalla scheda; <b>ipotesi</b> non è accertato; <b>tematico</b> è un accostamento, non un rapporto provato.</p></details>
 <p id="avviso" role="status" hidden></p>
 <main>
-<section class="vista" id="archivio"><div class="archivio">
+<section class="vista" id="scrivania">
+<section class="tempo foglio"><div class="testa"><h2>Linea del tempo</h2><label>Caso <select id="filtroCaso"></select></label></div><p id="legendaTempo"></p><div class="scorri" id="linea"></div><div class="biglietto" id="biglietto" aria-live="polite"></div></section>
+<section class="fascicoli"><div class="testa"><h2>Ultimi fascicoli</h2><a href="#archivio">tutto l’archivio</a></div><div class="griglia" id="ultimi"></div></section>
+<section class="nomi foglio"><h2>Nomi che ritornano</h2><div id="nomi"></div></section>
+<section class="mini"><div class="testa"><h2>Lavagna</h2><a href="#lavagna">apri a tutto schermo</a></div><a href="#lavagna" id="mini" aria-label="Apri la lavagna"></a></section>
+<section class="temi foglio"><h2>Temi in comune</h2><div id="temi"></div></section></section>
+<section class="vista" id="archivio" hidden><div class="archivio">
 <div><form class="filtri" id="filtri">
 <input id="cerca" type="search" placeholder="Cerca per nome o sigla" aria-label="Cerca per nome o sigla">
 </form><ul id="elenco"></ul></div>
@@ -157,7 +174,24 @@ function disposizione(g){
   }
   return p;
 }
-return{percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
+const lineaDelTempo=casi=>casi.flatMap(c=>(c.eventi||[]).map(e=>({...e,sigla:c.sigla}))).sort((a,b)=>a.anno-b.anno||ord(String(a.data),String(b.data))||ord(a.sigla,b.sigla));
+function pile(eventi,max=8){
+  const anni=new Map();for(const e of eventi){if(!anni.has(e.anno))anni.set(e.anno,[]);anni.get(e.anno).push(e)}
+  return[...anni].map(([anno,tutti])=>{const n=tutti.length>max?max-1:tutti.length;return{anno,tutti,visibili:tutti.slice(0,n),altri:tutti.length-n}});
+}
+const ultimiCasi=(casi,n=4)=>[...casi].sort((a,b)=>ord(String(b.pubblicatoIl||''),String(a.pubblicatoIl||''))||ord(a.sigla,b.sigla)).slice(0,n);
+function inComune(casi,tag,campi){
+  const elenco=[...casi].sort((a,b)=>ord(a.sigla,b.sigla));
+  const perTitolo=new Map(elenco.flatMap(c=>[c.titolo,...(c.alias||[])].map(t=>[normalizza(t),c.sigla])));
+  const voci=new Map();
+  for(const c of elenco)for(const campo of campi)for(const nome of [...(tag[c.sigla]?.[campo]||[])].sort(ord)){
+    const t=perTitolo.get(normalizza(nome)),id=t?'caso:'+t:'nodo:'+idNodo(TIPI[campo],nome);
+    if(!voci.has(id))voci.set(id,{id,nome,sigle:new Set(t?[t]:[])});
+    voci.get(id).sigle.add(c.sigla);
+  }
+  return[...voci.values()].filter(v=>v.sigle.size>1).map(v=>({...v,sigle:[...v.sigle].sort(ord)})).sort((a,b)=>b.sigle.length-a.sigle.length||per('nome')(a,b));
+}
+return{lineaDelTempo,pile,ultimiCasi,inComune,percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
 })();
 </script>
 <script>
@@ -255,13 +289,87 @@ tela.addEventListener('keydown',e=>{
 $('zpiu').onclick=()=>zoom(1.25);$('zmeno').onclick=()=>zoom(.8);$('inquadra').onclick=inquadra;
 $('comandi').addEventListener('change',()=>{$('pannello').hidden=true;lavagna()});
 if(innerWidth<760)$('comandi').open=false;
+/* scrivania */
+const TINTE=['#1F2A44','#B3261E','#23423A','#8A5A12','#5B3A78','#1F6F8B'];
+let evScelto='',annoAperto=0,portaVista=true;
+const tinta=s=>{if(dati.casi.length>TINTE.length)return TINTE[0];return TINTE[dati.casi.map(c=>c.sigla).sort().indexOf(s)]};
+const marca=s=>`<span class="marca" style="background:${tinta(s)}">${E(s)}</span>`;
+const chiaveEv=e=>[e.sigla,e.percorso,e.data,e.testo].join('|');
+function biglietto(lista){
+  $('biglietto').innerHTML='<ul>'+lista.map(e=>`<li><span>${marca(e.sigla)} ${E(e.data)}</span><span>${E(e.testo)} <small>${E(e.stato)}</small></span><a class="btn" href="${E(L.ancora(e.percorso))}">Apri la scheda</a></li>`).join('')+'</ul>';
+}
+function tempo(){
+  const eventi=L.lineaDelTempo(dati.casi),sel=$('filtroCaso'),scelta=sel.value;
+  sel.innerHTML='<option value="">tutti</option>'+dati.casi.map(c=>`<option value="${E(c.sigla)}">${E(c.sigla)} ${E(c.titolo)}</option>`).join('');sel.value=scelta;
+  if(!eventi.length){$('legendaTempo').textContent='';$('biglietto').innerHTML='';$('linea').innerHTML=`<p>${caricato?'La linea del tempo si riempirà con le cronologie dei casi pubblicati.':'Apro l’archivio…'}</p>`;return}
+  const molti=dati.casi.length>TINTE.length;
+  $('legendaTempo').innerHTML=`${eventi.length} eventi da ${dati.casi.filter(c=>c.eventi?.length).length} casi. ${molti?'':dati.casi.map(c=>marca(c.sigla)).join(' ')} Cerchio vuoto: data approssimata.`;
+  const pile=L.pile(eventi,8),da=Math.floor(eventi[0].anno/10)*10,a=Math.floor(eventi.at(-1).anno/10)*10+10;
+  const W=1160,passo=18,alt=Math.max(...pile.map(p=>p.visibili.length+(p.altri?1:0)))*passo+14,x=n=>24+(n-da)*(W-48)/(a-da);
+  if(!eventi.some(e=>chiaveEv(e)===evScelto)){evScelto=chiaveEv(eventi.at(-1));annoAperto=0}
+  const spento=l=>sel.value&&!l.some(e=>e.sigla===sel.value)?' spento':'';
+  let svg='';
+  for(const p of pile){
+    p.visibili.forEach((e,i)=>{const col=molti&&e.sigla===sel.value?TINTE[1]:tinta(e.sigla),k=chiaveEv(e);
+      svg+=`<g class="punto${spento([e])}${!annoAperto&&k===evScelto?' scelto':''}" data-ev="${eventi.indexOf(e)}" tabindex="0" role="button" aria-label="${E(e.sigla+' '+e.data+': '+e.testo)}" transform="translate(${x(e.anno)} ${alt-14-i*passo})"><title>${E(e.data+' · '+e.sigla)}</title><circle class="anello" r="12"/><circle r="7" fill="${e.circa?'#F7F6F0':col}" stroke="${col}"/></g>`});
+    if(p.altri)svg+=`<g class="punto${spento(p.tutti)}${annoAperto===p.anno?' scelto':''}" data-anno="${p.anno}" tabindex="0" role="button" aria-label="Tutti gli eventi del ${p.anno}" transform="translate(${x(p.anno)} ${alt-14-p.visibili.length*passo})"><circle class="anello" r="12"/><text text-anchor="middle" y="5">+${p.altri}</text></g>`;
+  }
+  svg+=`<line x1="10" x2="${W-10}" y1="${alt}" y2="${alt}" stroke="#1F2A44" stroke-width="2"/>`;
+  for(let n=da;n<=a;n+=10)svg+=`<line x1="${x(n)}" x2="${x(n)}" y1="${alt}" y2="${alt+8}" stroke="#1F2A44" stroke-width="2"/><text x="${x(n)}" y="${alt+28}" text-anchor="middle">${n}</text>`;
+  const vecchio=$('linea').scrollLeft;
+  $('linea').innerHTML=`<svg viewBox="0 0 ${W} ${alt+36}">${svg}</svg>`;
+  $('linea').scrollLeft=vecchio;
+  const scelti=annoAperto?pile.find(p=>p.anno===annoAperto).tutti:eventi.filter(e=>chiaveEv(e)===evScelto).slice(0,1);
+  biglietto(scelti);
+  if(portaVista&&$('linea').clientWidth){portaVista=false;$('linea').scrollLeft=x(scelti[0].anno)/W*$('linea').scrollWidth-$('linea').clientWidth/2}
+}
+function scegliEvento(t){
+  const g=t.closest?.('.punto');if(!g)return;
+  if(g.dataset.anno)annoAperto=Number(g.dataset.anno);else{annoAperto=0;evScelto=chiaveEv(L.lineaDelTempo(dati.casi)[g.dataset.ev])}
+  const fuoco=document.activeElement===g,sel=g.dataset.anno?`[data-anno="${g.dataset.anno}"]`:`[data-ev="${g.dataset.ev}"]`;
+  tempo();if(fuoco)$('linea').querySelector(sel)?.focus();
+}
+$('linea').addEventListener('click',e=>scegliEvento(e.target));
+$('linea').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();scegliEvento(e.target)}});
+$('filtroCaso').addEventListener('change',()=>{
+  const l=L.lineaDelTempo(dati.casi).filter(e=>e.sigla===$('filtroCaso').value);
+  if(l.length){evScelto=chiaveEv(l.at(-1));annoAperto=0;portaVista=true}tempo();
+});
+function comune(id,campi,vuoto){
+  const l=L.inComune(dati.casi,dati.tag,campi);
+  const riga=v=>`<li><a href="#lavagna-${E(encodeURIComponent(v.id))}">${E(v.nome)}</a><span>${v.sigle.map(marca).join('')}</span></li>`;
+  $(id).innerHTML=l.length?`<ul class="lista">${l.slice(0,6).map(riga).join('')}</ul>${l.length>6?`<details><summary>altri ${l.length-6}</summary><ul class="lista">${l.slice(6).map(riga).join('')}</ul></details>`:''}`:`<p>${caricato?vuoto:'Apro l’archivio…'}</p>`;
+}
+function mini(){
+  const g=L.grafo(dati.casi,dati.tag,dati.fili),p=L.disposizione(g),q=Object.values(p),el=$('mini');
+  if(!q.length){el.innerHTML=`<p>${caricato?'La lavagna si riempirà con i casi pubblicati.':'Apro l’archivio…'}</p>`;return}
+  const xs=q.map(v=>v.x),ys=q.map(v=>v.y),a=Math.min(...xs)-125,b=Math.min(...ys)-45,nomi=g.nodi.length<=12;
+  el.innerHTML=`<svg viewBox="${a} ${b} ${Math.max(...xs)+125-a} ${Math.max(...ys)+45-b}" aria-hidden="true">`
+  +g.archi.map(r=>`<line x1="${p[r.da].x}" y1="${p[r.da].y}" x2="${p[r.a].x}" y2="${p[r.a].y}" stroke="${r.certezza==='tematico'?'#c9ccc8':'#ff5a4d'}" stroke-width="${r.certezza==='tematico'?2:5}"${r.certezza==='ipotesi'?' stroke-dasharray="9 8"':''}/>`).join('')
+  +g.nodi.map(n=>{const v=p[n.id],caso=n.tipo==='caso',w=caso?150:176,h=caso?60:40;return `<rect x="${v.x-w/2}" y="${v.y-h/2}" width="${w}" height="${h}" rx="3" fill="${caso?'#C9A66B':'#E8E6DC'}"/>${caso||nomi?`<text x="${v.x}" y="${v.y+(caso?9:6)}" text-anchor="middle" font-size="${caso?28:18}">${E(caso?n.sigla:corto(n.nome,22))}</text>`:''}`}).join('')+'</svg>';
+}
+function scrivania(){
+  tempo();
+  $('ultimi').innerHTML=L.ultimiCasi(dati.casi,4).map(c=>`<a class="cartella" href="#archivio-${E(c.sigla)}">${marca(c.sigla)}<h3>${E(c.titolo)}</h3><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></a>`).join('')||`<p class="vuoto">${caricato?'Nessun caso pubblicato.':'Apro l’archivio…'}</p>`;
+  comune('nomi',['persone','organizzazioni'],'Compariranno quando due casi condividono un nome.');
+  comune('temi',['temi'],'Compariranno quando due casi condividono un tema.');
+  mini();
+}
+function vaiAlNodo(id){
+  const tipo=id.startsWith('nodo:')?id.slice(5).split('.')[0]:'';
+  if(tipo&&$('t-'+tipo))$('t-'+tipo).checked=true;
+  lavagna();const n=vistaG.nodi.find(n=>n.id===id);if(!n||!tela.clientWidth)return;
+  vista.k=1;vista.x=tela.clientWidth/2-pos[id].x;vista.y=tela.clientHeight/2-pos[id].y;muovi();
+  pannello(n.nome,vistaG.archi.filter(r=>r.da===id||r.a===id),n.sigla);
+}
 function disegna(){
-  const v=location.hash.slice(1),base=v==='lavagna'?'lavagna':'archivio';
+  const v=location.hash.slice(1),base=/^lavagna(-|$)/.test(v)?'lavagna':/^(archivio|file-)/.test(v)?'archivio':'scrivania';
   if(v.startsWith('archivio-'))sigla=v.slice(9);
   if(v.startsWith('file-')){const p=decodeURIComponent(v.slice(5)).replace(/~/g,'/'),c=dati.casi.find(c=>c.sigla===sigla&&c.file.some(f=>f.percorso===p))||casoDi(p);if(c){sigla=c.sigla;percorso=p}}
-  for(const n of ['archivio','lavagna'])$(n).hidden=n!==base;
+  for(const n of ['scrivania','archivio','lavagna'])$(n).hidden=n!==base;
   document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+base?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  if(base==='archivio'){elenco();fascicolo()}else{lavagna();$('pannello').hidden=true}
+  if(base==='scrivania')scrivania();else if(base==='archivio'){elenco();fascicolo()}
+  else{$('pannello').hidden=true;if(v.startsWith('lavagna-')&&caricato){let id='';try{id=decodeURIComponent(v.slice(8))}catch{}vaiAlNodo(id)}else lavagna()}
 }
 addEventListener('hashchange',disegna);disegna();
 (async()=>{

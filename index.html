@@ -176,7 +176,7 @@ function fascicolo(){
   if(!c){el.innerHTML=`<p class="vuoto">${caricato?'Scegli un caso dall’elenco.':'Apro l’archivio…'}</p>`;$('lettore').hidden=true;letto='';return}
   const f=copie(sigla);
   if(!f.some(x=>x.percorso===percorso))percorso=f[0]?.percorso||'';
-  el.innerHTML=`<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></div><h2>${E(c.titolo)}</h2><p>${E(c.periodo||'')}${c.pubblicatoIl?` · pubblicato il ${E(c.pubblicatoIl)}`:''}</p>
+  el.innerHTML=`<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></div><h2>${E(c.titolo)}</h2><p>${[c.periodo,c.pubblicatoIl&&`pubblicato il ${c.pubblicatoIl}`].filter(Boolean).map(E).join(' · ')}</p>
   <h3>File (${f.length})</h3><div class="riga">${f.map(x=>`<button data-file="${E(x.percorso)}"${x.percorso===percorso?' aria-current="true"':''} title="${E(x.percorso)}">${E(x.titolo||x.percorso.split('/').pop())}<br><small>pubblicato ${E(x.pubblicatoIl||'')}</small></button>`).join('')}</div></div>`;
   leggi(f.find(x=>x.percorso===percorso));
 }

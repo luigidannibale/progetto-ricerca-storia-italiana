@@ -1,0 +1,74 @@
+{
+ "sigla": "PRE",
+ "titolo": "Previti, Cesare",
+ "alias": [],
+ "periodo": "1934–",
+ "pubblicatoIl": "2026-12-01",
+ "verificatoIl": "2026-11-11",
+ "file": [
+  {
+   "percorso": "casi-di-studio/persone/previti-cesare.md",
+   "titolo": "Previti, Cesare — scheda-persona",
+   "pubblicatoIl": "2026-12-01"
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Previti, Cesare",
+   "Berlusconi, Silvio",
+   "Metta, Vittorio",
+   "Squillante, Renato",
+   "Pacifico, Attilio",
+   "Acampora, Giovanni",
+   "Rovelli, Nino",
+   "Casati Stampa, Anna Maria",
+   "Ariosto, Stefania",
+   "Boccassini, Ilda"
+  ],
+  "organizzazioni": [
+   "Forza Italia",
+   "MSI",
+   "Fininvest",
+   "IMI",
+   "SIR",
+   "SME",
+   "CIR",
+   "Mondadori",
+   "Ministero della Difesa",
+   "Camera (Giunta per le elezioni)",
+   "Tribunale e Corte d'Appello di Milano",
+   "Cassazione",
+   "Consiglio nazionale forense"
+  ],
+  "luoghi": [
+   "Roma",
+   "Milano",
+   "Arcore",
+   "Roma (Rebibbia)"
+  ],
+  "temi": [
+   "giustizia",
+   "corruzione giudiziaria",
+   "prescrizione",
+   "leggi ad personam",
+   "politica"
+  ],
+  "eventi": []
+ },
+ "fili": [
+  {
+   "id": "PRE-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Previti ministro della Difesa nel governo Berlusconi I (✅ Senato) e avvocato nell'acquisto della villa di Arcore (✅)",
+   "file": "casi-di-studio/persone/previti-cesare.md"
+  },
+  {
+   "id": "PRE-IMS",
+   "a": "caso:IMS",
+   "certezza": "accertato",
+   "motivo": "IMI-SIR: condanna definitiva di Previti a 6 anni (Cass. 4/5/2006). SME: condanna in primo grado, poi prescrizione (2007)",
+   "file": "casi-di-studio/persone/previti-cesare.md"
+  }
+ ]
+}

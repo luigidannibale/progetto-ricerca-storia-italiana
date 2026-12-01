@@ -1,6 +1,120 @@
 {
  "versione": 1,
- "casi": [],
- "tag": {},
+ "casi": [
+  {
+   "sigla": "DEL",
+   "titolo": "Dell'Utri, Marcello",
+   "alias": [],
+   "periodo": "",
+   "pubblicatoIl": "2026-12-01",
+   "verificatoIl": "2026-11-11",
+   "file": [
+    {
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md",
+     "titolo": "Dell'Utri, Marcello — scheda-persona",
+     "pubblicatoIl": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "sigla": "PRE",
+   "titolo": "Previti, Cesare",
+   "alias": [],
+   "periodo": "1934–",
+   "pubblicatoIl": "2026-12-01",
+   "verificatoIl": "2026-11-11",
+   "file": [
+    {
+     "percorso": "casi-di-studio/persone/previti-cesare.md",
+     "titolo": "Previti, Cesare — scheda-persona",
+     "pubblicatoIl": "2026-12-01"
+    }
+   ]
+  }
+ ],
+ "tag": {
+  "DEL": {
+   "persone": [
+    "Dell'Utri, Marcello",
+    "Berlusconi, Silvio",
+    "Mangano, Vittorio",
+    "Bontate, Stefano",
+    "Riina, Salvatore",
+    "Mori, Mario",
+    "Subranni, Antonio",
+    "Mannino, Calogero"
+   ],
+   "organizzazioni": [
+    "Publitalia '80",
+    "Fininvest",
+    "Forza Italia",
+    "PdL",
+    "Cosa Nostra",
+    "ROS dei Carabinieri",
+    "Procura di Palermo",
+    "Cassazione"
+   ],
+   "luoghi": [
+    "Palermo",
+    "Milano",
+    "Arcore",
+    "Torino",
+    "Beirut",
+    "Roma (Rebibbia)"
+   ],
+   "temi": [
+    "mafia",
+    "concorso esterno",
+    "politica",
+    "partito-azienda",
+    "giustizia",
+    "trattativa Stato-mafia"
+   ],
+   "eventi": []
+  },
+  "PRE": {
+   "persone": [
+    "Previti, Cesare",
+    "Berlusconi, Silvio",
+    "Metta, Vittorio",
+    "Squillante, Renato",
+    "Pacifico, Attilio",
+    "Acampora, Giovanni",
+    "Rovelli, Nino",
+    "Casati Stampa, Anna Maria",
+    "Ariosto, Stefania",
+    "Boccassini, Ilda"
+   ],
+   "organizzazioni": [
+    "Forza Italia",
+    "MSI",
+    "Fininvest",
+    "IMI",
+    "SIR",
+    "SME",
+    "CIR",
+    "Mondadori",
+    "Ministero della Difesa",
+    "Camera (Giunta per le elezioni)",
+    "Tribunale e Corte d'Appello di Milano",
+    "Cassazione",
+    "Consiglio nazionale forense"
+   ],
+   "luoghi": [
+    "Roma",
+    "Milano",
+    "Arcore",
+    "Roma (Rebibbia)"
+   ],
+   "temi": [
+    "giustizia",
+    "corruzione giudiziaria",
+    "prescrizione",
+    "leggi ad personam",
+    "politica"
+   ],
+   "eventi": []
+  }
+ },
  "fili": []
 }

@@ -48,7 +48,7 @@ def eventi(testo: str):
         })
     return trovati, saltate
 
-SEZIONI = {'Profilo', 'Cronologia', 'Processi', 'Fonti', 'Note', 'Bibliografia'}
+SEZIONI = {'Profilo', 'Cronologia', 'Processi', 'Governi', 'Fonti', 'Note', 'Bibliografia'}
 STATI = {'✅', '⚖', '✅ ⚖'}
 VIETATE = re.compile(r'scheda-persona|\bnod[oi]\b|\bmapp[ae]\b|non nasce da un video|non consultat[ao]|versione pubblica'
                      r'|\blegend[ae]\b|stato di lavorazione|visto – da esaminare|esaminato – da approfondire'

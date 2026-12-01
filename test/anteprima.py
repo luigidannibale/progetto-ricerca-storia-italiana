@@ -6,10 +6,11 @@ from playwright.sync_api import sync_playwright
 qui = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(qui / 'strumenti'))
 from indice import genera
-d = Path(tempfile.mkdtemp()); shutil.copy(qui / 'index.html', d)
-(d / 'casi').mkdir(); (d / 'casi-di-studio').mkdir()
-(d / 'casi-di-studio/a.md').write_text('# Prova\n\n## Cronologia\n\n| Data | Evento | Stato |\n|---|---|---|\n| 1974 | primo <img src=x onerror="window.PWN=1"> | ✅ |\n| anni \'80 | secondo | ⚖️ |\n' + ''.join(f'| 1990-0{i} | fitto {i} | ✅ |\n' for i in range(1,10)) + '\n\n<img src=x onerror="window.PWN=1"> [x](javascript:window.PWN=1)\n\nvedi `casi-di-studio/b.md`\n\n| a | b |\n|---|---|\n| ✅ | testo |\n')
-(d / 'casi-di-studio/b.md').write_text('# Seconda\n')
+d = Path(tempfile.mkdtemp()); shutil.copy(qui / 'index.html', d); shutil.copy(qui / 'favicon.svg', d)
+(d / 'casi').mkdir(); (d / 'casi-di-studio').mkdir(); shutil.copy(qui / 'casi/rimandi.json', d / 'casi')
+FONTI = '\n## Fonti\n1. Senato della Repubblica, "Atto", 2001 — https://www.senato.it/x (istituzionale)\n2. Il Post, "Articolo", 2001 — https://www.ilpost.it/x\n3. Corriere della Sera, "Articolo con un titolo molto lungo per provare lo spazio", 2001 — https://www.corriere.it/un/indirizzo/molto/lungo/senza/spazi/per/provare/lo/scorrimento/orizzontale\n'
+(d / 'casi-di-studio/a.md').write_text('# Prova\n\n**Ultima verifica:** 2026-12-01\n\n## Profilo\n- Frase di prova <img src=x onerror="window.PWN=1">. [1]\n- Collegata a [[PRE]] e a [[MOR]]. [2] [3]\n\n## Cronologia\n| Data | Evento | Stato | Fonti |\n|---|---|---|---|\n| 1974 | primo <img src=x onerror="window.PWN=1"> | ✅ | [1] |\n| anni \'80 | secondo | ⚖️ | [2] [3] |\n' + ''.join(f'| 1990-0{i} | fitto {i} | ✅ ⚖️ | [1] |\n' for i in range(1,10)) + '\n## Note\n<img src=x onerror="window.PWN=1"> [x](javascript:window.PWN=1)\n' + FONTI, encoding='utf-8')
+(d / 'casi-di-studio/b.md').write_text('# Seconda\n\n## Profilo\n- Fatto. [1]\n' + FONTI, encoding='utf-8')
 def caso(s, f, fili=()):
     return dict(sigla=s, titolo=s + ' <img src=x onerror="window.PWN=1">', verificatoIl='2026-12-01',
                 file=[dict(percorso=f, titolo=s, pubblicatoIl='2026-12-01')], tag={'luoghi': ['Milano'], 'persone': ['Comune, X'], 'temi': ['mafia']}, fili=list(fili))
@@ -21,7 +22,10 @@ class Muto(SimpleHTTPRequestHandler):
 srv = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Muto, directory=d))
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 url = f'http://127.0.0.1:{srv.server_port}/'
-errori = []
+errori, falliti = [], []
+def verifica(nome, ok):
+    print('ok ' if ok else 'NO ', nome)
+    if not ok: falliti.append(nome)
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome')
     def pagina(w=1280):
@@ -35,8 +39,23 @@ with sync_playwright() as p:
         if w == 1280:
             g.click('[data-arco="0"]', force=True) if False else g.click('[data-nodo="caso:DEL"]')
             print('pannello:', g.inner_text('#pannello').replace('\n', ' | ')[:200])
-            g.goto(url + '#archivio-DEL'); g.wait_for_timeout(400); g.click('#lettore a[href^="#file-"]'); g.wait_for_timeout(400)
-            print('rimando:', g.inner_text('#lettore')[:20]); print('PWN:', g.evaluate('window.PWN || null'))
+        g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500)
+        ic = g.locator('#lettore .icona').first; ic.focus()
+        verifica(f'icone {w}', ic.get_attribute('tabindex') == '0' and ic.get_attribute('title') == ic.get_attribute('aria-label') == 'Confermato da fonti verificate'
+                 and g.evaluate('getComputedStyle(document.activeElement, "::after").content').strip('"') == 'Confermato da fonti verificate'
+                 and g.locator('#lettore .icona[aria-label="Esito giudiziario"]').count() > 0 and 'stato' in g.locator('#lettore td.stato').first.get_attribute('class'))
+        g.screenshot(path=str(qui / f'.superpowers/agenti/A1-scheda-{w}.png'))
+        g.click('#lettore td a[data-fonte="3"]'); g.wait_for_timeout(500)
+        verifica(f'clic [3] {w}', g.evaluate('location.hash') == '#archivio-DEL' and g.evaluate('document.activeElement.id') == 'fonte-3'
+                 and g.locator('#fonte-3').is_visible() and not g.locator('#archivio').is_hidden() and g.evaluate('(r=>r.top>=0&&r.bottom<=innerHeight)(document.getElementById("fonte-3").getBoundingClientRect())'))
+        g.screenshot(path=str(qui / f'.superpowers/agenti/A1-fonte-{w}.png'))
+        verifica(f'non pubblicata {w}', 'Moro, Aldo (non ancora pubblicata)' in g.inner_text('#lettore'))
+        verifica(f'larghezza {w}', g.evaluate('document.documentElement.scrollWidth<=innerWidth && document.querySelector("main").scrollWidth<=document.querySelector("main").clientWidth'))
+        verifica(f'legenda tolta {w}', 'Legenda' not in g.inner_text('body') and g.locator('#comandi').inner_text().count('tematico') >= 2)
+        g.click('#lettore a[href="#archivio-PRE"]'); g.wait_for_timeout(500)
+        verifica(f'pubblicata {w}', g.evaluate('location.hash') == '#archivio-PRE' and 'Seconda' in g.inner_text('#lettore'))
+        verifica(f'favicon {w}', g.evaluate('fetch(document.querySelector("link[rel=icon]").href).then(r=>r.ok)'))
+        verifica(f'PWN {w}', g.evaluate('window.PWN || null') is None)
     for w in (1280, 390):
         g = pagina(w); g.goto(url); g.wait_for_timeout(600)
         g.screenshot(path=str(qui / f'.superpowers/scrivania-{w}.png'), full_page=True)
@@ -47,6 +66,8 @@ with sync_playwright() as p:
         g.click('#temi a >> nth=0') if g.locator('#temi a').count() else g.click('#nomi a >> nth=0'); g.wait_for_timeout(400)
         print('nodo:', g.inner_text('#pannello').replace('\n', ' | ')[:80]); print('PWN:', g.evaluate('window.PWN || null'))
         g.goto(url + '#lavagna-%E0%A4'); g.wait_for_timeout(300)
+    (d / 'casi/rimandi.json').unlink(); g = pagina(); g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500)
+    verifica('senza rimandi.json', 'MOR (non ancora pubblicata)' in g.inner_text('#lettore') and g.inner_text('#lettore a[href="#archivio-PRE"]') == 'PRE')
     (d / 'casi-di-studio/a.md').unlink(); g = pagina(); g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500); print('manca:', g.inner_text('#lettore'))
     for testo in (None, '{', '{"casi":1}'):
         (d / 'indice.json').unlink(missing_ok=True)
@@ -54,3 +75,4 @@ with sync_playwright() as p:
         g = pagina(); g.goto(url); g.wait_for_timeout(500); print('indice', testo, '->', g.inner_text('#avviso'))
     b.close()
 srv.shutdown(); print('errori', errori)
+sys.exit(1 if errori or falliti else 0)

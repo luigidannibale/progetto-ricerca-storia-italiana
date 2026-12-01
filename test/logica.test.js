@@ -34,3 +34,16 @@ test('ultimiCasi',()=>{const l=['A','B','C','D','E'].map((s,i)=>c(s,{pubblicatoI
 test('inComune',()=>{const l=[c('AA',{titolo:'Alfa, Uno'}),c('BB',{titolo:'Beta, Due'}),c('CC')];const t={AA:{persone:['Comune, X','Solo, Y','Beta, Due'],temi:['mafia']},BB:{persone:['Comune, X'],organizzazioni:['IMI'],temi:['mafia']},CC:{persone:['comune, x'],organizzazioni:['IMI']}};
 const n=L.inComune(l,t,['persone','organizzazioni']);assert.deepStrictEqual(J(n.map(x=>[x.nome,x.sigle.join()])),[['Comune, X','AA,BB,CC'],['Beta, Due','AA,BB'],['IMI','BB,CC']]);
 const g=L.grafo(l,t,[],{temi:true});for(const x of n.concat(L.inComune(l,t,['temi'])))assert.ok(g.nodi.some(q=>q.id===x.id),x.id);assert.equal(n[1].id,'caso:BB');assert.equal(L.inComune([c('AA')],t,['temi']).length,0)});
+const R={sigle:new Set(['PRE']),nomi:{PRE:'Previti, Cesare',MOR:'Moro, Aldo'}};
+const SCHEDA='| Data | Evento | Stato | Fonti |\n|---|---|---|---|\n| 1994 | fatto [3] | ✅ ⚖️ | [1] [2] |\n| 1995 | altro | ✅ (Il Giorno) <img src=x onerror=y> | [2] |\n\n- Frase. [1] vedi [[PRE]] e [[MOR]] e [[XYZ]] e [1](https://a.it)\n\n1. non fonte\n\n## Fonti\n1. Senato — https://senato.it (istituzionale)\n2. Il Post — https://ilpost.it';
+test('stato solo icone con descrizione',()=>{const h=L.rendiMarkdown(SCHEDA,new Set(),R);
+assert.ok(h.includes('<th class="stato">'));assert.equal((h.match(/<td class="stato">/g)||[]).length,2);
+assert.ok(h.includes('<span class="icona" tabindex="0" role="img" title="Confermato da fonti verificate" aria-label="Confermato da fonti verificate">✅</span>'));
+assert.ok(h.includes('aria-label="Esito giudiziario">⚖️</span>'));assert.ok(!h.includes('Il Giorno'));assert.ok(!h.includes('<img'))});
+test('rimandi alle fonti',()=>{const h=L.rendiMarkdown(SCHEDA,new Set(),R);
+assert.ok(h.includes('<td><a href="#fonte-1" data-fonte="1">[1]</a> <a href="#fonte-2" data-fonte="2">[2]</a></td>'));assert.ok(h.includes('fatto <a href="#fonte-3" data-fonte="3">[3]</a>'));
+assert.ok(h.includes('<a href="https://a.it" target="_blank" rel="noopener">1</a>'));
+assert.ok(/<li class="l0" value="1" id="fonte-1" tabindex="-1">Senato/.test(h));assert.ok(h.includes('id="fonte-2"'));assert.equal((h.match(/id="fonte-/g)||[]).length,2)});
+test('rimandi ad altri casi',()=>{const h=L.rendiMarkdown(SCHEDA,new Set(),R);
+assert.ok(h.includes('<a href="#archivio-PRE">Previti, Cesare</a>'));assert.ok(h.includes('Moro, Aldo (non ancora pubblicata)'));assert.ok(h.includes('XYZ (non ancora pubblicata)'));
+assert.ok(L.rendiMarkdown('[[PRE]]').includes('PRE (non ancora pubblicata)'));assert.ok(L.rendiMarkdown('[[<b>]] [[PRE]]',null,{sigle:new Set(['PRE']),nomi:{PRE:'<b>x'}}).includes('&lt;b&gt;x</a>'))});

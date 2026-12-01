@@ -3,6 +3,27 @@ from pathlib import Path
 from indice import genera, eventi
 
 F = 'casi-di-studio/persone/a.md'
+VALIDA = '''# Alfa, Uno
+
+**Ultima verifica:** 2026-12-01
+
+## Profilo
+- Nato a Roma nel 1940. [1]
+- Deputato dal 1994, poi senatore. [2] [3]
+
+## Cronologia
+| Data | Evento | Stato | Fonti |
+|---|---|---|---|
+| anni '70 | Primo fatto | ✅ | [1] |
+| 1990-05 | Secondo, vedi [[BB]] | ⚖️ | [2] [3] |
+| 1991 | Terzo | ✅ ⚖️ | [1] |
+
+## Fonti
+1. Senato della Repubblica, "T", 2001-01-01 — https://www.senato.it/x (istituzionale)
+2. Il Post, "T", 2001 — https://www.ilpost.it/x
+3. Corriere della Sera, "T", 2001 — https://corriere.it/x
+'''
+RIMANDI = {'AA': 'Alfa, Uno', 'BB': 'Beta, Due'}
 
 def caso(sigla='AA', **k):
     return {'sigla': sigla, 'titolo': sigla + ', Uno', 'verificatoIl': '2026-12-01',
@@ -13,12 +34,14 @@ def filo(**k):
     return {'id': 'f1', 'a': 'caso:BB', 'certezza': 'ipotesi', 'motivo': 'm', 'file': F, **k}
 
 class Indice(unittest.TestCase):
-    def radice(self, *casi, crea=True):
+    def radice(self, *casi, crea=True, testo=VALIDA, rimandi=RIMANDI):
         d = Path(tempfile.mkdtemp())
         (d / 'casi').mkdir()
+        if rimandi is not None:
+            (d / 'casi/rimandi.json').write_text(json.dumps(rimandi))
         if crea:
             (d / F).parent.mkdir(parents=True)
-            (d / F).write_text('x')
+            (d / F).write_text(testo, encoding='utf-8')
         for i, c in enumerate(casi):
             (d / 'casi' / f'{i}.json').write_text(json.dumps(c))
         return d
@@ -90,13 +113,61 @@ class Eventi(unittest.TestCase):
         self.assertEqual((l, saltate), ([], ['2001 | x']))
 
     def test_nell_indice(self):
-        d = Indice.radice(self, caso())
-        (d / F).write_text(self.MD, encoding='utf-8')
         avvisi = []
-        e = genera(d, avvisi)['casi'][0]['eventi']
-        self.assertEqual([(x['anno'], x['percorso']) for x in e], [(1970, F), (1990, F)])
-        self.assertEqual(len(avvisi), 1)
-        self.assertIn(F, avvisi[0])
+        e = genera(Indice.radice(self, caso()), avvisi)['casi'][0]['eventi']
+        self.assertEqual([(x['anno'], x['stato'], x['percorso']) for x in e], [(1970, '✅', F), (1990, '⚖️', F), (1991, '✅ ⚖️', F)])
+        self.assertEqual(avvisi, [F + ': [[BB]] in attesa (caso non pubblicato)'])
+        avvisi = []
+        genera(Indice.radice(self, caso(), caso('BB')), avvisi)
+        self.assertEqual(avvisi, [])
+
+    def test_quattro_colonne(self):
+        l, _ = eventi('## Cronologia\n| Data | Evento | Stato | Fonti |\n|---|---|---|---|\n| 2001 | x | ⚖️ | [1] |\n')
+        self.assertEqual(l[0]['stato'], '⚖️')
+
+class Controlli(unittest.TestCase):
+    def errore(self, parola, vecchio, nuovo, rimandi=RIMANDI):
+        testo = VALIDA.replace(vecchio, nuovo)
+        self.assertNotEqual(testo, VALIDA)
+        with self.assertRaisesRegex(ValueError, parola):
+            genera(Indice.radice(self, caso(), testo=testo, rimandi=rimandi))
+
+    def test_valida_e_rimandi_json_non_e_un_caso(self):
+        self.assertEqual(len(genera(Indice.radice(self, caso()))['casi']), 1)
+
+    def test_fonti_vuota_o_non_rimandi(self):
+        self.errore('Fonti vuota', "| ✅ | [1] |\n| 1990", "| ✅ |  |\n| 1990")
+        self.errore('solo rimandi', "| ✅ | [1] |\n| 1990", "| ✅ | Senato |\n| 1990")
+
+    def test_profilo(self):
+        self.errore('Profilo senza', 'nel 1940. [1]', 'nel 1940.')
+        self.errore('Profilo senza', 'nel 1940. [1]', 'nel 1940. Poi Milano. [1]')
+
+    def test_rimando_senza_fonte_e_buchi(self):
+        self.errore(r'\[4\]', '[2] [3] |', '[2] [4] |')
+        self.errore('buchi', '3. Corriere', '4. Corriere')
+        self.errore('Fonti', '## Fonti', '## Fonte')
+
+    def test_soglia_b(self):
+        self.errore('soglia', '[2] [3] |', '[2] |')
+        self.errore('soglia', 'https://corriere.it/x', 'https://ilpost.it/y')
+
+    def test_vietati(self):
+        self.errore('Wikipedia', 'https://corriere.it/x', 'https://it.wikipedia.org/x')
+        self.errore('casi-di-studio/', 'Terzo', 'Terzo `casi-di-studio/a.md`')
+        self.errore(r'\[\[ZZ\]\]', 'Terzo', 'Terzo [[ZZ]]')
+        self.errore(r'\[\[BB\]\]', 'Terzo', 'Terzo [[BB]]', rimandi=None)
+        self.errore('vietat', 'Terzo', 'Terzo nodo')
+        self.errore('vietat', 'Terzo', 'scheda-persona')
+        self.errore('sezione', '## Fonti', '## Tag\n- x\n\n## Fonti')
+
+    def test_stato(self):
+        self.errore('Stato', '| ✅ | [1] |\n| 1990', '| ✅ (Il Giorno) | [1] |\n| 1990')
+        self.errore('Stato', '| ✅ | [1] |\n| 1990', '| ok | [1] |\n| 1990')
+
+    def test_rimandi_del_repository(self):
+        r = json.loads((Path(__file__).parent.parent / 'casi/rimandi.json').read_text(encoding='utf-8'))
+        self.assertEqual(sorted(r), sorted('BER AND CRA RIN MMD DEL PRE TRA IMS GEL MOR LIM'.split()))
 
 if __name__ == '__main__':
     unittest.main()

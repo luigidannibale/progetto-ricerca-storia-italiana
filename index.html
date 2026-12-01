@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storia italiana recente — archivio dei casi</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Courier+Prime:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* tema unico: scrivania (panno), faldoni (cartellina), fogli (carta), filo rosso */
+:root{color-scheme:light;--panno:#23423A;--cartella:#C9A66B;--carta:#E8E6DC;--foglio:#F7F6F0;--inchiostro:#1F2A44;--filo:#B3261E;--grigio:#6d6f70;
+--titoli:'Barlow Condensed','Arial Narrow',sans-serif;--testo:'Source Serif 4',Georgia,serif;--timbro:'Courier Prime','Courier New',monospace}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{background:var(--panno);color:var(--inchiostro);font:16px/1.5 var(--testo);display:flex;flex-direction:column}
+h1,h2,h3,h4,h5{font-family:var(--titoli);line-height:1.15;margin:0 0 8px;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button,.btn{cursor:pointer;background:var(--foglio);border:1px solid var(--inchiostro);border-radius:3px;padding:6px 12px}
+:focus-visible{outline:3px solid var(--filo);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;align-items:end;gap:4px 16px;padding:10px 16px 0;color:var(--carta)}
+header h1{font-size:26px;margin:0 auto 6px 0}
+nav{display:flex;gap:4px}nav a{font:700 19px var(--titoli);text-decoration:none;color:var(--carta);padding:6px 16px;border:1px solid var(--cartella);border-bottom:0;border-radius:8px 8px 0 0}
+nav a[aria-current]{background:var(--cartella);color:var(--inchiostro)}
+.avvertenza{margin:0;padding:6px 16px;background:var(--foglio);font-size:14px}
+#avviso{background:var(--filo);color:#fff;padding:8px 16px;margin:0}
+main{flex:1;min-height:0;border-top:5px solid var(--cartella);overflow:auto}
+section.vista{padding:20px 16px;max-width:1200px;margin:auto}[hidden]{display:none!important}
+.vuoto{color:var(--carta);font-size:19px}
+.foglio{background:var(--foglio);padding:16px;border-radius:3px;box-shadow:0 3px 0 #0004}
+.sigla{font:700 14px var(--timbro);border:1px solid;padding:0 5px;white-space:nowrap}
+.timbro{display:inline-block;font:700 13px var(--timbro);color:var(--filo);border:2px solid var(--filo);padding:1px 7px;transform:rotate(-2deg)}
+.timbro.ok{color:var(--panno);border-color:var(--panno)}
+.cartella{position:relative;display:block;width:100%;text-align:left;background:var(--cartella);border:0;border-radius:0 6px 6px 6px;padding:12px;margin-top:14px;text-decoration:none;color:inherit}
+.cartella::before{content:"";position:absolute;left:0;top:-10px;width:70px;height:10px;background:var(--cartella);border-radius:6px 6px 0 0}
+.cartella h3{font-size:22px;margin:6px 0}.cartella p{margin:6px 0}
+.riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.griglia{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+.archivio{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}
+.filtri{display:grid;gap:8px}.filtri input,.filtri select{width:100%;padding:7px;border:0;border-radius:3px;background:var(--foglio)}
+#elenco{list-style:none;padding:0;margin:12px 0}#elenco a{display:flex;gap:8px;padding:8px;color:var(--carta);text-decoration:none;border-bottom:1px solid #fff3}
+#elenco a[aria-current]{background:var(--cartella);color:var(--inchiostro)}
+#fascicolo ul{padding-left:18px}#fascicolo button[aria-current]{background:var(--inchiostro);color:var(--foglio)}
+#lettore{margin-top:16px;overflow-wrap:anywhere;max-width:100%}#lettore p,#lettore li{max-width:72ch}
+.tab{overflow-x:auto}table{border-collapse:collapse;font-size:14px;min-width:100%}td,th{border:1px solid #1f2a4440;padding:5px 8px;text-align:left;vertical-align:top}th{font-family:var(--titoli);font-size:16px}
+blockquote{border-left:4px solid var(--cartella);margin:8px 0;padding:2px 12px}pre{white-space:pre-wrap}li.l1{margin-left:20px}li.l2{margin-left:40px}a{color:inherit}
+#lavagna{position:relative;height:100%}
+#tela{width:100%;height:100%;touch-action:none;cursor:grab;background:var(--panno) radial-gradient(#ffffff14 1px,transparent 1.5px) 0 0/22px 22px;display:block}
+#tela text{font-family:var(--titoli);fill:var(--inchiostro);pointer-events:none}
+.nodo{cursor:pointer}.nodo rect{fill:var(--carta);stroke:#0005}.nodo.caso rect{fill:var(--cartella)}.nodo.spento{opacity:.5}.nodo circle{fill:var(--filo)}
+.nodo:focus-visible rect{stroke:#fff;stroke-width:5}
+.arco line{stroke-linecap:round}.arco .vis{stroke:#c9ccc8;stroke-width:1.4;opacity:.85}
+.arco.accertato .vis{stroke:#ff5a4d;stroke-width:3.5;opacity:1}.arco.ipotesi .vis{stroke:#ff9a8f;stroke-width:2.5;stroke-dasharray:9 8;opacity:1}
+.arco .presa{stroke:transparent;stroke-width:16;cursor:pointer}.arco.scelto .vis{stroke:#fff;opacity:1}
+.comandi{position:absolute;top:10px;left:10px;max-width:min(340px,calc(100% - 20px));font-size:14px}
+.comandi summary{cursor:pointer;font:700 18px var(--titoli)}.comandi label{display:inline-flex;gap:4px;margin:2px 10px 2px 0}
+.tratto{display:inline-block;width:30px;align-self:center;border-top:3px solid var(--filo)}.tratto.ipotesi{border-top-style:dashed}.tratto.tematico{border-top:1px solid var(--grigio)}
+#pannello{position:absolute;right:10px;bottom:10px;width:min(360px,calc(100% - 20px));max-height:60%;overflow:auto}
+#pannello li{margin-bottom:10px}
+@media(max-width:760px){.archivio{grid-template-columns:1fr}#elenco{max-height:230px;overflow:auto}}
+</style></head><body>
+<header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
+<details class="avvertenza"><summary>Studio personale: le schede vanno verificate sulle fonti citate. Legenda dei simboli</summary><p>✅ confermato · 🟡 parziale o impreciso · ❓ non verificato · ⚠️ fonti in disaccordo · ❌ smentito · ⚖️ verità giudiziaria · 📰 ricostruzione giornalistica · 💬 giudizio.<br>Fili: <b>accertato</b> è un fatto dichiarato tale dalla scheda; <b>ipotesi</b> non è accertato; <b>tematico</b> è un accostamento, non un rapporto provato.</p></details>
+<p id="avviso" role="status" hidden></p>
+<main>
+<section class="vista" id="archivio"><div class="archivio">
+<div><form class="filtri" id="filtri">
+<input id="cerca" type="search" placeholder="Cerca per nome o sigla" aria-label="Cerca per nome o sigla">
+</form><ul id="elenco"></ul></div>
+<div><div id="fascicolo"></div><article id="lettore" class="foglio" hidden></article></div></div></section>
+<section id="lavagna" hidden>
+<svg id="tela" tabindex="0" aria-label="Lavagna dei collegamenti. Frecce per spostarsi, più e meno per lo zoom."><g id="mondo"></g></svg>
+<details class="comandi foglio" id="comandi" open><summary>Fili e filtri</summary>
+<div><label><input type="checkbox" id="c-accertato" checked><span class="tratto"></span>accertato</label><label><input type="checkbox" id="c-ipotesi" checked><span class="tratto ipotesi"></span>ipotesi</label><label><input type="checkbox" id="c-tematico" checked><span class="tratto tematico"></span>tematico</label></div>
+<div><label><input type="checkbox" id="t-persona" checked>persone</label><label><input type="checkbox" id="t-organizzazione" checked>organizzazioni</label><label><input type="checkbox" id="t-luogo" checked>luoghi</label><label><input type="checkbox" id="t-evento" checked>eventi</label><label><input type="checkbox" id="t-tema">temi</label></div>
+<div class="riga"><button type="button" id="zpiu" aria-label="Avvicina">+</button><button type="button" id="zmeno" aria-label="Allontana">−</button><button type="button" id="inquadra">Inquadra tutto</button></div>
+<div id="notaLavagna" role="status"></div></details>
+<aside id="pannello" class="foglio" hidden></aside></section>
+</main>
+<script id="logica">
+globalThis.Logica=(()=>{
+const per=k=>(a,b)=>String(a[k]||'').localeCompare(String(b[k]||''));
+const recenti=(a,b)=>String(b.aggiornatoIl||'').localeCompare(String(a.aggiornatoIl||''))||per('sigla')(a,b);
+const gruppi=casi=>{const s=st=>casi.filter(c=>c.stato===st);return{seguiti:casi.filter(c=>c.seguito).sort(recenti).slice(0,3),inCorso:s('Aperto – In corso'),daAprire:s('Da aprire'),archiviati:s('Archiviato – Tracciato'),daPubblicare:casi.filter(c=>c.pubblicazione==='Da pubblicare')}};
+const riprendi=casi=>gruppi(casi).seguiti[0]||null;
+const messaggioChat=c=>`Lavoriamo sul caso ${c.sigla} — ${c.titolo}.\nSchede nel progetto: ${c.schede||'nessuna'}\nProssima azione: ${c.prossimaAzione||'da definire'}\nA fine lavoro allinea il foglio e la dashboard.`;
+const timbro=(c,haCopia)=>c.pubblicazione==='Pubblicato'?'pubblicato':c.pubblicazione==='Da pubblicare'&&haCopia?'non aggiornato':null;
+const normalizza=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+const idNodo=(tipo,nome)=>tipo+'.'+(normalizza(nome).replace(/ /g,'-').replace(/[^a-z0-9-]/g,c=>'~'+c.codePointAt(0)).slice(0,150));
+const filtraCasi=(casi,{testo,stato,pubblicazione}={})=>{const q=normalizza(testo);return casi.filter(c=>(!q||normalizza(c.sigla+' '+c.titolo).includes(q))&&(!stato||c.stato===stato)&&(!pubblicazione||c.pubblicazione===pubblicazione))};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`;
+const percorsoValido=p=>/^casi-di-studio\/[^?#:\\]+\.md$/.test(p)&&!String(p).split('/').includes('..');
+const ancora=p=>'#file-'+p.replace(/\//g,'~');
+const stile=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*([^\s*](?:[^*]*[^\s*])?)\*/g,'<em>$1</em>');
+function inline(s,pubblicati){
+  const re=/`([^`]+)`|\[([^\]]+)\]\((https:\/\/(?:[^\s()]|\([^\s()]*\))+)\)|(https:\/\/[^\s<>"`|]+)/g;
+  let out='',i=0,m;
+  while((m=re.exec(s))){
+    out+=stile(s.slice(i,m.index));i=re.lastIndex;
+    if(m[1]!=null)out+=pubblicati?.has(m[1])&&percorsoValido(m[1])?`<a href="${esc(ancora(m[1]))}"><code>${esc(m[1])}</code></a>`:'<code>'+esc(m[1])+'</code>';
+    else if(m[2]!=null)out+=link(m[3],stile(m[2]));
+    else{let u=m[4].replace(/[.,;:!?*]+$/,'');while(u.endsWith(')')&&u.split(')').length>u.split('(').length)u=u.slice(0,-1);out+=link(u,esc(u));i=m.index+u.length;re.lastIndex=i}
+  }
+  return out+stile(s.slice(i));
+}
+const celle=r=>r.trim().replace(/^\|/,'').replace(/(?<!\\)\|$/,'').split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,'|'));
+function rendiMarkdown(testo,pubblicati){
+  const riga=s=>inline(s,pubblicati);
+  const r=String(testo).replace(/\r/g,'').split('\n'),o=[];let i=0;
+  const speciale=l=>/^(#{1,6}\s|\s*([-*]|\d+\.)\s|>|\||```|---+\s*$)/.test(l);
+  while(i<r.length){
+    const l=r[i];let m;
+    if(!l.trim()){i++;continue}
+    if(l.startsWith('```')){const b=[];for(i++;i<r.length&&!r[i].startsWith('```');i++)b.push(r[i]);i++;o.push('<pre>'+esc(b.join('\n'))+'</pre>')}
+    else if((m=l.match(/^(#{1,6})\s+(.*)/))){const n=Math.min(m[1].length+1,5);o.push(`<h${n}>${riga(m[2])}</h${n}>`);i++}
+    else if(/^---+\s*$/.test(l)){o.push('<hr>');i++}
+    else if(l.startsWith('|')&&/^\|[\s:|-]+$/.test(r[i+1]||'')){const h=celle(l);let t='<div class="tab"><table><tr>'+h.map(c=>'<th>'+riga(c)+'</th>').join('')+'</tr>';for(i+=2;i<r.length&&r[i].startsWith('|');i++)t+='<tr>'+celle(r[i]).map(c=>'<td>'+riga(c)+'</td>').join('')+'</tr>';o.push(t+'</table></div>')}
+    else if(l.startsWith('>')){const b=[];for(;i<r.length&&r[i].startsWith('>');i++)b.push(riga(r[i].replace(/^>\s?/,'')));o.push('<blockquote>'+b.join('<br>')+'</blockquote>')}
+    else if(/^\s*([-*]|\d+\.)\s/.test(l)){const ord=/^\s*\d/.test(l),b=[];for(;i<r.length&&(m=r[i].match(/^(\s*)([-*]|(\d+)\.)\s+(.*)/));i++)b.push(`<li class="l${Math.min(m[1].length>>1,2)}"${m[3]?` value="${m[3]}"`:''}>${riga(m[4])}</li>`);o.push(ord?`<ol>${b.join('')}</ol>`:`<ul>${b.join('')}</ul>`)}
+    else{const b=[riga(l)];for(i++;i<r.length&&r[i].trim()&&!speciale(r[i]);i++)b.push(riga(r[i]));o.push('<p>'+b.join('<br>')+'</p>')}
+  }
+  return o.join('\n');
+}
+const TIPI={persone:'persona',organizzazioni:'organizzazione',luoghi:'luogo',eventi:'evento',temi:'tema'};
+const ord=(a,b)=>a<b?-1:a>b?1:0;
+function grafo(casi,tag,fili,{temi=false}={}){
+  const elenco=[...casi].sort((a,b)=>ord(a.sigla,b.sigla));
+  const perTitolo=new Map(elenco.flatMap(c=>[c.titolo,...(c.alias||[])].map(t=>[normalizza(t),c.sigla])));
+  const nodi=new Map(elenco.map(c=>['caso:'+c.sigla,{id:'caso:'+c.sigla,tipo:'caso',nome:c.titolo,sigla:c.sigla,stato:c.stato}]));
+  const altri=new Map(),archi=new Map();
+  for(const c of elenco)for(const [campo,tipo] of Object.entries(TIPI))for(const nome of [...(tag[c.sigla]?.[campo]||[])].sort(ord)){
+    const t=perTitolo.get(normalizza(nome));
+    if(t){if(t!==c.sigla){const k=[c.sigla,t].sort().join('~');if(!archi.has(k))archi.set(k,{id:'tag:'+k,da:'caso:'+c.sigla,a:'caso:'+t,certezza:'tematico',motivo:`${nome} compare nei tag di ${c.sigla}`,origine:'scheda',file:null})}continue}
+    const id='nodo:'+idNodo(tipo,nome);
+    if(!altri.has(id))altri.set(id,{id,tipo,nome,casi:new Set()});
+    altri.get(id).casi.add(c.sigla);
+  }
+  const usati=new Set(),validi=[];let scartati=0;
+  const esiste=x=>nodi.has(x)||altri.has(x);
+  for(const f of [...fili].sort((a,b)=>ord(String(a.id),String(b.id)))){
+    if(!esiste(f.da)||!esiste(f.a)){scartati++;continue}
+    usati.add(f.da).add(f.a);
+    validi.push({...f,certezza:['accertato','ipotesi','tematico'].includes(f.certezza)?f.certezza:'ipotesi'});
+  }
+  for(const n of [...altri.values()].sort((a,b)=>ord(a.id,b.id))){
+    if((n.casi.size<2&&!usati.has(n.id))||(n.tipo==='tema'&&!temi))continue;
+    nodi.set(n.id,{...n,casi:[...n.casi]});
+    for(const s of n.casi)archi.set(s+'~'+n.id,{id:'tag:'+s+'~'+n.id,da:'caso:'+s,a:n.id,certezza:'tematico',motivo:'compare in',origine:'scheda',file:null});
+  }
+  return{nodi:[...nodi.values()],archi:[...archi.values(),...validi].filter(a=>nodi.has(a.da)&&nodi.has(a.a)),scartati};
+}
+const impronta=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.codePointAt(0),16777619);return h>>>0};
+function disposizione(g){
+  const p={},posti=[];
+  g.nodi.filter(n=>n.tipo==='caso').sort((a,b)=>ord(a.id,b.id)).forEach((n,i)=>{const r=330*Math.sqrt(i+.4),t=i*2.39996;posti.push(p[n.id]={x:Math.round(r*Math.cos(t)*1.25),y:Math.round(r*Math.sin(t))})});
+  for(const n of g.nodi.filter(n=>n.tipo!=='caso').sort((a,b)=>ord(a.id,b.id))){
+    const vicini=(n.casi||[]).map(s=>p['caso:'+s]).filter(Boolean);
+    const cx=vicini.reduce((s,v)=>s+v.x,0)/(vicini.length||1),cy=vicini.reduce((s,v)=>s+v.y,0)/(vicini.length||1);
+    let t=impronta(n.id)%628/100,r=vicini.length>1?0:170,x,y,k=0;
+    do{x=cx+r*Math.cos(t);y=cy+r*Math.sin(t);t+=2.39996;r+=14}while(k++<600&&posti.some(q=>Math.abs(q.x-x)<190&&Math.abs(q.y-y)<80));
+    posti.push(p[n.id]={x:Math.round(x),y:Math.round(y)});
+  }
+  return p;
+}
+return{percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
+})();
+</script>
+<script>
+const L=globalThis.Logica,E=L.esc,$=id=>document.getElementById(id);
+const dati={casi:[],tag:{},fili:[]};
+let sigla='',percorso='',letto='',vistaG=null,daInquadrare=true,caricato=false;
+function avvisa(t){$('avviso').textContent=t;$('avviso').hidden=!t}
+const copie=s=>(dati.casi.find(c=>c.sigla===s)?.file||[]).slice().sort(L.per('percorso'));
+const casoDi=p=>dati.casi.find(c=>(c.file||[]).some(f=>f.percorso===p));
+function elenco(){
+  const l=L.filtraCasi(dati.casi,{testo:$('cerca').value}).sort(L.per('titolo'));
+  $('elenco').innerHTML=l.map(c=>`<li><a href="#archivio-${E(c.sigla)}"${c.sigla===sigla?' aria-current="true"':''}><span class="sigla">${E(c.sigla)}</span>${E(c.titolo)}</a></li>`).join('')||`<li class="vuoto">${dati.casi.length?'Nessun caso corrisponde. Cambia la ricerca.':caricato?'Nessun caso pubblicato.':''}</li>`;
+}
+function fascicolo(){
+  const c=dati.casi.find(c=>c.sigla===sigla),el=$('fascicolo');
+  if(!c){el.innerHTML=`<p class="vuoto">${caricato?'Scegli un caso dall’elenco.':'Apro l’archivio…'}</p>`;$('lettore').hidden=true;letto='';return}
+  const f=copie(sigla);
+  if(!f.some(x=>x.percorso===percorso))percorso=f[0]?.percorso||'';
+  el.innerHTML=`<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></div><h2>${E(c.titolo)}</h2><p>${E(c.periodo||'')}${c.pubblicatoIl?` · pubblicato il ${E(c.pubblicatoIl)}`:''}</p>
+  <h3>File (${f.length})</h3><div class="riga">${f.map(x=>`<button data-file="${E(x.percorso)}"${x.percorso===percorso?' aria-current="true"':''} title="${E(x.percorso)}">${E(x.titolo||x.percorso.split('/').pop())}<br><small>pubblicato ${E(x.pubblicatoIl||'')}</small></button>`).join('')}</div></div>`;
+  leggi(f.find(x=>x.percorso===percorso));
+}
+async function leggi(f){
+  const el=$('lettore');
+  if(!f){el.hidden=true;letto='';return}
+  const chiave=f.percorso;if(chiave===letto)return;letto=chiave;
+  el.hidden=false;el.textContent='Apro il file…';
+  try{
+    if(!L.percorsoValido(f.percorso))throw new Error('percorso non ammesso');
+    const r=await fetch(encodeURI(f.percorso),{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);
+    const t=await r.text();
+    if(letto===chiave)el.innerHTML=L.rendiMarkdown(t,new Set(dati.casi.flatMap(c=>(c.file||[]).map(x=>x.percorso))));
+  }catch(e){if(letto===chiave){letto='';el.textContent=`Non riesco a leggere ${f.percorso} (${e.message}).`}}
+}
+$('fascicolo').addEventListener('click',e=>{const b=e.target.closest('[data-file]');if(b){percorso=b.dataset.file;fascicolo()}});
+$('filtri').addEventListener('input',elenco);$('filtri').addEventListener('submit',e=>e.preventDefault());
+/* lavagna */
+const tela=$('tela'),vista={x:0,y:0,k:1};let pos={},scelto='';
+const muovi=()=>$('mondo').setAttribute('transform',`translate(${vista.x} ${vista.y}) scale(${vista.k})`);
+function zoom(f,x=tela.clientWidth/2,y=tela.clientHeight/2){const k=Math.min(8,Math.max(.03,vista.k*f));vista.x=x-(x-vista.x)*k/vista.k;vista.y=y-(y-vista.y)*k/vista.k;vista.k=k;muovi()}
+function inquadra(){
+  const p=Object.values(pos);if(!p.length||!tela.clientWidth)return false;
+  const xs=p.map(q=>q.x),ys=p.map(q=>q.y),a=Math.min(...xs)-150,b=Math.max(...xs)+150,c=Math.min(...ys)-80,d=Math.max(...ys)+80;
+  vista.k=Math.min(1.4,Math.max(.03,Math.min(tela.clientWidth/(b-a),tela.clientHeight/(d-c))));
+  vista.x=tela.clientWidth/2-vista.k*(a+b)/2;vista.y=tela.clientHeight/2-vista.k*(c+d)/2;muovi();return true;
+}
+const corto=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
+function lavagna(){
+  const g=L.grafo(dati.casi,dati.tag,dati.fili,{temi:$('t-tema').checked});
+  pos=L.disposizione(g);
+  const nodi=g.nodi.filter(n=>n.tipo==='caso'||$('t-'+n.tipo).checked),ok=new Set(nodi.map(n=>n.id));
+  const archi=g.archi.filter(a=>$('c-'+a.certezza).checked&&ok.has(a.da)&&ok.has(a.a)).sort((a,b)=>(a.certezza==='tematico'?0:1)-(b.certezza==='tematico'?0:1));
+  vistaG={nodi,archi};
+  $('mondo').innerHTML=archi.map((a,i)=>{const p=pos[a.da],q=pos[a.a],xy=`x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}"`;return `<g class="arco ${a.certezza}${a.id===scelto?' scelto':''}" data-arco="${i}"><line class="vis" ${xy}/><line class="presa" ${xy}/></g>`}).join('')
+  +nodi.map(n=>{const p=pos[n.id],caso=n.tipo==='caso',w=caso?230:176,h=caso?70:40;return `<g class="nodo${caso?' caso':''}${n.stato==='Da aprire'?' spento':''}" data-nodo="${E(n.id)}" tabindex="0" role="button" aria-label="${E((caso?'Caso ':n.tipo+' ')+n.nome)}" transform="translate(${p.x} ${p.y})"><title>${E(n.nome)}</title><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="3"/><circle cy="${-h/2+3}" r="5"/>${caso?`<text text-anchor="middle" y="-6" font-size="24" font-weight="700">${E(n.sigla)}</text><text text-anchor="middle" y="20" font-size="17">${E(corto(n.nome,28))}</text>`:`<text text-anchor="middle" y="7" font-size="18">${E(corto(n.nome,22))}</text>`}</g>`}).join('');
+  const nota=[];if(!g.nodi.length)nota.push('Nessun caso da mostrare.');else if(!g.archi.length)nota.push('Nessun collegamento tra i casi pubblicati.');
+  if(g.scartati)nota.push(`${g.scartati} fili ignorati perché puntano a elementi inesistenti. Sono da correggere alla fonte.`);
+  $('notaLavagna').textContent=nota.join(' ');
+  if(daInquadrare&&inquadra())daInquadrare=false;
+}
+const nome=id=>vistaG.nodi.find(n=>n.id===id)?.nome||id;
+function voce(a){
+  const f=a.file,c=f&&casoDi(f);
+  return `<li><strong>${E(nome(a.da))}</strong> e <strong>${E(nome(a.a))}</strong><br><span class="timbro${a.certezza==='tematico'?' ok':''}">${a.certezza}</span><br>${E(a.motivo||'Motivo non indicato')}${f?`<br><small>Dalla scheda: ${c?`<a href="#archivio-${E(c.sigla)}" data-apri="${E(f)}">${E(f)}</a>`:E(f)}</small>`:''}</li>`;
+}
+function pannello(titolo,archi,caso){
+  const p=$('pannello');p.hidden=false;
+  p.innerHTML=`<button type="button" data-chiudi>Chiudi</button><h3>${E(titolo)}</h3>${caso?`<p><a href="#archivio-${E(caso)}">Apri il fascicolo</a></p>`:''}<ul>${archi.map(voce).join('')||'<li>Nessun filo visibile con questi filtri.</li>'}</ul>`;
+}
+function scegli(t){
+  const n=t.closest?.('[data-nodo]'),a=t.closest?.('[data-arco]');
+  if(a){const x=vistaG.archi[a.dataset.arco];scelto=x.id;pannello('Filo',[x])}
+  else if(n){const x=vistaG.nodi.find(q=>q.id===n.dataset.nodo);scelto='';pannello(x.nome,vistaG.archi.filter(r=>r.da===x.id||r.a===x.id),x.sigla)}
+  else return;
+  document.querySelectorAll('.arco').forEach(g=>g.classList.toggle('scelto',vistaG.archi[g.dataset.arco].id===scelto));
+}
+$('pannello').addEventListener('click',e=>{if(e.target.closest('[data-chiudi]'))$('pannello').hidden=true;const l=e.target.closest('[data-apri]');if(l)percorso=l.dataset.apri});
+const dita=new Map();let mosso=0,premuto=null;
+tela.addEventListener('pointerdown',e=>{dita.set(e.pointerId,[e.clientX,e.clientY]);if(dita.size===1){mosso=0;premuto=e.target}else mosso=99});
+tela.addEventListener('pointermove',e=>{
+  const p=dita.get(e.pointerId);if(!p)return;
+  const prima=[...dita.values()].map(v=>[...v]),q=[e.clientX,e.clientY];mosso+=Math.abs(q[0]-p[0])+Math.abs(q[1]-p[1]);dita.set(e.pointerId,q);
+  if(mosso>5&&!tela.hasPointerCapture(e.pointerId))tela.setPointerCapture(e.pointerId);
+  if(dita.size===1){vista.x+=q[0]-p[0];vista.y+=q[1]-p[1];muovi()}
+  else if(dita.size===2){const d=v=>Math.hypot(v[0][0]-v[1][0],v[0][1]-v[1][1]),m=v=>[(v[0][0]+v[1][0])/2,(v[0][1]+v[1][1])/2],ora=[...dita.values()],r=tela.getBoundingClientRect(),a=m(prima),b=m(ora);vista.x+=b[0]-a[0];vista.y+=b[1]-a[1];if(d(prima))zoom(d(ora)/d(prima),b[0]-r.left,b[1]-r.top)}
+});
+const su=e=>{if(!dita.delete(e.pointerId))return;if(e.type==='pointerup'&&mosso<=5&&premuto)scegli(premuto)};
+addEventListener('pointerup',su);addEventListener('pointercancel',su);
+tela.addEventListener('wheel',e=>{e.preventDefault();const r=tela.getBoundingClientRect();zoom(Math.exp(-e.deltaY*(e.deltaMode?.05:.0015)),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+tela.addEventListener('keydown',e=>{
+  const s={ArrowLeft:[60,0],ArrowRight:[-60,0],ArrowUp:[0,60],ArrowDown:[0,-60]}[e.key];
+  if(s){vista.x+=s[0];vista.y+=s[1];muovi()}else if(e.key==='+'||e.key==='=')zoom(1.25);else if(e.key==='-')zoom(.8);else if(e.key==='Enter'||e.key===' ')scegli(e.target);else return;
+  e.preventDefault();
+});
+$('zpiu').onclick=()=>zoom(1.25);$('zmeno').onclick=()=>zoom(.8);$('inquadra').onclick=inquadra;
+$('comandi').addEventListener('change',()=>{$('pannello').hidden=true;lavagna()});
+if(innerWidth<760)$('comandi').open=false;
+function disegna(){
+  const v=location.hash.slice(1),base=v==='lavagna'?'lavagna':'archivio';
+  if(v.startsWith('archivio-'))sigla=v.slice(9);
+  if(v.startsWith('file-')){const p=decodeURIComponent(v.slice(5)).replace(/~/g,'/'),c=dati.casi.find(c=>c.sigla===sigla&&c.file.some(f=>f.percorso===p))||casoDi(p);if(c){sigla=c.sigla;percorso=p}}
+  for(const n of ['archivio','lavagna'])$(n).hidden=n!==base;
+  document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+base?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(base==='archivio'){elenco();fascicolo()}else{lavagna();$('pannello').hidden=true}
+}
+addEventListener('hashchange',disegna);disegna();
+(async()=>{
+  try{
+    const r=await fetch('indice.json',{cache:'no-cache'});if(!r.ok)throw new Error('HTTP '+r.status);
+    const d=await r.json();
+    if(!Array.isArray(d.casi)||!Array.isArray(d.fili)||!d.tag)throw new Error('formato non valido');
+    Object.assign(dati,{casi:d.casi,tag:d.tag,fili:d.fili});
+  }catch(e){avvisa(`Non riesco a leggere l’indice dei casi (${e.message}). Ricarica la pagina tra qualche minuto.`)}
+  caricato=true;disegna();
+})();
+</script></body></html>

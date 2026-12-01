@@ -4,11 +4,11 @@
  "alias": [],
  "periodo": "",
  "pubblicatoIl": "2026-12-01",
- "verificatoIl": "2026-11-11",
+ "verificatoIl": "2026-12-01",
  "file": [
   {
    "percorso": "casi-di-studio/persone/dell-utri-marcello.md",
-   "titolo": "Dell'Utri, Marcello — scheda-persona",
+   "titolo": "Dell'Utri, Marcello",
    "pubblicatoIl": "2026-12-01"
   }
  ],
@@ -18,10 +18,7 @@
    "Berlusconi, Silvio",
    "Mangano, Vittorio",
    "Bontate, Stefano",
-   "Riina, Salvatore",
-   "Mori, Mario",
-   "Subranni, Antonio",
-   "Mannino, Calogero"
+   "Graviano, Giuseppe"
   ],
   "organizzazioni": [
    "Publitalia '80",
@@ -29,41 +26,48 @@
    "Forza Italia",
    "PdL",
    "Cosa Nostra",
-   "ROS dei Carabinieri",
-   "Procura di Palermo",
-   "Cassazione"
+   "Cassazione",
+   "Corte d'appello di Palermo",
+   "Tribunale di Firenze",
+   "Camera dei deputati",
+   "Senato della Repubblica",
+   "Parlamento europeo"
   ],
   "luoghi": [
    "Palermo",
    "Milano",
    "Arcore",
-   "Torino",
    "Beirut",
-   "Roma (Rebibbia)"
+   "Parma",
+   "Roma",
+   "Firenze"
   ],
   "temi": [
    "mafia",
    "concorso esterno",
    "politica",
-   "partito-azienda",
    "giustizia",
-   "trattativa Stato-mafia"
+   "trattativa Stato-mafia",
+   "stragi"
   ],
-  "eventi": []
+  "eventi": [
+   "trattativa Stato-mafia",
+   "stragi del 1993"
+  ]
  },
  "fili": [
   {
    "id": "DEL-BER",
    "a": "caso:BER",
    "certezza": "accertato",
-   "motivo": "Sentenza definitiva (Cass. 28225/2014): Dell'Utri mediatore del patto del 1974 tra Berlusconi e Cosa Nostra; condanna per i fatti fino al 1992",
+   "motivo": "Sentenza definitiva (Cass. sez. I, n. 28225/2014): Dell'Utri mediò un accordo di protezione tra Cosa Nostra e Berlusconi risalente al 1974; condanna per i fatti fino al 1992",
    "file": "casi-di-studio/persone/dell-utri-marcello.md"
   },
   {
    "id": "DEL-TRA",
    "a": "caso:TRA",
    "certezza": "accertato",
-   "motivo": "Dell'Utri imputato nel processo Trattativa Stato-mafia: assolto in via definitiva (Cass. 27/4/2023)",
+   "motivo": "Dell'Utri imputato nel processo Trattativa Stato-mafia: assolto in via definitiva (Cass. sez. VI, 2023-04-27)",
    "file": "casi-di-studio/persone/dell-utri-marcello.md"
   }
  ]

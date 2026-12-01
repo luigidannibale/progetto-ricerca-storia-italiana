@@ -4,11 +4,11 @@
  "alias": [],
  "periodo": "1934–",
  "pubblicatoIl": "2026-12-01",
- "verificatoIl": "2026-11-11",
+ "verificatoIl": "2026-12-01",
  "file": [
   {
    "percorso": "casi-di-studio/persone/previti-cesare.md",
-   "titolo": "Previti, Cesare — scheda-persona",
+   "titolo": "Previti, Cesare",
    "pubblicatoIl": "2026-12-01"
   }
  ],
@@ -16,58 +16,60 @@
   "persone": [
    "Previti, Cesare",
    "Berlusconi, Silvio",
-   "Metta, Vittorio",
-   "Squillante, Renato",
-   "Pacifico, Attilio",
-   "Acampora, Giovanni",
-   "Rovelli, Nino",
    "Casati Stampa, Anna Maria",
-   "Ariosto, Stefania",
-   "Boccassini, Ilda"
+   "Squillante, Renato",
+   "Santori, Angelo"
   ],
   "organizzazioni": [
    "Forza Italia",
-   "MSI",
-   "Fininvest",
+   "Ministero della Difesa",
+   "Camera dei deputati",
+   "Giunta delle elezioni della Camera",
+   "Tribunale di Milano",
+   "Corte d'appello di Milano",
+   "Cassazione",
+   "Tribunale di sorveglianza di Roma",
+   "Corte europea dei diritti dell'uomo",
+   "Consiglio nazionale forense",
    "IMI",
    "SIR",
    "SME",
-   "CIR",
-   "Mondadori",
-   "Ministero della Difesa",
-   "Camera (Giunta per le elezioni)",
-   "Tribunale e Corte d'Appello di Milano",
-   "Cassazione",
-   "Consiglio nazionale forense"
+   "Mondadori"
   ],
   "luoghi": [
+   "Reggio Calabria",
    "Roma",
    "Milano",
    "Arcore",
+   "Perugia",
    "Roma (Rebibbia)"
+  ],
+  "eventi": [
+   "governo Berlusconi I",
+   "IMI-SIR",
+   "Lodo Mondadori",
+   "processo SME"
   ],
   "temi": [
    "giustizia",
    "corruzione giudiziaria",
-   "prescrizione",
-   "leggi ad personam",
-   "politica"
-  ],
-  "eventi": []
+   "politica",
+   "immunità parlamentare"
+  ]
  },
  "fili": [
   {
    "id": "PRE-BER",
    "a": "caso:BER",
    "certezza": "accertato",
-   "motivo": "Previti ministro della Difesa nel governo Berlusconi I (✅ Senato) e avvocato nell'acquisto della villa di Arcore (✅)",
+   "motivo": "Ministro della Difesa nel governo Berlusconi I (Camera, seduta del 16/5/1994); mediatore nella vendita della villa di Arcore a Berlusconi; condanna definitiva per il Lodo Mondadori (2007)",
    "file": "casi-di-studio/persone/previti-cesare.md"
   },
   {
    "id": "PRE-IMS",
    "a": "caso:IMS",
    "certezza": "accertato",
-   "motivo": "IMI-SIR: condanna definitiva di Previti a 6 anni (Cass. 4/5/2006). SME: condanna in primo grado, poi prescrizione (2007)",
+   "motivo": "IMI-SIR: condanna definitiva a 6 anni (Cass. sez. VI, 4/5/2006, n. 33435/2006). SME: condanne di primo grado e appello annullate dalla Cassazione nel novembre 2006 per incompetenza territoriale",
    "file": "casi-di-studio/persone/previti-cesare.md"
   }
  ]

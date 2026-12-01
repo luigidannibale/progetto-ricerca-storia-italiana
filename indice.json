@@ -7,11 +7,11 @@
    "alias": [],
    "periodo": "",
    "pubblicatoIl": "2026-12-01",
-   "verificatoIl": "2026-11-11",
+   "verificatoIl": "2026-12-01",
    "file": [
     {
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md",
-     "titolo": "Dell'Utri, Marcello — scheda-persona",
+     "titolo": "Dell'Utri, Marcello",
      "pubblicatoIl": "2026-12-01"
     }
    ],
@@ -19,80 +19,88 @@
     {
      "anno": 1974,
      "circa": false,
-     "data": "1974",
-     "testo": "Porta Vittorio Mangano ad Arcore; incontro di Milano con Bontate (maggio 1974)",
+     "data": "1974-05",
+     "testo": "Secondo la Corte d'appello di Palermo, nella seconda metà di maggio 1974 si tiene a Milano un incontro tra Berlusconi e il capomafia Stefano Bontate, con Dell'Utri presente",
      "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
-     "anno": 1980,
-     "circa": true,
-     "data": "primi anni '80",
-     "testo": "Entra in Publitalia '80, poi ne diventa amministratore delegato e presidente",
-     "stato": "✅",
+     "anno": 1974,
+     "circa": false,
+     "data": "1974-07-01",
+     "testo": "Secondo la Corte d'appello di Palermo, Vittorio Mangano, scelto su richiesta di Dell'Utri, si trasferisce ad Arcore al servizio di Berlusconi",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 1993,
      "circa": false,
      "data": "1993",
-     "testo": "Lascia la presidenza di Publitalia e fonda Forza Italia con Berlusconi",
-     "stato": "✅ (Il Giorno, QuiFinanza)",
+     "testo": "Lascia la presidenza di Publitalia '80 e fonda Forza Italia con Berlusconi",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 1997,
      "circa": false,
      "data": "1997-11-05",
-     "testo": "A Palermo inizia il processo per concorso esterno in associazione mafiosa",
-     "stato": "✅ (Panorama)",
+     "testo": "A Palermo inizia il processo di primo grado per concorso esterno in associazione mafiosa",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 1999,
+     "circa": false,
+     "data": "1999",
+     "testo": "La Cassazione rende definitiva la pena patteggiata di 2 anni e 3 mesi per false fatturazioni, legate al periodo in cui guidava la concessionaria pubblicitaria del gruppo Fininvest",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2004,
      "circa": false,
      "data": "2004-12-11",
-     "testo": "Primo grado: 9 anni",
-     "stato": "✅ ⚖️",
+     "testo": "Il Tribunale di Palermo lo condanna in primo grado a 9 anni",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2010,
      "circa": false,
      "data": "2010-06-29",
-     "testo": "Appello: 7 anni per i fatti fino al 1992; assolto per quelli successivi (la \"stagione politica\")",
-     "stato": "✅ ⚖️",
+     "testo": "La Corte d'appello di Palermo riduce la pena a 7 anni e lo assolve per le condotte successive al 1992 \"perché il fatto non sussiste\"",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2012,
      "circa": false,
      "data": "2012-03-09",
-     "testo": "Cassazione (sez. V): annulla con rinvio",
-     "stato": "✅ ⚖️ (scheda 02)",
+     "testo": "La Cassazione (sez. V) annulla con rinvio la sentenza d'appello",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2013,
      "circa": false,
      "data": "2013-03-25",
-     "testo": "Appello di rinvio: di nuovo 7 anni; \"mediatore\" tra Berlusconi e Cosa Nostra dal 1974",
-     "stato": "✅ ⚖️",
+     "testo": "La Corte d'appello di Palermo, nel giudizio di rinvio, lo condanna di nuovo a 7 anni",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2014,
      "circa": false,
      "data": "2014-04-12",
-     "testo": "Arrestato a Beirut dopo la fuga all'estero",
-     "stato": "✅ (Il Post)",
+     "testo": "Latitante dal 10 aprile, viene arrestato a Beirut",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2014,
      "circa": false,
      "data": "2014-05-09",
-     "testo": "Cassazione, sez. I, n. 28225/2014: condanna definitiva a 7 anni",
+     "testo": "La Cassazione (sez. I, sentenza n. 28225/2014) rigetta il ricorso: la condanna a 7 anni diventa definitiva",
      "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
@@ -100,56 +108,56 @@
      "anno": 2014,
      "circa": false,
      "data": "2014-06-13",
-     "testo": "Estradato, entra in carcere",
-     "stato": "✅ (L'Espresso 2018)",
+     "testo": "Estradato dal Libano, entra nel carcere di Parma",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2018,
      "circa": false,
      "data": "2018-04-20",
-     "testo": "Processo \"Trattativa\": 12 anni in primo grado",
-     "stato": "✅ ⚖️",
+     "testo": "Processo sulla trattativa Stato-mafia: la Corte d'assise di Palermo lo condanna in primo grado a 12 anni per minaccia a corpo politico dello Stato",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2018,
      "circa": false,
-     "data": "2018-07",
-     "testo": "Il tribunale di sorveglianza di Roma gli concede i domiciliari per motivi di salute (differimento della pena)",
-     "stato": "✅ (FQ)",
-     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
-    },
-    {
-     "anno": 2019,
-     "circa": false,
-     "data": "2019-02",
-     "testo": "Annullate le condanne per bancarotta e frode fiscale per un errore nella richiesta di estradizione",
-     "stato": "✅ (Il Post, 26/2/2019)",
+     "data": "2018-07-06",
+     "testo": "Il Tribunale di sorveglianza di Roma differisce la pena per motivi di salute e gli concede gli arresti domiciliari",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2019,
      "circa": false,
      "data": "2019-12-03",
-     "testo": "Libero: pena scontata",
-     "stato": "✅ (Sky TG24, Blitz)",
+     "testo": "Viene scarcerato: ha finito di scontare la pena per concorso esterno in associazione mafiosa",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2021,
      "circa": false,
      "data": "2021-09-23",
-     "testo": "Trattativa, appello: assolto \"per non aver commesso il fatto\"",
-     "stato": "✅ ⚖️",
+     "testo": "La Corte d'assise d'appello di Palermo lo assolve nel processo sulla trattativa \"per non aver commesso il fatto\"",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     },
     {
      "anno": 2023,
      "circa": false,
      "data": "2023-04-27",
-     "testo": "Trattativa, Cassazione (sez. VI): assoluzione definitiva, con annullamento senza rinvio",
-     "stato": "✅ ⚖️ (AGI, Il Post, LaPresse)",
+     "testo": "La Cassazione (sez. VI) rende definitiva l'assoluzione nel processo sulla trattativa",
+     "stato": "⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2026,
+     "circa": false,
+     "data": "2026-01-15",
+     "testo": "La gip di Firenze Patrizia Martucci archivia l'indagine a suo carico sulle stragi del 1993, nella quale gli si attribuiva di aver spinto Giuseppe Graviano a organizzare gli attentati; il decreto è reso noto il 2026-06-04",
+     "stato": "⚖️",
      "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
     }
    ]
@@ -160,11 +168,11 @@
    "alias": [],
    "periodo": "1934–",
    "pubblicatoIl": "2026-12-01",
-   "verificatoIl": "2026-11-11",
+   "verificatoIl": "2026-12-01",
    "file": [
     {
      "percorso": "casi-di-studio/persone/previti-cesare.md",
-     "titolo": "Previti, Cesare — scheda-persona",
+     "titolo": "Previti, Cesare",
      "pubblicatoIl": "2026-12-01"
     }
    ],
@@ -173,79 +181,127 @@
      "anno": 1970,
      "circa": true,
      "data": "anni '70",
-     "testo": "Avvocato nell'acquisto della villa di Arcore dall'erede Casati Stampa",
+     "testo": "Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi",
      "stato": "✅",
-     "percorso": "casi-di-studio/persone/previti-cesare.md"
-    },
-    {
-     "anno": 1990,
-     "circa": false,
-     "data": "1990–1991",
-     "testo": "Corruzione del giudice Metta per la sentenza Mondadori (circa 400–425 milioni di lire)",
-     "stato": "⚖️",
-     "percorso": "casi-di-studio/persone/previti-cesare.md"
-    },
-    {
-     "anno": 1994,
-     "circa": false,
-     "data": "1994-03-27",
-     "testo": "Eletto senatore (collegio Roma Valmelaina–Prima Porta); presidente del gruppo FI al Senato da aprile a giugno 1994",
-     "stato": "✅ (Senato)",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 1994,
      "circa": false,
      "data": "1994-05-10",
-     "testo": "Ministro della Difesa",
-     "stato": "✅ (Senato)",
+     "testo": "Da senatore, nominato ministro della Difesa nel primo governo Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1996,
+     "circa": false,
+     "data": "1996",
+     "testo": "Passa alla Camera dei deputati",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1997,
+     "circa": false,
+     "data": "1997-12-11",
+     "testo": "Il GIP del Tribunale di Milano emette nei suoi confronti un'ordinanza di custodia cautelare in carcere",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1998,
+     "circa": false,
+     "data": "1998-01-20",
+     "testo": "La Camera nega l'autorizzazione a eseguire la custodia cautelare in carcere (341 voti a favore della proposta di diniego, 248 contrari)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001",
+     "testo": "Rieletto deputato (XIV legislatura) per Forza Italia",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2003,
      "circa": false,
      "data": "2003-04-29",
-     "testo": "Tribunale di Milano (IMI-SIR e Lodo Mondadori riuniti): 11 anni",
-     "stato": "✅ ⚖️ (CEDU, L'Unità)",
+     "testo": "Tribunale di Milano, processo riunito IMI-SIR e Lodo Mondadori: condannato a 11 anni",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2003,
      "circa": false,
-     "data": "2003-11-22",
-     "testo": "Processo SME-Ariosto, primo grado: 5 anni (corruzione del giudice Squillante)",
-     "stato": "✅ ⚖️ (Statewatch, L'Unità)",
+     "data": "2003-11",
+     "testo": "Processo SME, primo grado: condannato a 5 anni per corruzione (pagamenti al giudice Renato Squillante)",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2005,
      "circa": false,
      "data": "2005-05-23",
-     "testo": "Appello: 7 anni per IMI-SIR; assolto per il Lodo Mondadori",
-     "stato": "✅ ⚖️ (CEDU, L'Unità 24/5/2005)",
+     "testo": "Corte d'appello di Milano: 7 anni per IMI-SIR; assolto per il Lodo Mondadori",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-12",
+     "testo": "Processo SME, appello: confermata la condanna a 5 anni",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-04-21",
+     "testo": "Proclamato deputato nella circoscrizione Lazio 1, lista Forza Italia",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2006,
      "circa": false,
      "data": "2006-05-04",
-     "testo": "Cassazione (sez. VI): condanna definitiva per IMI-SIR a 6 anni; per il Lodo Mondadori annulla l'assoluzione e ordina un nuovo appello",
-     "stato": "✅ ⚖️ (CEDU, FQ)",
+     "testo": "Cassazione, sez. VI (sentenza n. 33435/2006): condanna definitiva per IMI-SIR a 6 anni per corruzione in atti giudiziari, con interdizione perpetua dai pubblici uffici; per il Lodo Mondadori annulla l'assoluzione e dispone un nuovo appello",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2006,
      "circa": false,
      "data": "2006-05",
-     "testo": "Entra a Rebibbia, dove resta pochi giorni; poi va ai domiciliari grazie alla ex Cirielli (pena fuori dal carcere per chi ha più di 70 anni)",
+     "testo": "Si costituisce nel carcere di Rebibbia, dove resta pochi giorni; sconta poi la pena a domicilio in base alla legge n. 251/2005 (ex Cirielli)",
      "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-11",
+     "testo": "Processo SME: la Cassazione annulla le condanne perché il Tribunale di Milano non era competente; competente è Perugia",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2007,
      "circa": false,
-     "data": "2007-02-23 / 2007-07-13",
-     "testo": "Lodo Mondadori: nuovo appello, poi Cassazione: 1 anno e 6 mesi, condanna definitiva",
+     "data": "2007-02-14",
+     "testo": "Il Tribunale di sorveglianza di Roma gli concede l'affidamento in prova ai servizi sociali",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-07",
+     "testo": "Cassazione: condanna definitiva per il Lodo Mondadori a 1 anno e 6 mesi",
      "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
@@ -253,24 +309,48 @@
      "anno": 2007,
      "circa": false,
      "data": "2007-07-09",
-     "testo": "La Giunta per le elezioni della Camera vota per la decadenza (16 a 11): era interdetto in perpetuo dai pubblici uffici",
-     "stato": "✅ (VareseNews, L'Unità 26/7/2007)",
+     "testo": "La Giunta delle elezioni della Camera propone, con 16 voti contro 11, l'annullamento della sua elezione per ineleggibilità sopravvenuta, dovuta all'interdizione perpetua dai pubblici uffici",
+     "stato": "✅",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2007,
      "circa": false,
-     "data": "2007-07",
-     "testo": "Si dimette da deputato, prima del voto dell'aula (in carica fino al 31/7/2007)",
-     "stato": "✅ (VareseNews)",
+     "data": "2007-07-31",
+     "testo": "Le sue dimissioni da deputato, annunciate in Aula durante l'esame della proposta della Giunta, sono accettate; gli subentra Angelo Santori",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-01",
+     "testo": "La Corte europea dei diritti dell'uomo dichiara irricevibile il suo ricorso sul processo IMI-SIR",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     },
     {
      "anno": 2011,
      "circa": false,
-     "data": "2011",
-     "testo": "Radiato dall'albo degli avvocati; ricorsi respinti dal Consiglio nazionale forense e dalle Sezioni Unite della Cassazione",
-     "stato": "✅ (Leggioggi; Il Sole 24 Ore citato da Wikipedia)",
+     "data": "2011-05",
+     "testo": "Le Sezioni unite civili della Cassazione confermano la sua radiazione dall'albo degli avvocati, già ratificata dal Consiglio nazionale forense",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2016,
+     "circa": false,
+     "data": "2016-10-04",
+     "testo": "L'Ufficio di presidenza della Camera gli revoca l'assegno vitalizio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2019,
+     "circa": false,
+     "data": "2019-07-08",
+     "testo": "Le Sezioni unite civili della Cassazione dichiarano il difetto di giurisdizione del giudice ordinario sul suo ricorso contro la revoca: la materia spetta agli organi di autodichia della Camera",
+     "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/persone/previti-cesare.md"
     }
    ]
@@ -283,10 +363,7 @@
     "Berlusconi, Silvio",
     "Mangano, Vittorio",
     "Bontate, Stefano",
-    "Riina, Salvatore",
-    "Mori, Mario",
-    "Subranni, Antonio",
-    "Mannino, Calogero"
+    "Graviano, Giuseppe"
    ],
    "organizzazioni": [
     "Publitalia '80",
@@ -294,70 +371,79 @@
     "Forza Italia",
     "PdL",
     "Cosa Nostra",
-    "ROS dei Carabinieri",
-    "Procura di Palermo",
-    "Cassazione"
+    "Cassazione",
+    "Corte d'appello di Palermo",
+    "Tribunale di Firenze",
+    "Camera dei deputati",
+    "Senato della Repubblica",
+    "Parlamento europeo"
    ],
    "luoghi": [
     "Palermo",
     "Milano",
     "Arcore",
-    "Torino",
     "Beirut",
-    "Roma (Rebibbia)"
+    "Parma",
+    "Roma",
+    "Firenze"
    ],
    "temi": [
     "mafia",
     "concorso esterno",
     "politica",
-    "partito-azienda",
     "giustizia",
-    "trattativa Stato-mafia"
+    "trattativa Stato-mafia",
+    "stragi"
    ],
-   "eventi": []
+   "eventi": [
+    "trattativa Stato-mafia",
+    "stragi del 1993"
+   ]
   },
   "PRE": {
    "persone": [
     "Previti, Cesare",
     "Berlusconi, Silvio",
-    "Metta, Vittorio",
-    "Squillante, Renato",
-    "Pacifico, Attilio",
-    "Acampora, Giovanni",
-    "Rovelli, Nino",
     "Casati Stampa, Anna Maria",
-    "Ariosto, Stefania",
-    "Boccassini, Ilda"
+    "Squillante, Renato",
+    "Santori, Angelo"
    ],
    "organizzazioni": [
     "Forza Italia",
-    "MSI",
-    "Fininvest",
+    "Ministero della Difesa",
+    "Camera dei deputati",
+    "Giunta delle elezioni della Camera",
+    "Tribunale di Milano",
+    "Corte d'appello di Milano",
+    "Cassazione",
+    "Tribunale di sorveglianza di Roma",
+    "Corte europea dei diritti dell'uomo",
+    "Consiglio nazionale forense",
     "IMI",
     "SIR",
     "SME",
-    "CIR",
-    "Mondadori",
-    "Ministero della Difesa",
-    "Camera (Giunta per le elezioni)",
-    "Tribunale e Corte d'Appello di Milano",
-    "Cassazione",
-    "Consiglio nazionale forense"
+    "Mondadori"
    ],
    "luoghi": [
+    "Reggio Calabria",
     "Roma",
     "Milano",
     "Arcore",
+    "Perugia",
     "Roma (Rebibbia)"
+   ],
+   "eventi": [
+    "governo Berlusconi I",
+    "IMI-SIR",
+    "Lodo Mondadori",
+    "processo SME"
    ],
    "temi": [
     "giustizia",
     "corruzione giudiziaria",
-    "prescrizione",
-    "leggi ad personam",
-    "politica"
-   ],
-   "eventi": []
+    "politica",
+    "immunità parlamentare"
+   ]
   }
  },
  "fili": []

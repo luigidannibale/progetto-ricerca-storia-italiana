@@ -1,0 +1,92 @@
+{
+ "sigla": "BER",
+ "titolo": "Berlusconi, Silvio",
+ "alias": [],
+ "periodo": "1936–2023",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-01",
+ "file": [
+  {
+   "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md",
+   "titolo": "Berlusconi, Silvio",
+   "pubblicatoIl": ""
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Berlusconi, Silvio",
+   "Dell'Utri, Marcello",
+   "Previti, Cesare",
+   "Casati Stampa, Anna Maria",
+   "Craxi, Bettino",
+   "Metta, Vittorio",
+   "Gelli, Licio",
+   "Fini, Gianfranco",
+   "Prodi, Romano",
+   "Renzi, Matteo",
+   "Alfano, Angelino"
+  ],
+  "organizzazioni": [
+   "Fininvest",
+   "Edilnord",
+   "Canale 5",
+   "Mediaset",
+   "Mondadori",
+   "CIR",
+   "All Iberian",
+   "A.C. Milan",
+   "Loggia P2",
+   "Cosa Nostra",
+   "Forza Italia",
+   "PdL",
+   "Corte costituzionale",
+   "Cassazione",
+   "Procura di Milano",
+   "Senato",
+   "CEDU"
+  ],
+  "luoghi": [
+   "Milano",
+   "Segrate",
+   "Arcore",
+   "Roma",
+   "Napoli",
+   "Firenze"
+  ],
+  "temi": [
+   "economia",
+   "televisione",
+   "editoria",
+   "politica",
+   "giustizia",
+   "corruzione",
+   "prescrizione",
+   "mafia",
+   "P2"
+  ],
+  "eventi": []
+ },
+ "fili": [
+  {
+   "id": "BER-DEL",
+   "a": "caso:DEL",
+   "certezza": "accertato",
+   "motivo": "Accordo del 1974 tra Berlusconi e Cosa Nostra mediato da Dell'Utri, accertato nella condanna definitiva di Dell'Utri (Cass. pen., sez. I, n. 28225/2014); Berlusconi non imputato",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+  },
+  {
+   "id": "BER-PRE",
+   "a": "caso:PRE",
+   "certezza": "accertato",
+   "motivo": "Previti cura gli interessi della venditrice nell'acquisto di Villa San Martino ad Arcore; condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi prescrizione (2001)",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+  },
+  {
+   "id": "BER-GEL",
+   "a": "caso:GEL",
+   "certezza": "accertato",
+   "motivo": "Iscrizione di Berlusconi alla loggia P2 di Gelli (1978)",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+  }
+ ]
+}

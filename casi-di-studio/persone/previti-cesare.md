@@ -1,87 +1,76 @@
-# Previti, Cesare (Reggio Calabria, 1934) — scheda-persona
- 
-**Tipo:** scheda-persona, cioè un nodo trasversale della mappa. Non nasce da un video: raccoglie in un posto solo profilo, processi e collegamenti. I fatti già approfonditi restano nelle schede-caso; qui ci sono solo un riassunto e il rimando.
-**Stato:** Archiviato – Tracciato (11/11/2026). Documento PRE-01 esaminato.
-**Ricerca:** 11/11/2026
-**Legenda:** ✅ confermato · ⚖️ verità giudiziaria
-**Versione pubblica:** contiene le voci confermate o con esito giudiziario; le voci non verificate, discordanti, parziali o in sola ricostruzione giornalistica, le questioni aperte e gli accostamenti tematici sono omessi.
- 
----
- 
-## 1. Profilo
-- **Chi è:** avvocato romano di Berlusconi dagli anni '70, poi ministro e parlamentare di Forza Italia.
-- **Nato:** Reggio Calabria, 21/10/1934 (✅ scheda del Senato).
-- **Cariche:**
-  - senatore nel 1994–96 (✅ Senato);
-  - **ministro della Difesa** nel governo Berlusconi I, dal 10/5/1994 al 16/1/1995 (✅ Senato);
-  - deputato dal 1996 al luglio 2007.
-- **Perché conta per la mappa:**
-  1. è il **regista della corruzione del giudice Metta** nel Lodo Mondadori, accertato con sentenza definitiva;
-  2. è condannato in via definitiva anche nel caso **IMI-SIR**;
-  3. è l'avvocato dell'acquisto di Arcore.
-## 2. Cronologia essenziale
-| Data | Evento | Stato |
-|---|---|---|
-| anni '70 | Avvocato nell'acquisto della **villa di Arcore** dall'erede Casati Stampa → `casi-di-studio/berlusconi/02-mattone-1961-1978.md`, sezione 4 | ✅ |
-| 1990–1991 | Corruzione del giudice **Metta** per la sentenza Mondadori (circa 400–425 milioni di lire) → `casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md` | ⚖️ |
-| 1994-03-27 | Eletto senatore (collegio Roma Valmelaina–Prima Porta); presidente del gruppo FI al Senato da aprile a giugno 1994 | ✅ (Senato) |
-| 1994-05-10 | **Ministro della Difesa** | ✅ (Senato) |
-| 2003-04-29 | Tribunale di Milano (IMI-SIR e Lodo Mondadori riuniti): **11 anni** | ✅ ⚖️ (CEDU, L'Unità) |
-| 2003-11-22 | Processo **SME-Ariosto**, primo grado: **5 anni** (corruzione del giudice Squillante) | ✅ ⚖️ (Statewatch, L'Unità) |
-| 2005-05-23 | Appello: **7 anni per IMI-SIR**; **assolto per il Lodo Mondadori** | ✅ ⚖️ (CEDU, L'Unità 24/5/2005) |
-| 2006-05-04 | Cassazione (sez. VI): **condanna definitiva per IMI-SIR a 6 anni**; per il Lodo Mondadori annulla l'assoluzione e ordina un nuovo appello | ✅ ⚖️ (CEDU, FQ) |
-| 2006-05 | Entra a **Rebibbia**, dove resta pochi giorni; poi va ai domiciliari grazie alla **ex Cirielli** (pena fuori dal carcere per chi ha più di 70 anni) → `casi-di-studio/berlusconi/governi-e-leggi.md` | ✅ |
-| 2007-02-23 / 2007-07-13 | **Lodo Mondadori**: nuovo appello, poi Cassazione: **1 anno e 6 mesi**, condanna definitiva | ✅ ⚖️ |
-| 2007-07-09 | La Giunta per le elezioni della Camera vota per la **decadenza** (16 a 11): era interdetto in perpetuo dai pubblici uffici | ✅ (VareseNews, L'Unità 26/7/2007) |
-| 2007-07 | Si **dimette** da deputato, prima del voto dell'aula (in carica fino al 31/7/2007) | ✅ (VareseNews) |
-| 2011 | **Radiato dall'albo degli avvocati**; ricorsi respinti dal Consiglio nazionale forense e dalle Sezioni Unite della Cassazione | ✅ (Leggioggi; Il Sole 24 Ore citato da Wikipedia) |
- 
-## 3. Processi: quadro riassuntivo
-| Procedimento | Esito finale | Natura |
-|---|---|---|
-| **IMI-SIR**: sentenze comprate che valsero agli eredi Rovelli un risarcimento di circa 1.000 miliardi di lire pagato dall'IMI nel 1994 | **Condanna definitiva, 6 anni**, per corruzione in atti giudiziari (4/5/2006) | ⚖️ |
-| **Lodo Mondadori** | **Condanna definitiva, 1 anno e 6 mesi** (13/7/2007) | ⚖️ |
-| **SME-Ariosto** | Condanna in primo grado (5 anni), poi **prescrizione** (2007) | ⚖️ (prescritto ≠ assolto) |
- 
-**Lettura corretta.** Previti è l'unico, tra i protagonisti delle schede 02–04, ad avere **due condanne definitive per corruzione di giudici**. Le condanne sono sue, non di Berlusconi:
-- nel Lodo Mondadori Berlusconi è prescritto (→ scheda 04);
-- nel processo SME Berlusconi è assolto nel merito per la corruzione (→ `governi-e-leggi.md`).
-## 4. Dove compare nel progetto
-- `casi-di-studio/berlusconi/02-mattone-1961-1978.md`, sezione 4: Arcore.
-- `casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md`: Lodo Mondadori e corruzione di Metta (gradi di giudizio in dettaglio).
-- `casi-di-studio/berlusconi/governi-e-leggi.md`: la ex Cirielli gli evitò il carcere.
-## 5. Tag
-- **Persone:** Previti, Cesare · Berlusconi, Silvio · Metta, Vittorio · Squillante, Renato · Pacifico, Attilio · Acampora, Giovanni · Rovelli, Nino · Casati Stampa, Anna Maria · Ariosto, Stefania · Boccassini, Ilda
-- **Organizzazioni:** Forza Italia · MSI · Fininvest · IMI · SIR · SME · CIR · Mondadori · Ministero della Difesa · Camera (Giunta per le elezioni) · Tribunale e Corte d'Appello di Milano · Cassazione · Consiglio nazionale forense
-- **Luoghi:** Roma · Milano · Arcore · Roma, Rebibbia
-- **Date chiave:** 1994-05-10 · 2003-04-29 · 2003-11-22 · 2005-05-23 · 2006-05-04 · 2007-07-09 · 2007-07-13 · 2011
-- **Temi:** giustizia · corruzione giudiziaria · prescrizione · leggi ad personam · politica
-- **Collegamenti:**
-  - Berlusconi (schede 02, 04, 05 e governi-e-leggi);
-## 6. Bibliografia essenziale
-*Consigliata, non consultata. Tutte le opere trovate sono di giornalisti d'inchiesta critici verso Berlusconi e Previti: vanno lette tenendone conto. Opere di taglio difensivo o accademico: non trovate.*
-- Barbacetto, Gianni; Gomez, Peter; Travaglio, Marco, *Mani sporche. 2001–2007. Così destra e sinistra si sono mangiati la II Repubblica*, Chiarelettere, 2007 (verificato su catalogo). Ricostruisce anche il verdetto di primo grado su IMI-SIR e Mondadori del 29/4/2003.
-- Gomez, Peter, *Lo chiamavano impunità. La vera storia del caso SME…*, Editori Riuniti, 2003 (verificato su catalogo).
-- Barbacetto, Gianni; Gomez, Peter; Travaglio, Marco, *Mani pulite. La vera storia*, Editori Riuniti, 2002; nuova edizione Chiarelettere, 2012 (verificato su catalogo). Contiene i capitoli "Toghe sporche" e "All Iberian".
-- Fonti primarie di riferimento: **Cass., sez. VI, 4/5/2006** (IMI-SIR) e **Cass. 13/7/2007** (Lodo Mondadori), da leggere con "approfondisci"; numero di registro: non trovato.
-## 7. Fonti
-**Nota sulle fonti:**
-- Fonti primarie consultate: la scheda del Senato e la decisione CEDU del 2013 (via doctrine.fr).
-- Le sentenze italiane sono state usate tramite i resoconti di stampa, non nel testo integrale.
-- Senato, scheda di attività, XII legislatura: https://www.senato.it/legislature/12/composizione/senatori/elenco-alfabetico/scheda-attivita?did=1951
-- CEDU, decisione sul ricorso di Previti (Lodo Mondadori), 2013, via doctrine.fr: https://www.doctrine.fr/d/CEDH/HFDEC/ADMISSIBILITY/2013/CEDH001-117033
-- L'Unità, 24/5/2005 (appello IMI-SIR): https://archivio.unita.news/assets/main/2005/05/24/page_006.pdf
-- L'Unità, 4/2/2010, p. 15 (L. De Magistris, tappe IMI-SIR e Lodo): https://archivio.unita.news/assets/main/2010/02/04/page_015.pdf
-- L'Unità, 26/7/2007 (cronologia della decadenza): https://archivio.unita.news/assets/main/2007/07/26/page_008.pdf
-- VareseNews, "Votata la decadenza di Previti", 9/7/2007: https://www.varesenews.it/2007/07/votata-la-decadenza-di-previti/233189/ · "Previti si dimette", luglio 2007: https://www.varesenews.it/2007/07/previti-si-dimette-dal-parlamento/232158/
-- Forum costituzionale, T.F. Giupponi, 16/5/2006: https://www.forumcostituzionale.it/wordpress/wp-content/uploads/pre_2006/1037.pdf
-- L'Espresso, "Cesare, maestro di vita", 18/7/2007: https://lespresso.it/c/politica/2007/7/18/cesare-maestro-di-vita/30086/
-- Blitz, fine pena: https://archivio.blitzquotidiano.it/politica-italiana/previti-fine-pena-189985/
-- Il Fatto Quotidiano, vitalizio, 9/7/2019: https://www.ilfattoquotidiano.it/2019/07/09/vitalizi-cassazione-legittima-la-scelta-della-camera-di-togliere-assegno-a-previti-perche-condannato-ce-autodichia/5312440/
-- Leggioggi, radiazione dall'albo: https://www.leggioggi.it/?p=1490
-- Statewatch, condanna SME 2003: https://statewatch.org/statewatch-database/former-defence-minister-found-guilty-of-corruption
-- QuiFinanza, "Chi è Cesare Previti" (2023): https://quifinanza.it/attualita/video/chi-e-cesare-previti-fedelissimo-silvio-berlusconi/722891/
-- Il Fatto Quotidiano, estratto da "Mani sporche", 10/11/2011: https://www.ilfattoquotidiano.it/2011/11/10/igor-marini-mani-sporchedi-barbacetto-gomez-travaglio/169773/
-- Cataloghi dei libri: https://search.ub.tum.de/vufind/Record/DE-604.BV023200893 · https://www.macrolibrarsi.it/autori/_peter_gomez.php?ord=vendite · https://www.ibs.it/pdf/9788861900530.pdf
-- Wikipedia (solo come indice): https://en.wikipedia.org/wiki/Cesare_Previti
- 
+# Previti, Cesare
+
+**Ultima verifica:** 2026-12-01
+
+## Profilo
+- Avvocato, nato a Reggio Calabria il 21 ottobre 1934. [2]
+- Negli anni '70 fu il mediatore nella vendita della villa di Arcore a Silvio Berlusconi ([[BER]]). [7] [8]
+- Nel 1994, da senatore, fu nominato ministro della Difesa nel primo governo Berlusconi. [1]
+- Fu deputato dal 1996 al 2007, eletto con Forza Italia. [3] [4] [5] [7] [17]
+- Ha due condanne definitive per corruzione in atti giudiziari: IMI-SIR (2006) e Lodo Mondadori (2007) ([[IMS]], [[BER]]). [5] [11] [15] [17] [23]
+
+## Cronologia
+| Data | Evento | Stato | Fonti |
+|---|---|---|---|
+| anni '70 | Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi | ✅ | [7] [8] |
+| 1994-05-10 | Da senatore, nominato ministro della Difesa nel primo governo Berlusconi | ✅ | [1] |
+| 1996 | Passa alla Camera dei deputati | ✅ | [3] [7] |
+| 1997-12-11 | Il GIP del Tribunale di Milano emette nei suoi confronti un'ordinanza di custodia cautelare in carcere | ✅ ⚖️ | [2] |
+| 1998-01-20 | La Camera nega l'autorizzazione a eseguire la custodia cautelare in carcere (341 voti a favore della proposta di diniego, 248 contrari) | ✅ | [3] |
+| 2001 | Rieletto deputato (XIV legislatura) per Forza Italia | ✅ | [4] [7] |
+| 2003-04-29 | Tribunale di Milano, processo riunito IMI-SIR e Lodo Mondadori: condannato a 11 anni | ✅ ⚖️ | [9] [10] [11] |
+| 2003-11 | Processo SME, primo grado: condannato a 5 anni per corruzione (pagamenti al giudice Renato Squillante) | ✅ ⚖️ | [9] [26] |
+| 2005-05-23 | Corte d'appello di Milano: 7 anni per IMI-SIR; assolto per il Lodo Mondadori | ✅ ⚖️ | [5] [12] [13] |
+| 2005-12 | Processo SME, appello: confermata la condanna a 5 anni | ✅ ⚖️ | [14] [21] |
+| 2006-04-21 | Proclamato deputato nella circoscrizione Lazio 1, lista Forza Italia | ✅ | [5] |
+| 2006-05-04 | Cassazione, sez. VI (sentenza n. 33435/2006): condanna definitiva per IMI-SIR a 6 anni per corruzione in atti giudiziari, con interdizione perpetua dai pubblici uffici; per il Lodo Mondadori annulla l'assoluzione e dispone un nuovo appello | ✅ ⚖️ | [5] [11] [15] [16] |
+| 2006-05 | Si costituisce nel carcere di Rebibbia, dove resta pochi giorni; sconta poi la pena a domicilio in base alla legge n. 251/2005 (ex Cirielli) | ✅ | [11] [18] [19] |
+| 2006-11 | Processo SME: la Cassazione annulla le condanne perché il Tribunale di Milano non era competente; competente è Perugia | ✅ ⚖️ | [20] [21] |
+| 2007-02-14 | Il Tribunale di sorveglianza di Roma gli concede l'affidamento in prova ai servizi sociali | ✅ ⚖️ | [5] |
+| 2007-07 | Cassazione: condanna definitiva per il Lodo Mondadori a 1 anno e 6 mesi | ✅ ⚖️ | [17] [22] [23] |
+| 2007-07-09 | La Giunta delle elezioni della Camera propone, con 16 voti contro 11, l'annullamento della sua elezione per ineleggibilità sopravvenuta, dovuta all'interdizione perpetua dai pubblici uffici | ✅ | [5] [16] [24] |
+| 2007-07-31 | Le sue dimissioni da deputato, annunciate in Aula durante l'esame della proposta della Giunta, sono accettate; gli subentra Angelo Santori | ✅ | [17] [25] |
+| 2010-01 | La Corte europea dei diritti dell'uomo dichiara irricevibile il suo ricorso sul processo IMI-SIR | ✅ ⚖️ | [27] [28] |
+| 2011-05 | Le Sezioni unite civili della Cassazione confermano la sua radiazione dall'albo degli avvocati, già ratificata dal Consiglio nazionale forense | ✅ ⚖️ | [29] [30] |
+| 2016-10-04 | L'Ufficio di presidenza della Camera gli revoca l'assegno vitalizio | ✅ | [6] [18] [31] |
+| 2019-07-08 | Le Sezioni unite civili della Cassazione dichiarano il difetto di giurisdizione del giudice ordinario sul suo ricorso contro la revoca: la materia spetta agli organi di autodichia della Camera | ✅ ⚖️ | [6] [18] |
+
+## Processi
+| Procedimento | Esito | Stato | Fonti |
+|---|---|---|---|
+| IMI-SIR ([[IMS]]) | 11 anni in primo grado (2003), 7 in appello (2005); condanna definitiva a 6 anni per corruzione in atti giudiziari, con interdizione perpetua dai pubblici uffici (Cassazione, 2006-05-04) | ⚖️ | [5] [11] [12] [15] [16] |
+| Lodo Mondadori ([[BER]]) | Condannato in primo grado (2003), assolto in appello (2005); assoluzione annullata dalla Cassazione (2006); condanna definitiva a 1 anno e 6 mesi per corruzione in atti giudiziari (Cassazione, 2007-07) | ⚖️ | [9] [11] [15] [17] [23] |
+| SME ([[IMS]]) | Condannato a 5 anni in primo grado (2003) e in appello (2005); condanne annullate dalla Cassazione nel novembre 2006 per incompetenza territoriale del Tribunale di Milano (competente Perugia) | ⚖️ | [14] [20] [21] [26] |
+
+## Fonti
+1. Camera dei deputati, XII legislatura, resoconto stenografico della seduta n. 5 (lettera del Presidente del Consiglio del 10 maggio 1994 sulla nomina dei ministri), 1994-05-16 — https://legislature.camera.it/_dati/leg12/lavori/Stenografici/Stenografico/32385.pdf (istituzionale)
+2. Camera dei deputati, XIII legislatura, Doc. IV n. 11, ordinanza del GIP del Tribunale di Milano, 1997-12-11 — https://legislature.camera.it/_dati/leg13/lavori/documentiparlamentari/indiceetesti/iv/011/pdf008.pdf (istituzionale)
+3. Camera dei deputati, XIII legislatura, resoconto stenografico della seduta n. 299, 1998-01-20 — https://documenti.camera.it/_dati/leg13/lavori/stenografici/sed299/sintero.pdf (istituzionale)
+4. Camera dei deputati, XIV legislatura, risultati elettorali e deputati proclamati, 2001 — https://leg14.camera.it/files/pdf/deputati/risultati/Cumulativo_completo.PDF (istituzionale)
+5. Camera dei deputati, XV legislatura, Giunta delle elezioni, Doc. III n. 3, "Sulla elezione contestata del deputato Cesare Previti", relatore G. Burchiellaro, 2007-07-25 — https://documenti.camera.it/_dati/leg15/lavori/documentiparlamentari/indiceetesti/003/003/INTERO.pdf (istituzionale)
+6. Corte di cassazione, Sezioni unite civili, ordinanza n. 18266/2019, 2019-07-08 — https://giurcost.org/contents/giurcost//casi_scelti/Cassazione/Cass.-18266-2019.pdf (istituzionale)
+7. QuiFinanza, "Chi è Cesare Previti, l'amico fedelissimo di Berlusconi", 2023-06-18 — https://quifinanza.it/attualita/video/chi-e-cesare-previti-fedelissimo-silvio-berlusconi/722891/
+8. Sky TG24, storia della villa di Arcore, 2023-06-14 — https://tg24.sky.it/cronaca/2023/06/14/villa-arcore-berlusconi-storia.html
+9. Statewatch, "Former defence minister found guilty of corruption", 2003 — https://statewatch.org/statewatch-database/former-defence-minister-found-guilty-of-corruption
+10. Il Fatto Quotidiano, estratto da "Mani sporche" di G. Barbacetto, P. Gomez, M. Travaglio, 2011-11-10 — https://www.ilfattoquotidiano.it/2011/11/10/igor-marini-mani-sporchedi-barbacetto-gomez-travaglio/169773/
+11. L'Unità, p. 15, 2010-02-04 — https://archivio.unita.news/assets/main/2010/02/04/page_015.pdf
+12. Radio Cooperativa, "Ex ministro de Berlusconi fue condenado a siete años de cárcel por corrupción", 2005-05-23 — https://cooperativa.cl/noticias/mundo/italia/berlusconi/ex-ministro-de-berlusconi-fue-condenado-a-siete-anos-de-carcel-por/2005-05-23/111141.html
+13. L'Unità, p. 6, 2005-05-24 — https://archivio.unita.news/assets/main/2005/05/24/page_006.pdf
+14. Radio Cooperativa, "Tribunal confirmó condena de cinco años de cárcel para ex ministro italiano", 2005-12-02 — https://cooperativa.cl/noticias/mundo/italia/berlusconi/tribunal-confirmo-condena-de-cinco-anos-de-carcel-para-ex-ministro/2005-12-02/080048.html
+15. Radio Cooperativa, "Tribunal italiano confirmó condena a ex ministro de Berlusconi", 2006-05-05 — https://cooperativa.cl/noticias/mundo/italia/berlusconi/tribunal-italiano-confirmo-condena-a-ex-ministro-de-berlusc/2006-05-05/064404.html
+16. VareseNews, "Votata la decadenza di Previti", 2007-07-09 — https://www.varesenews.it/2007/07/votata-la-decadenza-di-previti/233189/
+17. VareseNews, "Previti si dimette dal Parlamento", 2007-07-31 — https://www.varesenews.it/2007/07/previti-si-dimette-dal-parlamento/232158/
+18. Il Fatto Quotidiano, "Vitalizi, Cassazione legittima la scelta della Camera di togliere l'assegno a Previti", 2019-07-09 — https://www.ilfattoquotidiano.it/2019/07/09/vitalizi-cassazione-legittima-la-scelta-della-camera-di-togliere-assegno-a-previti-perche-condannato-ce-autodichia/5312440/
+19. Forum di Quaderni costituzionali, T.F. Giupponi, 2006-05-16 — https://www.forumcostituzionale.it/wordpress/wp-content/uploads/pre_2006/1037.pdf
+20. ItalyMagazine, "Court ruling setback for Berlusconi", 2007-01-26 — https://italymagazine.com/featured-story/court-ruling-setback-berlusconi
+21. L'Unità, p. 17, 2010-02-07 — https://archivio.unita.news/assets/main/2010/02/07/page_017.pdf
+22. L'Espresso, "Cesare, maestro di vita", 2007-07 — https://lespresso.it/c/politica/2007/7/18/cesare-maestro-di-vita/30086/
+23. LaPresse, "Lodo Mondadori, tutte le tappe della guerra di Segrate", 2013-06-27 — https://www.lapresse.it/politica/2013/06/27/lodo-mondadori-tutte-le-tappe-della-guerra-di-segrate/
+24. L'Unità, p. 8, 2007-07-26 — https://archivio.unita.news/assets/main/2007/07/26/page_008.pdf
+25. Forum di Quaderni costituzionali, "La settimana delle istituzioni", giugno-luglio 2007 — https://www.forumcostituzionale.it/wordpress/images/stories/pdf/documenti_forum/settimana_istituzioni/2007/0002_050607-270707.pdf
+26. ItalyMagazine, "Berlusconi saved from SME retrial because of law he introduced", 2006-04-28 — https://italymagazine.com/featured-story/berlusconi-saved-sme-retrial-because-law-he-introduced
+27. Blitz quotidiano, "Processo Imi-Sir, Corte di Strasburgo: ricorso di Previti inammissibile", 2010-01-19 — https://archivio.blitzquotidiano.it/politica-italiana/processo-imi-sir-corte-strasburgo-ricorso-previti-inammissibile-210417
+28. L'Unità, p. 11, 2010-01-20 — https://archivio.unita.news/assets/main/2010/01/20/page_011.pdf
+29. Blitz quotidiano, "Cassazione conferma: Previti radiato dall'avvocatura", 2011-05-09 — https://archivio.blitzquotidiano.it/agenzie/cassazione-conferma-previti-radiato-dallavvocatura-849890/
+30. LeggiOggi, S. Surano, "Cesare Previti era un avvocato", 2011-06-08 — https://www.leggioggi.it/?p=1490
+31. AGI, "Revocati 6 vitalizi, anche a Toni Negri e Cesare Previti", 2016-10-04 — https://www.agi.it/politica/2016/10/04/news/revocati_6_vitalizi_anche_toni_negri_e_cesare_previti-1135435

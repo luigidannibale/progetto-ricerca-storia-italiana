@@ -2,6 +2,327 @@
  "versione": 1,
  "casi": [
   {
+   "sigla": "BER",
+   "titolo": "Berlusconi, Silvio",
+   "alias": [],
+   "periodo": "1936–2023",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-01",
+   "file": [
+    {
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md",
+     "titolo": "Berlusconi, Silvio",
+     "pubblicatoIl": ""
+    }
+   ],
+   "eventi": [
+    {
+     "anno": 1936,
+     "circa": false,
+     "data": "1936-09-29",
+     "testo": "Nasce a Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1961,
+     "circa": false,
+     "data": "1961",
+     "testo": "Fonda la Cantieri Riuniti Milanesi, la sua prima società edilizia",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1960,
+     "circa": true,
+     "data": "anni '60",
+     "testo": "Fonda la Edilnord",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "La Edilnord costruisce il quartiere Milano 2 a Segrate",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Acquista Villa San Martino ad Arcore dall'erede Casati Stampa; Cesare Previti cura gli interessi della venditrice, allora minorenne ([[PRE]])",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974",
+     "testo": "Accordo di protezione con Cosa Nostra mediato da Marcello Dell'Utri: accertato nella condanna definitiva di Dell'Utri (Cass. pen., sez. I, n. 28225/2014); Berlusconi non era imputato ([[DEL]])",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Nasce la Fininvest",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1978,
+     "circa": false,
+     "data": "1978",
+     "testo": "Iscrizione alla loggia P2 di Licio Gelli ([[GEL]]); per una testimonianza resa nel 1988 sull'iscrizione la Corte d'appello di Venezia lo ritiene colpevole di falsa testimonianza, reato estinto per amnistia",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1980,
+     "circa": false,
+     "data": "1980",
+     "testo": "Nasce Canale 5",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-10-20",
+     "testo": "Decreto-legge n. 694/1984 sulle trasmissioni radiotelevisive; decade senza conversione. Il 25 ottobre il Tribunale di Roma, sui sequestri disposti dalla pretura contro emittenti dei circuiti Canale 5 e Italia 1, ne solleva la questione di costituzionalità",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-12-06",
+     "testo": "Decreto-legge n. 807/1984 sulle trasmissioni radiotelevisive, convertito con la legge 4 febbraio 1985, n. 10",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1986,
+     "circa": false,
+     "data": "1986",
+     "testo": "Acquista il Milan",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1988,
+     "circa": false,
+     "data": "1988-07-13",
+     "testo": "Corte costituzionale, sentenza n. 826/1988: il rischio di un oligopolio nell'emittenza privata \"si è trasformato in realtà\"",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990",
+     "testo": "Diventa presidente della Mondadori",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-08-06",
+     "testo": "Legge n. 223/1990, \"Disciplina del sistema radiotelevisivo pubblico e privato\"",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1991,
+     "circa": false,
+     "data": "1991-01-24",
+     "testo": "La Corte d'appello di Roma annulla il lodo arbitrale favorevole alla CIR sul controllo della Mondadori; nello stesso anno le parti arrivano a una transazione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-01-26",
+     "testo": "Annuncia in un videomessaggio l'ingresso in politica",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-03-27",
+     "testo": "Elezioni politiche: Forza Italia primo partito con il 21%",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-11",
+     "testo": "Riceve a Napoli, durante una conferenza internazionale sulla criminalità organizzata, un invito a comparire della Procura di Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-12",
+     "testo": "Crisi del primo governo dopo il ritiro della Lega dalla maggioranza",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1996,
+     "circa": false,
+     "data": "1996-04",
+     "testo": "Elezioni politiche: vince l'Ulivo di Romano Prodi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-06-25",
+     "testo": "Referendum costituzionale (25–26 giugno): respinta, con oltre il 61% di No, la riforma costituzionale approvata dalla maggioranza del governo Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-11-18",
+     "testo": "In piazza San Babila a Milano annuncia un nuovo partito del \"popolo delle libertà\", in cui far confluire Forza Italia",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-07",
+     "testo": "Rottura con Gianfranco Fini, dichiarato incompatibile con il PdL; Fini annuncia Futuro e Libertà per l'Italia",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-11-12",
+     "testo": "Si dimette da presidente del Consiglio dopo l'approvazione della legge di stabilità",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-08-01",
+     "testo": "La Cassazione conferma la condanna a 4 anni per frode fiscale nel processo sui diritti televisivi Mediaset; 3 anni coperti da indulto",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-11-16",
+     "testo": "Il PdL torna a chiamarsi Forza Italia; Angelino Alfano fonda il Nuovo Centrodestra",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-11-27",
+     "testo": "Il Senato delibera la mancata convalida della sua elezione a senatore (decadenza)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-01-18",
+     "testo": "Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: accordo su legge elettorale, riforma del Senato e del Titolo V",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2015,
+     "circa": false,
+     "data": "2015-03",
+     "testo": "Termina l'affidamento in prova ai servizi sociali con cui sconta la pena residua",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2015,
+     "circa": false,
+     "data": "2015-03-10",
+     "testo": "Processo Ruby: la Cassazione rende definitiva l'assoluzione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-05",
+     "testo": "Il Tribunale di sorveglianza di Milano concede la riabilitazione; torna candidabile",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2022,
+     "circa": false,
+     "data": "2022-09-25",
+     "testo": "Eletto al Senato",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2023,
+     "circa": false,
+     "data": "2023-02-15",
+     "testo": "Processo Ruby ter: assolto in primo grado dal Tribunale di Milano \"perché il fatto non sussiste\"",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2023,
+     "circa": false,
+     "data": "2023-06-12",
+     "testo": "Muore a Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2026,
+     "circa": false,
+     "data": "2026-01-08",
+     "testo": "CEDU, ricorsi sul Lodo Mondadori proseguiti dagli eredi e da Fininvest: nessuna violazione su giudicato, giudice precostituito, diritto di proprietà e presunzione d'innocenza; violazione dell'art. 6 § 1 solo per la mancata motivazione sulle spese del giudizio di cassazione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2026,
+     "circa": false,
+     "data": "2026-01-15",
+     "testo": "Il gip di Firenze archivia l'indagine sulle stragi del 1993 nei confronti di Marcello Dell'Utri: mancano elementi concreti su rapporti diretti tra Cosa Nostra e Berlusconi (decreto reso noto nel giugno 2026) ([[DEL]])",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 2026,
+     "circa": false,
+     "data": "2026-10",
+     "testo": "La CEDU respinge come manifestamente infondato il ricorso contro la condanna per frode fiscale, proseguito dagli eredi",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    }
+   ]
+  },
+  {
    "sigla": "DEL",
    "titolo": "Dell'Utri, Marcello",
    "alias": [],
@@ -357,6 +678,60 @@
   }
  ],
  "tag": {
+  "BER": {
+   "persone": [
+    "Berlusconi, Silvio",
+    "Dell'Utri, Marcello",
+    "Previti, Cesare",
+    "Casati Stampa, Anna Maria",
+    "Craxi, Bettino",
+    "Metta, Vittorio",
+    "Gelli, Licio",
+    "Fini, Gianfranco",
+    "Prodi, Romano",
+    "Renzi, Matteo",
+    "Alfano, Angelino"
+   ],
+   "organizzazioni": [
+    "Fininvest",
+    "Edilnord",
+    "Canale 5",
+    "Mediaset",
+    "Mondadori",
+    "CIR",
+    "All Iberian",
+    "A.C. Milan",
+    "Loggia P2",
+    "Cosa Nostra",
+    "Forza Italia",
+    "PdL",
+    "Corte costituzionale",
+    "Cassazione",
+    "Procura di Milano",
+    "Senato",
+    "CEDU"
+   ],
+   "luoghi": [
+    "Milano",
+    "Segrate",
+    "Arcore",
+    "Roma",
+    "Napoli",
+    "Firenze"
+   ],
+   "temi": [
+    "economia",
+    "televisione",
+    "editoria",
+    "politica",
+    "giustizia",
+    "corruzione",
+    "prescrizione",
+    "mafia",
+    "P2"
+   ],
+   "eventi": []
+  },
   "DEL": {
    "persone": [
     "Dell'Utri, Marcello",
@@ -446,5 +821,42 @@
    ]
   }
  },
- "fili": []
+ "fili": [
+  {
+   "id": "BER-DEL",
+   "a": "caso:DEL",
+   "certezza": "accertato",
+   "motivo": "Accordo del 1974 tra Berlusconi e Cosa Nostra mediato da Dell'Utri, accertato nella condanna definitiva di Dell'Utri (Cass. pen., sez. I, n. 28225/2014); Berlusconi non imputato",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md",
+   "da": "caso:BER",
+   "origine": "scheda"
+  },
+  {
+   "id": "BER-PRE",
+   "a": "caso:PRE",
+   "certezza": "accertato",
+   "motivo": "Previti cura gli interessi della venditrice nell'acquisto di Villa San Martino ad Arcore; condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi prescrizione (2001)",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md",
+   "da": "caso:BER",
+   "origine": "scheda"
+  },
+  {
+   "id": "DEL-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Sentenza definitiva (Cass. sez. I, n. 28225/2014): Dell'Utri mediò un accordo di protezione tra Cosa Nostra e Berlusconi risalente al 1974; condanna per i fatti fino al 1992",
+   "file": "casi-di-studio/persone/dell-utri-marcello.md",
+   "da": "caso:DEL",
+   "origine": "scheda"
+  },
+  {
+   "id": "PRE-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Ministro della Difesa nel governo Berlusconi I (Camera, seduta del 16/5/1994); mediatore nella vendita della villa di Arcore a Berlusconi; condanna definitiva per il Lodo Mondadori (2007)",
+   "file": "casi-di-studio/persone/previti-cesare.md",
+   "da": "caso:PRE",
+   "origine": "scheda"
+  }
+ ]
 }

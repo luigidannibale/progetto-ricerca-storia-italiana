@@ -14,6 +14,144 @@
      "titolo": "Dell'Utri, Marcello — scheda-persona",
      "pubblicatoIl": "2026-12-01"
     }
+   ],
+   "eventi": [
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974",
+     "testo": "Porta Vittorio Mangano ad Arcore; incontro di Milano con Bontate (maggio 1974)",
+     "stato": "⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 1980,
+     "circa": true,
+     "data": "primi anni '80",
+     "testo": "Entra in Publitalia '80, poi ne diventa amministratore delegato e presidente",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 1993,
+     "circa": false,
+     "data": "1993",
+     "testo": "Lascia la presidenza di Publitalia e fonda Forza Italia con Berlusconi",
+     "stato": "✅ (Il Giorno, QuiFinanza)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 1997,
+     "circa": false,
+     "data": "1997-11-05",
+     "testo": "A Palermo inizia il processo per concorso esterno in associazione mafiosa",
+     "stato": "✅ (Panorama)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-12-11",
+     "testo": "Primo grado: 9 anni",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-06-29",
+     "testo": "Appello: 7 anni per i fatti fino al 1992; assolto per quelli successivi (la \"stagione politica\")",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2012,
+     "circa": false,
+     "data": "2012-03-09",
+     "testo": "Cassazione (sez. V): annulla con rinvio",
+     "stato": "✅ ⚖️ (scheda 02)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-03-25",
+     "testo": "Appello di rinvio: di nuovo 7 anni; \"mediatore\" tra Berlusconi e Cosa Nostra dal 1974",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-04-12",
+     "testo": "Arrestato a Beirut dopo la fuga all'estero",
+     "stato": "✅ (Il Post)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-05-09",
+     "testo": "Cassazione, sez. I, n. 28225/2014: condanna definitiva a 7 anni",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-06-13",
+     "testo": "Estradato, entra in carcere",
+     "stato": "✅ (L'Espresso 2018)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-04-20",
+     "testo": "Processo \"Trattativa\": 12 anni in primo grado",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-07",
+     "testo": "Il tribunale di sorveglianza di Roma gli concede i domiciliari per motivi di salute (differimento della pena)",
+     "stato": "✅ (FQ)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2019,
+     "circa": false,
+     "data": "2019-02",
+     "testo": "Annullate le condanne per bancarotta e frode fiscale per un errore nella richiesta di estradizione",
+     "stato": "✅ (Il Post, 26/2/2019)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2019,
+     "circa": false,
+     "data": "2019-12-03",
+     "testo": "Libero: pena scontata",
+     "stato": "✅ (Sky TG24, Blitz)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2021,
+     "circa": false,
+     "data": "2021-09-23",
+     "testo": "Trattativa, appello: assolto \"per non aver commesso il fatto\"",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    },
+    {
+     "anno": 2023,
+     "circa": false,
+     "data": "2023-04-27",
+     "testo": "Trattativa, Cassazione (sez. VI): assoluzione definitiva, con annullamento senza rinvio",
+     "stato": "✅ ⚖️ (AGI, Il Post, LaPresse)",
+     "percorso": "casi-di-studio/persone/dell-utri-marcello.md"
+    }
    ]
   },
   {
@@ -28,6 +166,112 @@
      "percorso": "casi-di-studio/persone/previti-cesare.md",
      "titolo": "Previti, Cesare — scheda-persona",
      "pubblicatoIl": "2026-12-01"
+    }
+   ],
+   "eventi": [
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Avvocato nell'acquisto della villa di Arcore dall'erede Casati Stampa",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990–1991",
+     "testo": "Corruzione del giudice Metta per la sentenza Mondadori (circa 400–425 milioni di lire)",
+     "stato": "⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-03-27",
+     "testo": "Eletto senatore (collegio Roma Valmelaina–Prima Porta); presidente del gruppo FI al Senato da aprile a giugno 1994",
+     "stato": "✅ (Senato)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-05-10",
+     "testo": "Ministro della Difesa",
+     "stato": "✅ (Senato)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-04-29",
+     "testo": "Tribunale di Milano (IMI-SIR e Lodo Mondadori riuniti): 11 anni",
+     "stato": "✅ ⚖️ (CEDU, L'Unità)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-11-22",
+     "testo": "Processo SME-Ariosto, primo grado: 5 anni (corruzione del giudice Squillante)",
+     "stato": "✅ ⚖️ (Statewatch, L'Unità)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-05-23",
+     "testo": "Appello: 7 anni per IMI-SIR; assolto per il Lodo Mondadori",
+     "stato": "✅ ⚖️ (CEDU, L'Unità 24/5/2005)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-05-04",
+     "testo": "Cassazione (sez. VI): condanna definitiva per IMI-SIR a 6 anni; per il Lodo Mondadori annulla l'assoluzione e ordina un nuovo appello",
+     "stato": "✅ ⚖️ (CEDU, FQ)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-05",
+     "testo": "Entra a Rebibbia, dove resta pochi giorni; poi va ai domiciliari grazie alla ex Cirielli (pena fuori dal carcere per chi ha più di 70 anni)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-02-23 / 2007-07-13",
+     "testo": "Lodo Mondadori: nuovo appello, poi Cassazione: 1 anno e 6 mesi, condanna definitiva",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-07-09",
+     "testo": "La Giunta per le elezioni della Camera vota per la decadenza (16 a 11): era interdetto in perpetuo dai pubblici uffici",
+     "stato": "✅ (VareseNews, L'Unità 26/7/2007)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-07",
+     "testo": "Si dimette da deputato, prima del voto dell'aula (in carica fino al 31/7/2007)",
+     "stato": "✅ (VareseNews)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011",
+     "testo": "Radiato dall'albo degli avvocati; ricorsi respinti dal Consiglio nazionale forense e dalle Sezioni Unite della Cassazione",
+     "stato": "✅ (Leggioggi; Il Sole 24 Ore citato da Wikipedia)",
+     "percorso": "casi-di-studio/persone/previti-cesare.md"
     }
    ]
   }

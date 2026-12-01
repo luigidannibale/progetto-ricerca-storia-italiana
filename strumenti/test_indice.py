@@ -1,6 +1,6 @@
 import json, tempfile, unittest
 from pathlib import Path
-from indice import genera
+from indice import genera, eventi
 
 F = 'casi-di-studio/persone/a.md'
 
@@ -61,6 +61,42 @@ class Indice(unittest.TestCase):
         self.assertEqual(i['tag']['AA']['persone'], ['Comune, X'])
         self.assertNotIn('fili', i['casi'][0])
         self.assertEqual(i, genera(d))
+
+class Eventi(unittest.TestCase):
+    MD = """## 1. Profilo\r
+| Data | Evento | Stato |\r
+|---|---|---|\r
+| 1950 | fuori sezione | ✅ |\r
+## 2. Cronologia essenziale\r
+| Data | Evento | Stato |\r
+|---|---|---|\r
+| anni '70 | **Primo** fatto → `casi-di-studio/x.md`, sezione 4 | ✅ |\r
+| 1990–1991 | Secondo | ⚖️ (CEDU) |\r
+| — | Senza anno | ✅ |\r
+## 3. Altro\r
+| 1999 | no | ✅ |\r
+"""
+
+    def test_estrazione(self):
+        l, saltate = eventi(self.MD)
+        self.assertEqual(l, [
+            {'anno': 1970, 'circa': True, 'data': "anni '70", 'testo': 'Primo fatto', 'stato': '✅'},
+            {'anno': 1990, 'circa': False, 'data': '1990–1991', 'testo': 'Secondo', 'stato': '⚖️ (CEDU)'}])
+        self.assertEqual(saltate, ['— | Senza anno'])
+
+    def test_senza_cronologia_e_senza_stato(self):
+        self.assertEqual(eventi('# x'), ([], []))
+        l, saltate = eventi('## Cronologia\n| Data | Evento | Stato |\n|---|---|---|\n| 2001 | x |  |\n')
+        self.assertEqual((l, saltate), ([], ['2001 | x']))
+
+    def test_nell_indice(self):
+        d = Indice.radice(self, caso())
+        (d / F).write_text(self.MD, encoding='utf-8')
+        avvisi = []
+        e = genera(d, avvisi)['casi'][0]['eventi']
+        self.assertEqual([(x['anno'], x['percorso']) for x in e], [(1970, F), (1990, F)])
+        self.assertEqual(len(avvisi), 1)
+        self.assertIn(F, avvisi[0])
 
 if __name__ == '__main__':
     unittest.main()

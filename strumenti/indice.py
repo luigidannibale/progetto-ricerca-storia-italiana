@@ -1,5 +1,5 @@
 """Genera indice.json dai file casi/*.json. Si ferma se trova errori."""
-import json, sys
+import json, re, sys
 from pathlib import Path
 
 CERTEZZE = ('accertato', 'ipotesi', 'tematico')
@@ -7,7 +7,36 @@ CERTEZZE = ('accertato', 'ipotesi', 'tematico')
 def vuoto(v):
     return not str(v or '').strip()
 
-def genera(radice: Path) -> dict:
+def eventi(testo: str):
+    """Righe delle tabelle "data | evento | stato" nelle sezioni Cronologia. Rende (eventi, righe saltate)."""
+    trovati, saltate, dentro, tabella = [], [], False, False
+    for r in testo.splitlines():
+        if r.startswith('## '):
+            dentro = 'cronologia' in r.lower()
+        if not dentro or not r.startswith('|'):
+            tabella = False
+            continue
+        if not tabella:  # intestazione
+            tabella = True
+            continue
+        c = [x.strip().replace('\\|', '|') for x in re.split(r'(?<!\\)\|', r.strip().strip('|'))]
+        if all(set(x) <= set('-: ') for x in c):
+            continue
+        anno = re.search(r'(?:19|20)\d\d', c[0])
+        decennio = re.search(r"anni ['’](\d)0", c[0])
+        if len(c) < 3 or not c[-1] or not (anno or decennio):
+            saltate.append(' | '.join(x for x in c[:2]))
+            continue
+        trovati.append({
+            'anno': int(anno[0]) if anno else 1900 + int(decennio[1]) * 10,
+            'circa': not anno,
+            'data': c[0],
+            'testo': re.sub(r'\s*→\s*`.*', '', c[1]).replace('**', ''),
+            'stato': c[-1],
+        })
+    return trovati, saltate
+
+def genera(radice: Path, avvisi=None) -> dict:
     radice = Path(radice).resolve()
     errori, casi = [], {}
     for p in sorted((radice / 'casi').glob('*.json')):
@@ -41,6 +70,15 @@ def genera(radice: Path) -> dict:
     if errori:
         raise ValueError('\n'.join(errori))
     ordinati = [casi[s] for s in sorted(casi)]
+    cronologie = {}
+    for c in ordinati:
+        cronologie[c['sigla']] = lista = []
+        for f in c['file']:
+            percorso = f['percorso']
+            trovati, saltate = eventi((radice / percorso).read_text(encoding='utf-8'))
+            lista += [{**e, 'percorso': percorso} for e in trovati]
+            if avvisi is not None:
+                avvisi += [f'{percorso}: riga fuori dalla linea del tempo: {r}' for r in saltate]
     fili = [
         {**f, 'da': 'caso:' + c['sigla'], 'origine': 'scheda'}
         for c in ordinati for f in c.get('fili', [])
@@ -48,16 +86,19 @@ def genera(radice: Path) -> dict:
     ]
     return {
         'versione': 1,
-        'casi': [{k: v for k, v in c.items() if k not in ('tag', 'fili')} for c in ordinati],
+        'casi': [{**{k: v for k, v in c.items() if k not in ('tag', 'fili')}, 'eventi': cronologie[c['sigla']]} for c in ordinati],
         'tag': {c['sigla']: c.get('tag', {}) for c in ordinati},
         'fili': fili,
     }
 
 if __name__ == '__main__':
     radice = Path(__file__).resolve().parent.parent
+    avvisi = []
     try:
-        indice = genera(radice)
+        indice = genera(radice, avvisi)
     except ValueError as e:
         sys.exit(f'Indice non generato:\n{e}')
     (radice / 'indice.json').write_text(json.dumps(indice, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for a in avvisi:
+        print('Avviso:', a)
     print(f'indice.json: {len(indice["casi"])} casi, {len(indice["fili"])} fili')

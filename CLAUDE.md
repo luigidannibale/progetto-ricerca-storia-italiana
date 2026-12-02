@@ -14,7 +14,7 @@ Sito statico (GitHub Pages da `main`) con le schede pubbliche dei casi. Si lavor
 1. Leggi la sorgente in `sorgenti/` e `docs/formato-scheda.md`.
 2. Elenca le affermazioni di fatto; verifica con WebFetch/WebSearch (soglia B).
 3. Scrivi la pagina pubblica in `casi-di-studio/<caso>/<file>.md` e aggiungila a `file[]` in `casi/<SIGLA>.json` (percorso, titolo, pubblicatoIl "").
-4. Scrivi il rapporto in `sorgenti/rapporti/<file>.md` (non versionato) con voci tenute, escluse (motivo), link illeggibili, fonti nuove, dubbi.
+4. Scrivi il rapporto in `sorgenti/rapporti/<file>.md` (non versionato) con voci tenute, link illeggibili, fonti nuove, dubbi. Le voci escluse vanno in `sorgenti/non-verificati/<file>.md`, sezione "## Eventi non verificati": per ognuna motivo, fonti provate, data dell'ultima ricerca. Quando una voce supera la soglia, passa nella pagina pubblica e si toglie da lì. Mai nelle pagine pubbliche (il repo è pubblico).
 5. Controlli: `python3 strumenti/indice.py` (deve chiudere senza errori), `node --test test/logica.test.js`, `python3 -m unittest discover -s strumenti`, `python3 test/anteprima.py`.
 6. Commit su `develop`, push. L'utente approva prima di `main`.
 

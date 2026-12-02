@@ -1,6 +1,6 @@
 # Berlusconi, Silvio — Carriera politica (1994–2023)
 
-**Ultima verifica:** 2026-12-01
+**Ultima verifica:** 2026-12-02
 
 ## Profilo
 - Il 26 gennaio 1994 annuncia con un videomessaggio l'ingresso in politica; alle elezioni politiche di marzo Forza Italia è il primo partito con il 21%. [1] [2] [3]
@@ -14,39 +14,53 @@
 | Data | Evento | Stato | Fonti |
 |---|---|---|---|
 | 1994-01-26 | Annuncia l'ingresso in politica con un videomessaggio inviato ai telegiornali ("L'Italia è il paese che amo") | ✅ | [1] [2] |
-| 1994-03-27 | Elezioni politiche (27–28 marzo): vince il centrodestra; Forza Italia è il primo partito con il 21% | ✅ | [2] [3] [14] |
+| 1994-03 | Alle elezioni Forza Italia si presenta con due alleanze distinte: il Polo delle libertà con la Lega Nord e il Polo del buon governo con Alleanza nazionale | ✅ | [60] [2] [61] |
+| 1994-03 | Confronto televisivo con Achille Occhetto, condotto da Enrico Mentana ("Braccio di ferro"), alla vigilia del voto | ✅ | [62] [63] |
+| 1994-03-27 | Elezioni politiche (27–28 marzo): vince il centrodestra; Forza Italia è il primo partito con il 21%; nella quota proporzionale della Camera le liste di Forza Italia, Alleanza nazionale e Lega Nord raccolgono insieme oltre 16,5 milioni di voti (21,0%, 13,5% e 8,4%) | ✅ | [2] [3] [14] [92] [60] |
 | 1994-05 | Nasce il primo governo Berlusconi, con una maggioranza che comprende Lega Nord e Alleanza nazionale | ✅ | [4] [10] [3] |
 | 1994-07 | Presiede a Napoli il vertice del G7 | ✅ | [16] [17] |
 | 1994-11 | Riceve un invito a comparire della Procura di Milano mentre presiede a Napoli una conferenza internazionale sulla criminalità organizzata | ✅ | [18] [2] [10] |
 | 1994-12-22 | Si dimette da presidente del Consiglio dopo la rottura con la Lega Nord | ✅ | [2] [14] [10] |
 | 1996-04 | Elezioni politiche: il Polo per le libertà, guidato da Berlusconi, perde contro l'Ulivo di Romano Prodi | ✅ | [2] [10] |
+| 1999 | Elezioni europee: Forza Italia ottiene il 25,2% | ✅ | [2] [64] |
 | 1999-07 | Entra al Parlamento europeo, dove resta fino al giugno 2001 | ✅ | [5] [7] |
-| 2001-05-13 | Elezioni politiche: vince la Casa delle libertà, guidata da Berlusconi | ✅ | [10] [9] [2] |
+| 2000 | Nasce la Casa delle libertà, coalizione di centrodestra guidata da Berlusconi | ✅ | [2] [61] |
+| 2001 | In campagna elettorale firma in diretta televisiva, a Porta a Porta, il "Contratto con gli italiani" | ✅ | [2] [65] |
+| 2001-05-13 | Elezioni politiche: vince la Casa delle libertà, guidata da Berlusconi; Forza Italia è il primo partito con il 29,4% nella quota proporzionale della Camera | ✅ | [10] [9] [2] [93] [64] |
 | 2001-06 | Nasce il secondo governo Berlusconi | ✅ | [4] [8] [14] |
 | 2001-07 | Ospita a Genova il vertice del G8 | ✅ | [16] [19] |
+| 2002-01-06 | Dopo le dimissioni di Renato Ruggiero assume ad interim il ministero degli Affari esteri, che tiene fino al 14 novembre 2002 | ✅ | [66] [67] [7] |
 | 2002-04-18 | In una conferenza stampa a Sofia accusa Enzo Biagi, Michele Santoro e Daniele Luttazzi di un uso "criminoso" della televisione pubblica (il cosiddetto "editto bulgaro") | ✅ | [20] [21] |
+| 2002-05-28 | Ospita nella base aeronautica di Pratica di Mare, vicino a Roma, il vertice tra i Paesi della NATO e la Russia che istituisce il Consiglio NATO-Russia | ✅ | [68] [69] |
 | 2005-04-23 | Nasce il terzo governo Berlusconi | ✅ | [4] [2] |
-| 2006-04 | Elezioni politiche: il centrodestra perde di misura contro l'Unione di Romano Prodi | ✅ | [10] [7] [2] |
+| 2006-04 | Elezioni politiche: il centrodestra perde di misura contro l'Unione di Romano Prodi, con uno scarto di circa 25.000 voti alla Camera; Berlusconi non riconosce la vittoria dell'avversario e denuncia irregolarità | ✅ | [10] [7] [2] [70] |
+| 2006 | Eletto consigliere comunale a Milano | ✅ | [7] [71] |
 | 2007-11-18 | In piazza San Babila a Milano annuncia la nascita del Popolo della libertà, in cui far confluire Forza Italia | ✅ | [2] [14] |
-| 2008-04 | Elezioni politiche: vince il centrodestra guidato dal Popolo della libertà | ✅ | [14] [2] [10] |
+| 2008-04 | Elezioni politiche: vince il centrodestra guidato dal Popolo della libertà; la coalizione di PdL, Lega Nord e Movimento per l'autonomia ottiene circa il 47% dei voti | ✅ | [14] [2] [10] [72] |
 | 2008-05 | Nasce il quarto governo Berlusconi | ✅ | [4] [8] [2] |
 | 2009-03 | Congresso fondativo del Popolo della libertà | ✅ | [2] [22] |
 | 2009-07 | Ospita all'Aquila il vertice del G8 | ✅ | [16] [23] |
 | 2010-07 | Rottura con Gianfranco Fini, dichiarato incompatibile con il PdL; Fini dà vita a Futuro e libertà | ✅ | [2] [22] [10] |
+| 2011-08-05 | Il presidente della BCE Jean-Claude Trichet e Mario Draghi inviano al governo una lettera riservata che chiede misure per la crescita e per la sostenibilità delle finanze pubbliche | ✅ | [74] [73] |
+| 2011-11-09 | Il differenziale di rendimento tra i BTP decennali e i Bund tedeschi tocca circa 575 punti base | ✅ | [94] [95] |
 | 2011-11-12 | Si dimette da presidente del Consiglio | ✅ | [2] [14] |
-| 2013-02-24 | Elezioni politiche (24–25 febbraio): il PdL ottiene circa il 21,6% alla Camera; il Movimento 5 Stelle è il primo partito | ✅ | [24] [25] [26] |
+| 2013-02-24 | Elezioni politiche (24–25 febbraio): il PdL ottiene circa il 21,6% alla Camera; il Movimento 5 Stelle è il primo partito; al Senato nessuna coalizione ha la maggioranza | ✅ | [24] [25] [26] [75] |
 | 2013-04 | Il PdL sostiene il governo di larghe intese guidato da Enrico Letta | ✅ | [14] [26] |
 | 2013-08-01 | La Cassazione rende definitiva la condanna a 4 anni per frode fiscale (diritti televisivi Mediaset), di cui 3 coperti da indulto | ✅ ⚖️ | [11] [27] [10] |
 | 2013-11-16 | Il PdL torna a chiamarsi Forza Italia; Angelino Alfano e i contrari a togliere la fiducia al governo Letta fondano il Nuovo Centrodestra | ✅ | [28] [29] [14] |
-| 2013-11-27 | Il Senato delibera la mancata convalida della sua elezione a senatore (decadenza), in applicazione del d.lgs. 235/2012 (legge Severino) | ✅ | [12] [30] |
-| 2014-01-18 | Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: intesa su legge elettorale, riforma del Senato e del Titolo V | ✅ | [31] [32] |
+| 2013-11-27 | Il Senato delibera la mancata convalida della sua elezione a senatore (decadenza), in applicazione del d.lgs. 235/2012 (legge Severino); in base alla stessa legge diventa incandidabile per sei anni | ✅ | [12] [30] [78] [79] |
+| 2014-01-18 | Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: intesa su legge elettorale, riforma del Senato e del Titolo V, poi chiamata "patto del Nazareno" | ✅ | [31] [32] [82] [83] |
+| 2014-02 | Il governo Renzi ottiene la fiducia del Senato; Forza Italia vota contro | ✅ | [80] [81] |
 | 2015 | Termina di scontare la pena con l'affidamento in prova ai servizi sociali, ridotta di 45 giorni per buona condotta | ✅ ⚖️ | [27] [33] |
-| 2017-04-13 | Fininvest cede il Milan, di proprietà di Berlusconi da 31 anni, a una società dell'imprenditore cinese Yonghong Li | ✅ | [34] [35] |
+| 2015-01-31 | Sergio Mattarella è eletto presidente della Repubblica; Forza Italia, contraria, vota scheda bianca | ✅ | [82] [83] |
+| 2017-04-13 | Fininvest cede il Milan, di proprietà di Berlusconi da 31 anni, a una società dell'imprenditore cinese Yonghong Li; in quei 31 anni il Milan ha vinto 29 trofei | ✅ | [34] [35] [84] [85] |
 | 2018-03-04 | Elezioni politiche: nel centrodestra la Lega (circa 17,4%) supera Forza Italia (circa 14%) | ✅ | [36] [37] [10] |
 | 2018-05 | Il Tribunale di sorveglianza di Milano concede la riabilitazione; torna candidabile | ✅ ⚖️ | [13] [38] |
 | 2018-09-28 | Fininvest acquista il Monza; Adriano Galliani ne diventa amministratore delegato | ✅ | [39] [40] |
-| 2019-05-26 | Eletto al Parlamento europeo; a 82 anni è il deputato più anziano dell'Assemblea | ✅ | [10] [41] [42] [14] |
+| 2019-05-26 | Eletto al Parlamento europeo con oltre 550.000 preferenze; a 82 anni è il deputato più anziano dell'Assemblea | ✅ | [10] [41] [42] [14] [86] |
+| 2020-09 | Positivo al Covid-19, è ricoverato all'ospedale San Raffaele di Milano | ✅ | [87] [88] [89] |
 | 2022-01-22 | Rinuncia alla candidatura alla presidenza della Repubblica | ✅ | [43] [44] |
+| 2022-05 | Il Monza è promosso per la prima volta in Serie A | ✅ | [90] [91] |
 | 2022-09-25 | Eletto al Senato; Forza Italia ottiene l'8,1% alla Camera, Fratelli d'Italia il 26% | ✅ | [7] [45] [46] [14] |
 | 2022-10-14 | Vengono pubblicati suoi appunti critici su Giorgia Meloni, scritti in Senato; Meloni risponde di non essere "ricattabile" | ✅ | [47] [48] |
 | 2022-10-18 | Viene diffuso l'audio di una riunione di Forza Italia in cui dice di aver riallacciato i rapporti con Vladimir Putin | ✅ | [49] [50] |
@@ -57,7 +71,7 @@
 | Procedimento | Esito | Stato | Fonti |
 |---|---|---|---|
 | Diritti televisivi Mediaset, frode fiscale | Condanna definitiva a 4 anni (Cassazione, 2013-08-01), di cui 3 coperti da indulto; pena residua scontata con l'affidamento in prova ai servizi sociali; riabilitazione nel 2018 | ⚖️ | [11] [27] [33] [13] [38] |
-| Ruby (concussione, prostituzione minorile) | Condanna in primo grado (2013-06), assoluzione in appello (2014-07), confermata in Cassazione il 2015-03-10 | ⚖️ | [54] [55] |
+| Ruby (concussione, prostituzione minorile) | Condanna in primo grado a 7 anni (2013-06-24), assoluzione in appello (2014-07), confermata in Cassazione il 2015-03-10 | ⚖️ | [54] [55] [76] [77] |
 | Compravendita di senatori (Napoli) | Condanna in primo grado a 3 anni; prescrizione dichiarata in appello (2017-04-20) e confermata in Cassazione (2018) | ⚖️ | [56] [57] |
 | Ruby ter, corruzione in atti giudiziari (Milano) | Assolto in primo grado "perché il fatto non sussiste" (2023-02-15) | ⚖️ | [58] [59] |
 
@@ -121,3 +135,39 @@
 57. Il Fatto Quotidiano, "Compravendita senatori, Cassazione conferma prescrizione per Silvio Berlusconi", 2018-07-02 — https://www.ilfattoquotidiano.it/2018/07/02/compravendita-senatori-cassazione-conferma-prescrizione-per-silvio-berlusconi/4466266/
 58. Il Post, "Silvio Berlusconi è stato assolto in primo grado nel processo Ruby ter", 2023-02-15 — https://www.ilpost.it/2023/02/15/silvio-berlusconi-e-stato-assolto-in-primo-grado-nel-processo-ruby-ter/
 59. ANSA, "Ruby ter, Silvio Berlusconi assolto a Milano", 2023-02-15 — https://www.ansa.it/sito/notizie/cronaca/2023/02/15/ruby-ter-silvio-berlusconi-assolto-a-milano.-undici-anni-di-fango-e-danni-politici_023d2f13-166d-43a2-91fc-49e2423d0bc0.html
+60. Il Post, "«Silvio Berlusconi ha vinto la sua battaglia»", 2019-03-28 — https://www.ilpost.it/2019/03/28/silvio-berlusconi-elezioni-1994/
+61. Il Giornale, "Tredici anni d'amore (e troppi tradimenti)", 2007-11-19 — https://www.ilgiornale.it/news/tredici-anni-damore-e-troppi-tradimenti.html
+62. LaPresse, "Da Berlusconi-Occhetto a Meloni-Schlein, 30 anni di duelli tv", 2024-05-10 — https://www.lapresse.it/politica/2024/05/10/da-berlusconi-occhetto-a-meloni-schlein-30-anni-di-duelli-tv/
+63. Quotidiano.net, "Occhetto: «Berlusconi il primo populista. Attaccarlo sul piano morale è stato un errore»", s.d. — https://www.quotidiano.net/politica/occhetto-berlusconi-1994-i76yq7d1
+64. Il Giornale, "«Effetto '94» per Forza Italia: riparte già dal 21%", 2013-12-01 — https://www.ilgiornale.it/news/interni/effetto-94-forza-italia-riparte-gi-21il-risiko-strategie-sul-972437.html
+65. Il Giornale, "Il 24 il nuovo Contratto con gli italiani", 2006-02-05 — https://www.ilgiornale.it/news/24-nuovo-contratto-italiani.html
+66. Camera dei deputati, Portale storico, "Silvio Berlusconi", XIV legislatura, incarichi di governo, s.d. — https://storia.camera.it/deputato/silvio-berlusconi-19360929/leg-repubblica-XIV/governi (istituzionale)
+67. Voice of America, articolo sul giuramento di Berlusconi come ministro degli Esteri ad interim, 2002-01-07 — https://www.voanews.com/a/a-13-a-2002-01-07-3-berlusconi-66454187/551257.html
+68. Il Post, "La Guerra fredda finì davvero a Pratica di Mare, come dice Berlusconi?", 2018-04-20 — https://www.ilpost.it/2018/04/20/pratica-di-mare-berlusconi/
+69. LaPresse, "Il sogno (svanito) di Silvio Berlusconi, Italia ponte tra Usa e Russia", 2023-06-12 — https://www.lapresse.it/politica/2023/06/12/il-sogno-di-silvio-berlusconi-italia-ponte-tra-usa-e-russia/
+70. Al Jazeera, "Italian court confirms Prodi win", 2006-04-19 — https://www.aljazeera.com/news/2006/4/19/italian-court-confirms-prodi-win
+71. Avvenire, "Così Berlusconi portò Milano (e Arcore) al centro della vita politica italiana", 2023-06-12 — https://www.avvenire.it/politica/cosi-berlusconi-porto-milano-e-arcore-al-centro-della-vita-politica-italiana_67706
+72. Blitz Quotidiano, "Vincono Pdl e Lega con ampia maggioranza, crolla l'Arcobaleno, Bertinotti lascia", 2008-04-14 — https://archivio.blitzquotidiano.it/agenzie/vincono-pdl-e-lega-con-ampia-maggioranza-crolla-larcobaleno-bertinotti-lascia-25239
+73. Il Foglio, "Ripartire da qui. Il testo della famosa lettera Draghi-Trichet", 2011-11-02 — https://www.ilfoglio.it/articoli/2011/11/02/news/ripartire-da-qui-il-testo-della-famosa-lettera-draghi-trichet-62821/
+74. Il Post, "La «lettera segreta» della BCE al Governo", 2011-09-29 — https://www.ilpost.it/2011/09/29/la-lettera-della-bce-al-governo/
+75. Quotidiano Sanità, "Elezioni. Nessuno ha la maggioranza", 2013-02-26 — https://www.quotidianosanita.it/governo-e-parlamento/elezioni-nessuno-ha-la-maggioranza-di-nuovo-alle-urne-governissimo-o-patto-con-grillo-gli-scenari-e-tutti-i-dati-di-camera-e-senato/
+76. LaPresse, "Caso Ruby, Berlusconi condannato a 7 anni e all'interdizione perpetua dai pubblici uffici", 2013-06-24 — https://www.lapresse.it/politica/2013/06/24/caso-ruby-berlusconi-condannato-a-7-anni-e-allinterdizione-perpetua-dai-pubblici-uffici/
+77. RSI, "Ruby, 7 anni a Berlusconi", 2013-06-25 — https://www.rsi.ch/info/mondo/Ruby-7-anni-a-Berlusconi--740916.html
+78. Il Post, "Cosa succede ora a Berlusconi?", 2013-11-28 — https://www.ilpost.it/2013/11/28/cosa-succede-ora-berlusconi/
+79. Il Fatto Quotidiano, articolo sulle conseguenze della decadenza, 2013-11-28 — https://www.ilfattoquotidiano.it/2013/11/28/berlusconi-decaduto-la-paura-dellarresto-e-la-scappatoia-di-un-seggio-in-europa/794049/
+80. Il Post, "Il governo Renzi ha la fiducia del Senato", 2014-02-24 — https://www.ilpost.it/2014/02/24/live-renzi-fiducia-senato/
+81. Teleborsa, articolo sulla fiducia del Senato al governo Renzi, 2014-02-25 — https://www.teleborsa.it/News/2014/02/25/renzi-espugna-il-senato-oggi-tocca-alla-camera-617.html
+82. ANSA, "Mattarella elected president of Italy", 2015-01-31 — https://www.ansa.it/english/news/politics/2015/01/31/mattarella-elected-president-of-italy_7338c322-dd57-4276-b580-5f17759a76a9.html
+83. Panorama, diretta sull'elezione del presidente della Repubblica, 2015-01-31 — https://www.panorama.it/news/elezione-presidente-repubblica-mattarella-live-blogging
+84. Sky Sport, "Berlusconi, 29 trofei col Milan: tutte le sue vittorie da presidente rossonero", 2023-06-12 — https://sport.sky.it/calcio/serie-a/silvio-berlusconi-milan-vittorie
+85. RSI, "Milan, si chiude l'era Berlusconi", 2017-04-13 — https://www.rsi.ch/sport/calcio/Milan-si-chiude-lera-Berlusconi--1010741.html
+86. Eunews, articolo su preferenze ed eletti alle europee 2019, 2019-05-27 — https://www.eunews.it/2019/05/27/preferenze-ed-eletti-prime-indicazioni-salvini-piu-votato-berlusconi-torna-strasburgo/
+87. Il Post, "Silvio Berlusconi dice che è «tra i primi cinque» pazienti del San Raffaele come forza del virus", 2020-09-09 — https://www.ilpost.it/2020/09/09/berlusconi-coronavirus/
+88. Sky TG24, "Silvio Berlusconi, dalle vacanze in Sardegna con Marta Fascina e i figli al ricovero per Covid-19", 2020-09-14 — https://tg24.sky.it/cronaca/2020/09/04/berlusconi-covid
+89. Il Fatto Quotidiano, "Silvio Berlusconi, «tracce di polmonite bilaterale». Ricoverato a Milano all'ospedale San Raffaele", 2020-09-04 — https://www.ilfattoquotidiano.it/2020/09/04/silvio-berlusconi-tracce-di-polmonite-bilaterale-ricoverato-a-milano-allospedale-san-raffaele-per-un-lieve-aggravamento/5919778/
+90. Sky Sport, "Monza in A, Berlusconi: «Traguardo storico. Ora vinciamo lo scudetto»", 2022-05-29 — https://sport.sky.it/calcio/serie-a/2022/05/29/berlusconi-monza-promozione-serie-a-intervista
+91. Il Fatto Quotidiano, "Monza promosso in Serie A per la prima volta: l'ultimo sfizio calcistico di Berlusconi (costato 70 milioni di euro)", 2022-05-30 — https://www.ilfattoquotidiano.it/2022/05/30/monza-promosso-in-serie-a-per-la-prima-volta-lultimo-sfizio-calcistico-di-berlusconi-costato-70-milioni-di-euro/6609703/
+92. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 27/03/1994, area Italia, proporzionale", copia archiviata il 2026-01-15 — https://web.archive.org/web/20260115142953/https://elezionistorico.interno.gov.it/index.php?lev0=0&levsut0=0&es0=S&ms=S&tpel=C&dtel=27%2F03%2F1994&tpa=I&tpe=A (istituzionale)
+93. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 13/05/2001, area Italia, proporzionale", copia archiviata il 2025-12-15 — https://web.archive.org/web/20251215003044/https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=13/05/2001&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
+94. Linkiesta, "Spread, Cds e crolli in borsa: il bagno di sangue è servito", 2011-11-09 — https://www.linkiesta.it/2011/11/spread-cds-e-crolli-in-borsa-il-bagno-di-sangue-e-servito/
+95. Teleborsa, "Punto sulla crisi", 2011-11-21 — https://www.teleborsa.it/Punto-sulla-Crisi/2011/11/21/la-grande-paura-11.html

@@ -1,6 +1,6 @@
 # Berlusconi, Silvio — Televisione e Milan (1978–1990)
 
-**Ultima verifica:** 2026-12-01
+**Ultima verifica:** 2026-12-02
 
 ## Profilo
 - Dal 1976 Berlusconi è proprietario di TeleMilano, nata nel 1974 come televisione via cavo del quartiere Milano 2. [10] [11] [12]
@@ -22,6 +22,8 @@
 | 1976-07-15 | Corte costituzionale, sentenza n. 202/1976: è illegittima la riserva allo Stato nella parte in cui non consente, previa autorizzazione, impianti di trasmissione via etere di portata non eccedente l'ambito locale | ✅ | [3] |
 | 1976 | Berlusconi rileva TeleMilano per una lira simbolica, accollandosi circa 18 milioni di lire di debiti | ✅ | [10] [12] |
 | 1978 | TeleMilano passa alle trasmissioni via etere sul canale 58 UHF (TeleMilano 58) | ✅ | [10] [13] [28] |
+| 1978 | Mike Bongiorno accetta di condurre i primi programmi di TeleMilano | ✅ | [29] [30] [28] |
+| 1979-11-01 | Secondo il racconto di Adriano Galliani, Berlusconi si accorda con lui ad Arcore per rilevare il 50% della sua Elettronica Industriale, società di ripetitori e impianti per la trasmissione televisiva | ✅ | [31] [32] [33] |
 | 1980 | Nasce Canale 5, rete nazionale sviluppata a partire da TeleMilano 58 | ✅ | [10] [14] [28] |
 | 1980 | Canale 5 acquista i diritti televisivi del Mundialito, torneo giocato in Uruguay tra dicembre 1980 e gennaio 1981, e raggiunge poi un accordo con la RAI per la trasmissione delle partite | ✅ | [10] [15] [28] |
 | 1981-07-14 | Corte costituzionale, sentenza n. 148/1981: la riserva allo Stato delle trasmissioni su scala nazionale resta legittima, perché senza una legge restano aperte le possibilità di monopolio od oligopolio privato | ✅ | [4] |
@@ -33,7 +35,11 @@
 | 1984-12-06 | Decreto-legge n. 807/1984: le emittenti private già in esercizio possono proseguire fino alla legge generale sul sistema radiotelevisivo, per non più di sei mesi; convertito con la legge 4 febbraio 1985, n. 10 | ✅ | [8] [6] |
 | 1985-06-01 | Decreto-legge n. 223/1985: il termine è prorogato al 31 dicembre 1985; convertito con la legge 2 agosto 1985, n. 397 | ✅ | [6] |
 | 1986 | In Francia nasce La Cinq, promossa da Jérôme Seydoux e da Berlusconi | ✅ | [21] [22] |
-| 1986-02 | Acquista il Milan | ✅ | [17] [18] [19] [20] |
+| 1986-02 | Acquista il Milan; l'accordo è concluso con Gianni Nardi, principale creditore di Giussy Farina | ✅ | [17] [18] [19] [20] [34] [35] |
+| 1986 | Adriano Galliani diventa amministratore delegato del Milan | ✅ | [36] [37] [19] |
+| 1986 | Il Milan viene presentato all'Arena Civica di Milano: Berlusconi e la squadra arrivano in elicottero sulle note della Cavalcata delle Valchirie di Wagner | ✅ | [35] [38] [39] |
+| 1987 | Arrigo Sacchi diventa allenatore del Milan; arrivano Ruud Gullit dal PSV Eindhoven e Marco van Basten dall'Ajax | ✅ | [18] [40] [19] [41] |
+| 1988 | In Germania nasce Tele 5, dalla trasformazione della rete musicale Musicbox; Berlusconi ne è socio insieme alla Tele München di Herbert Kloiber | ✅ | [42] [43] [44] [45] |
 | 1988-07-13 | Corte costituzionale, sentenza n. 826/1988: respinge o dichiara inammissibili le questioni sul decreto n. 807/1984 e sulla legge n. 10/1985, di cui sottolinea la natura provvisoria; al par. 17 osserva che il rischio di oligopolio paventato dalla Corte «si è trasformato in realtà» | ✅ | [6] |
 | 1989 | Il Milan vince la Coppa dei Campioni battendo 4-0 la Steaua Bucarest in finale | ✅ | [17] [19] |
 | 1990 | Il Milan vince di nuovo la Coppa dei Campioni | ✅ | [18] [19] |
@@ -70,3 +76,20 @@
 26. Libertad Digital, articolo sugli affari di Berlusconi in Spagna, 2003-06-13 — https://www.libertaddigital.com/mundo/documentacion-los-negocios-de-berlusconi-en-espana-1275762832/
 27. El Español, articolo su Berlusconi e la televisione, 2023-06-12 — https://elespanol.com/invertia/medios/20230612/berlusconi-emisor-cultural-television-conseguir-influencia-politica/770923010_0.html
 28. Mirco Dondi, "L'emittenza privata tra cambiamento sociale e assenza normativa (1976-1984)", Italia contemporanea, n. 298, 2022 — https://cris.unibo.it/retrieve/1d742537-92c0-4dbb-8642-7d6e45dfe4c4/Italiacontemporanea298_Inrete_Dondi.pdf
+29. Il Foglio, "Quarant'anni di Canale 5", 2020-12-28 — https://ilfoglio.it/televisione/2020/12/28/news/quarantanni-di-canale-5--212667
+30. L'Unione Sarda, "Berlusconi and the TV adventure that changed Italy", 2023-06-12 — https://www.unionesarda.it/en/italy/berlusconi-and-the-tv-adventure-that-changed-italy-c9qzy9z4
+31. Calcio e Finanza, "Quando Galliani ricordò: «Berlusconi mi diede un miliardo e mi cambiò la vita»", 2023-06-12 — https://www.calcioefinanza.it/2023/06/12/berlusconi-galliani-un-miliardo/
+32. TuttoMercatoWeb, "Galliani: «45 anni fa conobbi Berlusconi. Entravo da lui camminando, uscivo volando»", 2024-11-01 — https://www.tuttomercatoweb.com/serie-a/galliani-45-anni-fa-conobbi-berlusconi-entravo-da-lui-camminando-uscivo-volando-2030237
+33. il Giornale, "Debutta il «senatore» Galliani: «I miei 39 anni con Silvio»", 2018-02-08 — https://www.ilgiornale.it/news/politica/debutta-senatore-galliani-i-miei-39-anni-silvio-1491914.html
+34. Calcio e Finanza, "Quanto ha investito Berlusconi nel Milan? 715 mln in 30 anni di presidenza", 2022-01-27 — https://www.calcioefinanza.it/?p=16058
+35. Sky Sport, "Buon viaggio, presidente Berlusconi: l'ultimo degli «Yuppies»", 2023-06-14 — https://sport.sky.it/calcio/serie-a/2023/06/14/silvio-berlusconi-milan-1986-italia-storia-yuppies
+36. Il Giorno, "Buon compleanno Adriano Galliani: 75 anni tra Milan, Monza e donne bellissime", 2019-07-29 — https://www.ilgiorno.it/milano/sport/milan/compleanno-galliani-127f78dc
+37. Sky TG24, "Adriano Galliani, carriera e trofei vinti: i successi con Milan e Monza", 2024-07-30 — https://tg24.sky.it/sport/2024/07/30/adriano-galliani-carriera-trofei
+38. Goal.com, "L'ambizione non è cambiata: Berlusconi, il nuovo Monza come il primo Milan?", 2020-09-29 — https://www.goal.com/it/notizie/berlusconi-nuovo-monza-primo-milan/zv6o120pq5bf1fpjj0wkag1l8
+39. Il Giorno, "Milan, Gerry Cardinale al raduno con l'elicottero. Il paragone con Silvio Berlusconi all'Arena nel 1986", 2026-07-13 — https://www.ilgiorno.it/milano/cronaca/cardinale-elicottero-twvhfze2
+40. Sky Sport, "Silvio Berlusconi e i suoi allenatori: da Sacchi a Palladino, le battute più celebri", 2023-06-13 — https://sport.sky.it/calcio/berlusconi-allenatori
+41. The National, "On this day: March 21, 1987, Ruud Gullit joins AC Milan for world record fee", 2020-03-21 — https://thenationalnews.com/sport/football/on-this-day-march-21-1987-ruud-gullit-joins-ac-milan-for-world-record-fee-1.995213
+42. DWDL.de, "40 Jahre Privatfernsehen: Zeitreise durch die wilden Jahre", 2024-01-03 — https://www.dwdl.de/magazin/96225/40_jahre_privatfernsehen_zeitreise_durch_die_wilden_jahre/
+43. Der Tagesspiegel, "Der Sender mit der Prilblume", 2002-04-27 — https://www.tagesspiegel.de/gesellschaft/medien/der-sender-mit-der-prilblume/308548.html
+44. taz (dpa), "Tele 5 flirtet mit Springer", 1989-02-21 — https://taz.de/Tele-5-flirtet-mit-Springer/!1821404/
+45. teltarif.de, "Das TV-Vermächtnis von Silvio Berlusconi", 2023-06-13 — https://www.teltarif.de/berlusconi-prosiebensat-1-fernsehen-vermaechtnis/news/92118.html

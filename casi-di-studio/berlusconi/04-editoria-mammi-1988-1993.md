@@ -1,6 +1,6 @@
 # Berlusconi, Silvio — Mondadori, legge Mammì, All Iberian (1988–1993)
 
-**Ultima verifica:** 2026-12-01
+**Ultima verifica:** 2026-12-02
 
 ## Profilo
 - Tra il 1988 e il 1991 la Fininvest di Silvio Berlusconi e la CIR di Carlo De Benedetti si contendono il controllo della Mondadori. [1] [2] [3]
@@ -16,13 +16,14 @@
 |---|---|---|---|
 | 1988 | Fininvest acquista la Standa per circa 1.000 miliardi di lire | ✅ | [23] [24] |
 | 1988-05-10 | Carlo De Benedetti (CIR) entra nella Mondadori alleandosi con parte degli eredi Formenton | ✅ | [2] [3] |
-| 1988 | Accordo tra la CIR e la famiglia Formenton sulle azioni dei Formenton nella AMEF, la holding di controllo della Mondadori | ✅ | [1] [3] [4] |
+| 1988-12-21 | Accordo tra la CIR e la famiglia Formenton sulle azioni dei Formenton nella AMEF, la holding di controllo della Mondadori | ✅ | [1] [3] [4] [27] |
+| 1989 | I proprietari del gruppo L'Espresso, titolare del 50% di Repubblica, lo cedono alla Mondadori | ✅ | [27] |
 | 1990 | Berlusconi diventa presidente della Mondadori, dopo il passaggio degli eredi Formenton dalla parte di Fininvest | ✅ | [1] [2] [3] [4] |
 | 1990-06-20 | Lodo arbitrale (arbitri Pietro Rescigno, Natalino Irti, Carlo Maria Pratis): accertata la violazione del patto tra CIR e Formenton; Berlusconi lascia la presidenza della Mondadori | ✅ | [1] [2] [3] |
 | 1990-07 | Il governo Andreotti VI pone la fiducia sulla legge Mammì; si dimettono cinque ministri della DC: Carlo Fracanzani, Calogero Mannino, Mino Martinazzoli, Sergio Mattarella, Riccardo Misasi | ✅ | [9] [10] |
 | 1990-08-06 | Legge n. 223/1990 ("legge Mammì"), "Disciplina del sistema radiotelevisivo pubblico e privato" | ✅ | [11] [10] |
 | 1991-01-24 | La Corte d'appello di Roma (collegio Arnaldo Valente, Giovanni Paolini, Vittorio Metta relatore) annulla il lodo; il controllo della Mondadori resta a Fininvest | ✅ ⚖️ | [1] [2] [3] |
-| 1991-04-29 | Firmato l'accordo di spartizione mediato da Giuseppe Ciarrapico, imprenditore vicino a [[AND]]: la Repubblica, L'Espresso e i quotidiani locali alla CIR; il resto della Mondadori, con Panorama ed Epoca, a Fininvest | ✅ | [2] [6] [7] [8] |
+| 1991-04-29 | Firmato l'accordo di spartizione mediato da Giuseppe Ciarrapico, imprenditore vicino a [[AND]]: la Repubblica, L'Espresso e i quotidiani locali alla CIR; il resto della Mondadori, con Panorama ed Epoca, a Fininvest, che riceve anche un conguaglio di 365 miliardi di lire | ✅ | [2] [3] [6] [7] [8] [29] |
 | 1991–1992 | Pagamenti per oltre 20 miliardi di lire a [[CRA]] dalla società estera All Iberian, che l'accusa riconduceva a Fininvest; condanna in primo grado per finanziamento illecito, poi prescrizione | ✅ ⚖️ | [13] [14] |
 | 1992-02-17 | Arresto di Mario Chiesa a Milano: inizia l'inchiesta Mani pulite | ✅ | [16] [17] |
 | 1993 | Arresto del dirigente Fininvest Aldo Brancher, nell'inchiesta sui 300 milioni di lire destinati al ministro della Sanità Francesco De Lorenzo | ✅ | [18] [19] |
@@ -33,8 +34,8 @@
 | Procedimento | Esito | Stato | Fonti |
 |---|---|---|---|
 | Lodo Mondadori, corruzione del giudice Vittorio Metta: posizione di Berlusconi | Corte d'appello di Milano (2001): fatto riqualificato in corruzione semplice, attenuanti generiche, non luogo a procedere per prescrizione; la Cassazione (2001-11-16) respinge il ricorso di Berlusconi che chiedeva l'assoluzione nel merito | ⚖️ | [1] [3] |
-| Lodo Mondadori, corruzione in atti giudiziari: coimputati | Condanne definitive (Cassazione, 2007): Cesare Previti ([[PRE]]), Attilio Pacifico e Giovanni Acampora a 1 anno e 6 mesi; condannato anche il giudice Vittorio Metta | ⚖️ | [1] [3] [5] [14] |
-| Lodo Mondadori, causa civile CIR contro Fininvest | Tribunale di Milano (2009-10-03): Fininvest condannata a risarcire circa 750 milioni di euro; la Corte d'appello di Milano (2011) riduce l'importo; la Cassazione (2013-09-17, n. 21255) conferma la condanna riducendo ancora la somma | ⚖️ | [1] [26] |
+| Lodo Mondadori, corruzione in atti giudiziari: coimputati | Condanne definitive (Cassazione, decisione del 2007-07-13): Cesare Previti ([[PRE]]), Attilio Pacifico e Giovanni Acampora a 1 anno e 6 mesi; condannato anche il giudice Vittorio Metta | ⚖️ | [1] [3] [5] [14] [30] [31] |
+| Lodo Mondadori, causa civile CIR contro Fininvest | Tribunale di Milano (2009-10-03): Fininvest condannata a risarcire circa 750 milioni di euro; la Corte d'appello di Milano (sentenza n. 2087/2011, depositata il 2011-07-09) riduce il risarcimento a circa 540 milioni di euro, oltre agli interessi; la Cassazione (sentenza n. 21255/2013, decisa il 2013-06-27 e depositata il 2013-09-17) conferma la condanna ed elimina senza rinvio la voce di danno liquidata in via equitativa, pari al 15% del danno patrimoniale | ⚖️ | [1] [26] [27] [28] |
 | All Iberian 1, finanziamento illecito (fondi a [[CRA]]) | Tribunale di Milano (1998-07-13): condanna in primo grado a 2 anni e 4 mesi; poi prescrizione | ⚖️ | [13] [14] [15] |
 | Tangenti alla Guardia di Finanza | Assolto in via definitiva dalla Cassazione (2001) | ⚖️ | [25] [15] |
 
@@ -65,3 +66,8 @@
 24. l'Unità, 1988-07-15, p. 12 — https://archivio.unita.news/assets/main/1988/07/15/page_012.pdf
 25. l'Unità, 2001-11-09, p. 13 — https://archivio.unita.news/assets/main/2001/11/09/page_013.pdf
 26. LaPresse, "Lodo Mondadori, Cassazione: Fininvest risarcisca 494 milioni a Cir", 2013-09-17 — https://www.lapresse.it/cronaca/2013/09/17/lodo-mondadori-cassazione-finivest-risarcisca-494-milioni-a-cir/
+27. Corte di cassazione, Sezione III civile, sentenza n. 21255 del 2013 (testo su questionegiustizia.it), 2013-09-17 — https://www.questionegiustizia.it/data/doc/205/cassazione_sentenza_n-21255-2013.pdf (istituzionale)
+28. Il Post, "Fininvest deve risarcire CIR", 2013-09-17 — https://www.ilpost.it/2013/09/17/live-cassazione-fininvest-cir/
+29. Avvenire, "Si chiude dopo vent'anni la Guerra di Segrate", 2013-09-16 — https://www.avvenire.it/attualita/si-chiude-dopo-ventanni-la-guerra-di-segrate_13346
+30. LaPresse, "Lodo Mondadori, Cassazione chiude Guerra Segrate", 2013-09-17 — https://www.lapresse.it/cronaca/2013/09/17/lodo-mondadori-cassazione-chiude-guerra-segrate/
+31. l'Unità, 2007-07-14, p. 9 — https://archivio.unita.news/assets/main/2007/07/14/page_009.pdf

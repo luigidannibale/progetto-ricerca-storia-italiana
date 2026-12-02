@@ -13,6 +13,36 @@
      "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md",
      "titolo": "Berlusconi, Silvio",
      "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md",
+     "titolo": "Giovinezza (1936–1961)",
+     "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md",
+     "titolo": "Il mattone (1961–1978)",
+     "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md",
+     "titolo": "Televisione e Milan (1978–1990)",
+     "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md",
+     "titolo": "Mondadori, legge Mammì, All Iberian (1988–1993)",
+     "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md",
+     "titolo": "Carriera politica (1994–2023)",
+     "pubblicatoIl": ""
+    },
+    {
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md",
+     "titolo": "Governi e leggi (1994–2011)",
+     "pubblicatoIl": ""
     }
    ],
    "eventi": [
@@ -319,6 +349,1334 @@
      "testo": "La CEDU respinge come manifestamente infondato il ricorso contro la condanna per frode fiscale, proseguito dagli eredi",
      "stato": "✅ ⚖️",
      "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+    },
+    {
+     "anno": 1936,
+     "circa": false,
+     "data": "1936-09-29",
+     "testo": "Nasce a Milano; la famiglia abita in via Volturno 60, nel quartiere Isola",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1940,
+     "circa": true,
+     "data": "anni '40",
+     "testo": "Durante la guerra il padre ripara in Svizzera; la madre sfolla con i figli a Oltrona di San Mamette (Como)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1957,
+     "circa": false,
+     "data": "1957",
+     "testo": "Il padre Luigi, alla Banca Rasini dagli anni '30, ne diventa direttore",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1950,
+     "circa": true,
+     "data": "anni '50",
+     "testo": "Maturità classica all'istituto salesiano Sant'Ambrogio di Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1961,
+     "circa": false,
+     "data": "1961",
+     "testo": "Laurea in Giurisprudenza all'Università Statale di Milano; tesi \"Il contratto di pubblicità per inserzione\", premiata dall'agenzia pubblicitaria Manzoni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1961,
+     "circa": false,
+     "data": "1961",
+     "testo": "Fonda con il costruttore Pietro Canali la Cantieri Riuniti Milanesi, la sua prima società edilizia",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1961,
+     "circa": false,
+     "data": "1961",
+     "testo": "Acquista per 190 milioni di lire un terreno in via Alciati, a Milano, con una fideiussione della Banca Rasini",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1973,
+     "circa": false,
+     "data": "1973",
+     "testo": "Il padre lascia la Banca Rasini per seguire gli affari del figlio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+    },
+    {
+     "anno": 1962,
+     "circa": false,
+     "data": "1962",
+     "testo": "Costituisce la Edilnord sas per costruire un quartiere residenziale a Brugherio, con capitali arrivati dalla Svizzera",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1960,
+     "circa": true,
+     "data": "anni '60",
+     "testo": "Marcello Dell'Utri allena il Torrescalla, squadra di calcio giovanile sponsorizzata dalla Edilnord, e diventa segretario di Berlusconi ([[DEL]])",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1965,
+     "circa": false,
+     "data": "1965-03-06",
+     "testo": "Sposa Carla Elvira Dall'Oglio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1966,
+     "circa": false,
+     "data": "1966",
+     "testo": "Nasce la figlia Marina",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1968,
+     "circa": false,
+     "data": "1968",
+     "testo": "Una nuova società, la Edilnord Centri Residenziali sas intestata a Lidia Borsani, acquista a Segrate per oltre 3 miliardi di lire l'area di 712.000 m² su cui sorgerà Milano 2",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1969,
+     "circa": false,
+     "data": "1969",
+     "testo": "Nasce il figlio Pier Silvio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1970,
+     "circa": false,
+     "data": "1970",
+     "testo": "A Roma Camillo Casati Stampa uccide la moglie Anna; la villa di Arcore passa alla figlia ed erede Anna Maria",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Costruzione di Milano 2 a Segrate, completata nel 1979",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Su pressione di Berlusconi e della Edilnord, le rotte degli aerei in decollo da Linate che sorvolavano Milano 2 vengono deviate",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Acquista Villa San Martino ad Arcore da Anna Maria Casati Stampa per mezzo miliardo di lire in azioni; Cesare Previti cura gli interessi della venditrice ([[PRE]])",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1970,
+     "circa": true,
+     "data": "anni '70",
+     "testo": "Marcello Dell'Utri amministra la società San Martino, intestataria della villa di Arcore ([[DEL]])",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974",
+     "testo": "A Milano 2 iniziano le trasmissioni via cavo di Telemilano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974-05",
+     "testo": "Tra il 16 e il 29 maggio, a Milano, incontro tra Berlusconi, Dell'Utri, Gaetano Cinà, Stefano Bontate, Mimmo Teresi e Francesco Di Carlo: secondo la condanna definitiva di Dell'Utri segna l'inizio dell'accordo di protezione con Cosa Nostra, con pagamenti proseguiti fino al 1992; Berlusconi non era imputato ([[DEL]])",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974",
+     "testo": "Secondo la stessa sentenza, Vittorio Mangano viene assunto ad Arcore tra maggio e giugno",
+     "stato": "⚖️",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1975,
+     "circa": false,
+     "data": "1975",
+     "testo": "Una bomba esplode nella villa di Berlusconi in via Rovani a Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1975,
+     "circa": false,
+     "data": "1975",
+     "testo": "Nasce a Roma la Fininvest",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1977,
+     "circa": false,
+     "data": "1977",
+     "testo": "Nominato Cavaliere del Lavoro",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1977,
+     "circa": false,
+     "data": "1977",
+     "testo": "Entra con una quota nella società del Giornale, il quotidiano fondato da Indro Montanelli",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1978,
+     "circa": false,
+     "data": "1978",
+     "testo": "Si iscrive alla loggia P2 di Licio Gelli, tessera n. 1816 ([[GEL]])",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974-07-09",
+     "testo": "Corte costituzionale, sentenza n. 225/1974: la riserva allo Stato delle trasmissioni radiotelevisive via etere non viola in linea di principio la Costituzione, ma le norme vigenti sono dichiarate illegittime perché prive delle garanzie necessarie",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974-07-09",
+     "testo": "Corte costituzionale, sentenza n. 226/1974: è illegittima la riserva allo Stato delle reti locali di televisione via cavo",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1974,
+     "circa": false,
+     "data": "1974",
+     "testo": "Nasce TeleMilano, televisione via cavo per il quartiere Milano 2 a Segrate",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1975,
+     "circa": false,
+     "data": "1975-04-14",
+     "testo": "Legge n. 103/1975, «Nuove norme in materia di diffusione radiofonica e televisiva»",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1976,
+     "circa": false,
+     "data": "1976-07-15",
+     "testo": "Corte costituzionale, sentenza n. 202/1976: è illegittima la riserva allo Stato nella parte in cui non consente, previa autorizzazione, impianti di trasmissione via etere di portata non eccedente l'ambito locale",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1976,
+     "circa": false,
+     "data": "1976",
+     "testo": "Berlusconi rileva TeleMilano per una lira simbolica, accollandosi circa 18 milioni di lire di debiti",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1978,
+     "circa": false,
+     "data": "1978",
+     "testo": "TeleMilano passa alle trasmissioni via etere sul canale 58 UHF (TeleMilano 58)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1980,
+     "circa": false,
+     "data": "1980",
+     "testo": "Nasce Canale 5, rete nazionale sviluppata a partire da TeleMilano 58",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1980,
+     "circa": false,
+     "data": "1980",
+     "testo": "Canale 5 acquista i diritti televisivi del Mundialito, torneo giocato in Uruguay tra dicembre 1980 e gennaio 1981, e raggiunge poi un accordo con la RAI per la trasmissione delle partite",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1981,
+     "circa": false,
+     "data": "1981-07-14",
+     "testo": "Corte costituzionale, sentenza n. 148/1981: la riserva allo Stato delle trasmissioni su scala nazionale resta legittima, perché senza una legge restano aperte le possibilità di monopolio od oligopolio privato",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1982,
+     "circa": false,
+     "data": "1982",
+     "testo": "Acquisto di Italia 1 dall'editore Edilio Rusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984",
+     "testo": "Acquisto di Rete 4 dalla Mondadori",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-10",
+     "testo": "Su ordine di pretori di più città, tra cui Roma e Torino, sono sequestrati impianti delle emittenti dei circuiti nazionali privati: le reti di Berlusconi vengono oscurate",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-10-20",
+     "testo": "Decreto-legge n. 694/1984 sulle trasmissioni radiotelevisive",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-11-28",
+     "testo": "La Camera accoglie le pregiudiziali di costituzionalità sul decreto n. 694/1984, che decade senza conversione",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1984,
+     "circa": false,
+     "data": "1984-12-06",
+     "testo": "Decreto-legge n. 807/1984: le emittenti private già in esercizio possono proseguire fino alla legge generale sul sistema radiotelevisivo, per non più di sei mesi; convertito con la legge 4 febbraio 1985, n. 10",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1985,
+     "circa": false,
+     "data": "1985-06-01",
+     "testo": "Decreto-legge n. 223/1985: il termine è prorogato al 31 dicembre 1985; convertito con la legge 2 agosto 1985, n. 397",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1986,
+     "circa": false,
+     "data": "1986",
+     "testo": "In Francia nasce La Cinq, promossa da Jérôme Seydoux e da Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1986,
+     "circa": false,
+     "data": "1986-02",
+     "testo": "Acquista il Milan",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1988,
+     "circa": false,
+     "data": "1988-07-13",
+     "testo": "Corte costituzionale, sentenza n. 826/1988: respinge o dichiara inammissibili le questioni sul decreto n. 807/1984 e sulla legge n. 10/1985, di cui sottolinea la natura provvisoria; al par. 17 osserva che il rischio di oligopolio paventato dalla Corte «si è trasformato in realtà»",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1989,
+     "circa": false,
+     "data": "1989",
+     "testo": "Il Milan vince la Coppa dei Campioni battendo 4-0 la Steaua Bucarest in finale",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990",
+     "testo": "Il Milan vince di nuovo la Coppa dei Campioni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-03-03",
+     "testo": "In Spagna inizia le trasmissioni Telecinco; il gruppo di Berlusconi è tra i primi proprietari",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-08-06",
+     "testo": "Legge n. 223/1990, «Disciplina del sistema radiotelevisivo pubblico e privato», nota come legge Mammì dal nome del ministro Oscar Mammì",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1992,
+     "circa": false,
+     "data": "1992-04-12",
+     "testo": "La Cinq cessa le trasmissioni dopo la liquidazione giudiziaria",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
+    },
+    {
+     "anno": 1988,
+     "circa": false,
+     "data": "1988",
+     "testo": "Fininvest acquista la Standa per circa 1.000 miliardi di lire",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1988,
+     "circa": false,
+     "data": "1988-05-10",
+     "testo": "Carlo De Benedetti (CIR) entra nella Mondadori alleandosi con parte degli eredi Formenton",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1988,
+     "circa": false,
+     "data": "1988",
+     "testo": "Accordo tra la CIR e la famiglia Formenton sulle azioni dei Formenton nella AMEF, la holding di controllo della Mondadori",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990",
+     "testo": "Berlusconi diventa presidente della Mondadori, dopo il passaggio degli eredi Formenton dalla parte di Fininvest",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-06-20",
+     "testo": "Lodo arbitrale (arbitri Pietro Rescigno, Natalino Irti, Carlo Maria Pratis): accertata la violazione del patto tra CIR e Formenton; Berlusconi lascia la presidenza della Mondadori",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-07",
+     "testo": "Il governo Andreotti VI pone la fiducia sulla legge Mammì; si dimettono cinque ministri della DC: Carlo Fracanzani, Calogero Mannino, Mino Martinazzoli, Sergio Mattarella, Riccardo Misasi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1990,
+     "circa": false,
+     "data": "1990-08-06",
+     "testo": "Legge n. 223/1990 (\"legge Mammì\"), \"Disciplina del sistema radiotelevisivo pubblico e privato\"",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1991,
+     "circa": false,
+     "data": "1991-01-24",
+     "testo": "La Corte d'appello di Roma (collegio Arnaldo Valente, Giovanni Paolini, Vittorio Metta relatore) annulla il lodo; il controllo della Mondadori resta a Fininvest",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1991,
+     "circa": false,
+     "data": "1991-04-29",
+     "testo": "Firmato l'accordo di spartizione mediato da Giuseppe Ciarrapico, imprenditore vicino a [[AND]]: la Repubblica, L'Espresso e i quotidiani locali alla CIR; il resto della Mondadori, con Panorama ed Epoca, a Fininvest",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1991,
+     "circa": false,
+     "data": "1991–1992",
+     "testo": "Pagamenti per oltre 20 miliardi di lire a [[CRA]] dalla società estera All Iberian, che l'accusa riconduceva a Fininvest; condanna in primo grado per finanziamento illecito, poi prescrizione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1992,
+     "circa": false,
+     "data": "1992-02-17",
+     "testo": "Arresto di Mario Chiesa a Milano: inizia l'inchiesta Mani pulite",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1993,
+     "circa": false,
+     "data": "1993",
+     "testo": "Arresto del dirigente Fininvest Aldo Brancher, nell'inchiesta sui 300 milioni di lire destinati al ministro della Sanità Francesco De Lorenzo",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1993,
+     "circa": false,
+     "data": "1993",
+     "testo": "Franco Tatò diventa amministratore delegato di Fininvest",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-12",
+     "testo": "Corte costituzionale, sentenza n. 420/1994: illegittimo, per la televisione, l'art. 15, comma 4, della legge 223/1990, il limite che consentiva a un solo soggetto tre reti nazionali",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-01-26",
+     "testo": "Annuncia l'ingresso in politica con un videomessaggio inviato ai telegiornali (\"L'Italia è il paese che amo\")",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-03-27",
+     "testo": "Elezioni politiche (27–28 marzo): vince il centrodestra; Forza Italia è il primo partito con il 21%",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-05",
+     "testo": "Nasce il primo governo Berlusconi, con una maggioranza che comprende Lega Nord e Alleanza nazionale",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-07",
+     "testo": "Presiede a Napoli il vertice del G7",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-11",
+     "testo": "Riceve un invito a comparire della Procura di Milano mentre presiede a Napoli una conferenza internazionale sulla criminalità organizzata",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-12-22",
+     "testo": "Si dimette da presidente del Consiglio dopo la rottura con la Lega Nord",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1996,
+     "circa": false,
+     "data": "1996-04",
+     "testo": "Elezioni politiche: il Polo per le libertà, guidato da Berlusconi, perde contro l'Ulivo di Romano Prodi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1999,
+     "circa": false,
+     "data": "1999-07",
+     "testo": "Entra al Parlamento europeo, dove resta fino al giugno 2001",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-05-13",
+     "testo": "Elezioni politiche: vince la Casa delle libertà, guidata da Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-06",
+     "testo": "Nasce il secondo governo Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-07",
+     "testo": "Ospita a Genova il vertice del G8",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-04-18",
+     "testo": "In una conferenza stampa a Sofia accusa Enzo Biagi, Michele Santoro e Daniele Luttazzi di un uso \"criminoso\" della televisione pubblica (il cosiddetto \"editto bulgaro\")",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-04-23",
+     "testo": "Nasce il terzo governo Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-04",
+     "testo": "Elezioni politiche: il centrodestra perde di misura contro l'Unione di Romano Prodi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-11-18",
+     "testo": "In piazza San Babila a Milano annuncia la nascita del Popolo della libertà, in cui far confluire Forza Italia",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-04",
+     "testo": "Elezioni politiche: vince il centrodestra guidato dal Popolo della libertà",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-05",
+     "testo": "Nasce il quarto governo Berlusconi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-03",
+     "testo": "Congresso fondativo del Popolo della libertà",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-07",
+     "testo": "Ospita all'Aquila il vertice del G8",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-07",
+     "testo": "Rottura con Gianfranco Fini, dichiarato incompatibile con il PdL; Fini dà vita a Futuro e libertà",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-11-12",
+     "testo": "Si dimette da presidente del Consiglio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-02-24",
+     "testo": "Elezioni politiche (24–25 febbraio): il PdL ottiene circa il 21,6% alla Camera; il Movimento 5 Stelle è il primo partito",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-04",
+     "testo": "Il PdL sostiene il governo di larghe intese guidato da Enrico Letta",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-08-01",
+     "testo": "La Cassazione rende definitiva la condanna a 4 anni per frode fiscale (diritti televisivi Mediaset), di cui 3 coperti da indulto",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-11-16",
+     "testo": "Il PdL torna a chiamarsi Forza Italia; Angelino Alfano e i contrari a togliere la fiducia al governo Letta fondano il Nuovo Centrodestra",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-11-27",
+     "testo": "Il Senato delibera la mancata convalida della sua elezione a senatore (decadenza), in applicazione del d.lgs. 235/2012 (legge Severino)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-01-18",
+     "testo": "Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: intesa su legge elettorale, riforma del Senato e del Titolo V",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2015,
+     "circa": false,
+     "data": "2015",
+     "testo": "Termina di scontare la pena con l'affidamento in prova ai servizi sociali, ridotta di 45 giorni per buona condotta",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2017,
+     "circa": false,
+     "data": "2017-04-13",
+     "testo": "Fininvest cede il Milan, di proprietà di Berlusconi da 31 anni, a una società dell'imprenditore cinese Yonghong Li",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-03-04",
+     "testo": "Elezioni politiche: nel centrodestra la Lega (circa 17,4%) supera Forza Italia (circa 14%)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-05",
+     "testo": "Il Tribunale di sorveglianza di Milano concede la riabilitazione; torna candidabile",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2018,
+     "circa": false,
+     "data": "2018-09-28",
+     "testo": "Fininvest acquista il Monza; Adriano Galliani ne diventa amministratore delegato",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2019,
+     "circa": false,
+     "data": "2019-05-26",
+     "testo": "Eletto al Parlamento europeo; a 82 anni è il deputato più anziano dell'Assemblea",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2022,
+     "circa": false,
+     "data": "2022-01-22",
+     "testo": "Rinuncia alla candidatura alla presidenza della Repubblica",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2022,
+     "circa": false,
+     "data": "2022-09-25",
+     "testo": "Eletto al Senato; Forza Italia ottiene l'8,1% alla Camera, Fratelli d'Italia il 26%",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2022,
+     "circa": false,
+     "data": "2022-10-14",
+     "testo": "Vengono pubblicati suoi appunti critici su Giorgia Meloni, scritti in Senato; Meloni risponde di non essere \"ricattabile\"",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2022,
+     "circa": false,
+     "data": "2022-10-18",
+     "testo": "Viene diffuso l'audio di una riunione di Forza Italia in cui dice di aver riallacciato i rapporti con Vladimir Putin",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2023,
+     "circa": false,
+     "data": "2023-06-12",
+     "testo": "Muore all'ospedale San Raffaele di Milano, a 86 anni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 2023,
+     "circa": false,
+     "data": "2023-06-14",
+     "testo": "Funerali di Stato nel Duomo di Milano",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-06-10",
+     "testo": "Governo I. Decreto-legge n. 357/1994 sulle disposizioni tributarie per la ripresa dell'economia e dell'occupazione; l'art. 3 esclude dal reddito d'impresa il 50% degli investimenti eccedenti la media dei cinque periodi precedenti. Convertito con la legge 8 agosto 1994, n. 489",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-07-14",
+     "testo": "Decreto-legge n. 440/1994, modifiche al codice di procedura penale in tema di misure cautelari, semplificazione dei procedimenti e diritto di difesa; decade per mancata conversione in legge",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 1994,
+     "circa": false,
+     "data": "1994-12-23",
+     "testo": "Legge n. 724/1994 (razionalizzazione della finanza pubblica): l'art. 39 prevede la definizione agevolata delle violazioni edilizie, estendendo le norme del condono del 1985 (legge n. 47/1985)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-09-25",
+     "testo": "Governo II. Decreto-legge n. 350/2001, con norme sull'emersione delle attività detenute all'estero; convertito con la legge 23 novembre 2001, n. 409",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-10-05",
+     "testo": "Legge n. 367/2001: ratifica dell'accordo con la Svizzera sull'assistenza giudiziaria in materia penale e modifiche al codice penale e al codice di procedura penale (legge sulle rogatorie)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2001,
+     "circa": false,
+     "data": "2001-10-18",
+     "testo": "Legge n. 383/2001, \"Primi interventi per il rilancio dell'economia\": il capo VI sopprime l'imposta sulle successioni e donazioni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-01-15",
+     "testo": "Decreto legislativo n. 9/2002: l'art. 7 inserisce nel codice della strada l'art. 126-bis, \"Patente a punti\", con 20 punti attribuiti al rilascio della patente",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-04-11",
+     "testo": "Decreto legislativo n. 61/2002, disciplina degli illeciti penali e amministrativi riguardanti le società commerciali, compreso il falso in bilancio (attuazione della legge delega n. 366/2001)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-07-30",
+     "testo": "Legge n. 189/2002 sull'immigrazione e l'asilo, detta Bossi-Fini dai nomi di Umberto Bossi e Gianfranco Fini: lega il permesso di soggiorno al contratto di lavoro e prevede l'espulsione con accompagnamento alla frontiera",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-10-09",
+     "testo": "Legge n. 222/2002, conversione del decreto-legge n. 195/2002 sulla legalizzazione del lavoro irregolare di cittadini extracomunitari",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-11-07",
+     "testo": "Legge n. 248/2002 (legge Cirami): modifica le norme del codice di procedura penale sulla rimessione del processo, che include i motivi di legittimo sospetto",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2002,
+     "circa": false,
+     "data": "2002-12-27",
+     "testo": "Legge finanziaria 2003 (n. 289/2002): l'art. 9 prevede la \"definizione automatica per gli anni pregressi\" delle imposte",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-01-16",
+     "testo": "Legge n. 3/2003, art. 51, \"Tutela della salute dei non fumatori\": divieto di fumo nei locali chiusi, salvo i locali privati non aperti al pubblico e quelli riservati ai fumatori; il divieto si applica dal 10 gennaio 2005 dopo una proroga",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-02-14",
+     "testo": "Legge n. 30/2003, delega al governo in materia di occupazione e mercato del lavoro; attuata con il decreto legislativo 10 settembre 2003, n. 276",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-03-28",
+     "testo": "Legge n. 53/2003, delega al governo per le norme generali sull'istruzione e l'istruzione e formazione professionale",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-06-20",
+     "testo": "Legge n. 140/2003 (lodo Schifani): sospende i processi penali nei confronti delle cinque più alte cariche dello Stato",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-09-30",
+     "testo": "Decreto-legge n. 269/2003, art. 32: definizione degli illeciti edilizi (condono) per le opere ultimate entro il 31 marzo 2003; convertito con la legge 24 novembre 2003, n. 326",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-12-15",
+     "testo": "Il presidente della Repubblica Carlo Azeglio Ciampi rinvia alle Camere la legge sul sistema radiotelevisivo e sulla RAI (legge Gasparri): rilievi sul termine per la verifica dell'Autorità per le comunicazioni, che di fatto prorogava la scadenza fissata dalla Corte costituzionale (sentenza n. 466/2002), sul rischio di posizioni dominanti nel sistema integrato delle comunicazioni e sulla raccolta pubblicitaria della stampa",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2003,
+     "circa": false,
+     "data": "2003-12-24",
+     "testo": "Decreto-legge n. 352/2003 sulla cessazione del regime transitorio della legge n. 249/1997; proroga al 30 aprile 2004 il termine per la verifica dell'Autorità per le comunicazioni. Convertito con la legge 24 febbraio 2004, n. 43",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-01-13",
+     "testo": "Corte costituzionale, sentenza n. 24/2004 (depositata il 20 gennaio): illegittimo l'art. 1, commi 1, 2 e 3, della legge n. 140/2003, per contrasto con gli artt. 3 e 24 della Costituzione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-02-19",
+     "testo": "Legge n. 40/2004, norme in materia di procreazione medicalmente assistita",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-05-03",
+     "testo": "Legge n. 112/2004 (legge Gasparri), norme di principio sul sistema radiotelevisivo e sulla RAI e delega per il testo unico della radiotelevisione, approvata dopo il rinvio del presidente della Repubblica",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-07-08",
+     "testo": "Corte costituzionale, sentenza n. 223/2004 (depositata il 15 luglio): illegittimo l'arresto obbligatorio previsto dall'art. 14, comma 5-quinquies, del testo unico sull'immigrazione, introdotto dalla legge n. 189/2002",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-07-20",
+     "testo": "Legge n. 215/2004, norme in materia di risoluzione dei conflitti di interessi",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-08-23",
+     "testo": "Legge n. 226/2004: le chiamate per il servizio di leva sono sospese dal 1° gennaio 2005",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-08-23",
+     "testo": "Legge n. 243/2004 sulle pensioni: nuovi requisiti di età e contributi per la pensione di anzianità dal 2008 e, per il 2004–2007, un incentivo ai lavoratori che rinviano il pensionamento",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2004,
+     "circa": false,
+     "data": "2004-12-16",
+     "testo": "Ciampi rinvia alle Camere la legge delega per la riforma dell'ordinamento giudiziario: rilievi sui poteri del ministro della Giustizia e sulla limitazione dei poteri del Consiglio superiore della magistratura",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-01-13",
+     "testo": "Corte costituzionale, sentenza n. 45/2005 (depositata il 28 gennaio): inammissibile il referendum per l'abrogazione totale della legge n. 40/2004",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-06-12",
+     "testo": "Referendum (12–13 giugno) su parti della legge n. 40/2004: non raggiunge il quorum e la legge resta in vigore",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-07-25",
+     "testo": "Governo III. Legge n. 150/2005, delega al governo per la riforma dell'ordinamento giudiziario",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-12-05",
+     "testo": "Legge n. 251/2005 (ex Cirielli) su attenuanti generiche, recidiva, usura e prescrizione",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2005,
+     "circa": false,
+     "data": "2005-12-21",
+     "testo": "Legge n. 270/2005 sull'elezione della Camera e del Senato (Porcellum), preparata dal ministro per le Riforme Roberto Calderoli",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-02-20",
+     "testo": "Legge n. 46/2006 (legge Pecorella) sull'inappellabilità delle sentenze di proscioglimento",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-02-21",
+     "testo": "Legge n. 49/2006, conversione del decreto-legge n. 272/2005; in sede di conversione vi è inserita la riforma della disciplina degli stupefacenti (legge Fini-Giovanardi), che non distingue tra droghe leggere e pesanti",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-06-25",
+     "testo": "Referendum costituzionale (25–26 giugno): respinta, con oltre il 61% di No, la riforma della seconda parte della Costituzione approvata dalla maggioranza alla fine del 2005",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2006,
+     "circa": false,
+     "data": "2006-10-03",
+     "testo": "Il decreto-legge n. 262/2006 (art. 2, comma 47) istituisce di nuovo l'imposta sulle successioni e donazioni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-01-24",
+     "testo": "Corte costituzionale, sentenza n. 26/2007 (depositata il 6 febbraio): illegittimo l'art. 1 della legge n. 46/2006 nella parte in cui esclude l'appello del pubblico ministero contro le sentenze di proscioglimento (art. 111 della Costituzione)",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2007,
+     "circa": false,
+     "data": "2007-12-24",
+     "testo": "Legge n. 247/2007: sostituisce le tabelle dei requisiti per la pensione di anzianità della legge n. 243/2004",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-05-23",
+     "testo": "Governo IV. Decreto-legge n. 92/2008 sulla sicurezza pubblica: introduce l'aggravante per chi commette un reato trovandosi illegalmente sul territorio nazionale (art. 61, n. 11-bis, codice penale). Convertito con la legge 24 luglio 2008, n. 125",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-05-27",
+     "testo": "Decreto-legge n. 93/2008: dal 2008 esclude dall'ICI l'abitazione principale; convertito con la legge 24 luglio 2008, n. 126. L'art. 1 è poi abrogato dal decreto-legge n. 201/2011",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-06-25",
+     "testo": "Decreto-legge n. 112/2008 su sviluppo economico, semplificazione, stabilizzazione della finanza pubblica e perequazione tributaria; convertito con la legge 6 agosto 2008, n. 133",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-07-23",
+     "testo": "Legge n. 124/2008 (lodo Alfano): sospende i processi penali nei confronti del presidente della Repubblica, dei presidenti delle Camere e del presidente del Consiglio",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2008,
+     "circa": false,
+     "data": "2008-09-01",
+     "testo": "Decreto-legge n. 137/2008 su istruzione e università: insegnante unico nella scuola primaria, valutazione del comportamento e voto numerico. Convertito con la legge 30 ottobre 2008, n. 169",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-04-01",
+     "testo": "Corte costituzionale, sentenza n. 151/2009 (depositata l'8 maggio): illegittimo il limite di tre embrioni da impiantare con un unico e contemporaneo impianto (art. 14 della legge n. 40/2004)",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-05-05",
+     "testo": "Legge n. 42/2009, delega al governo in materia di federalismo fiscale, in attuazione dell'art. 119 della Costituzione",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-07-15",
+     "testo": "Legge n. 94/2009 sulla sicurezza pubblica: introduce il reato di ingresso e soggiorno illegale (art. 10-bis del testo unico sull'immigrazione), punito con l'ammenda da 5.000 a 10.000 euro",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2009,
+     "circa": false,
+     "data": "2009-10-07",
+     "testo": "Corte costituzionale, sentenza n. 262/2009 (depositata il 19 ottobre): illegittimo l'art. 1 della legge n. 124/2008, per violazione degli artt. 3 e 138 della Costituzione",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-04-07",
+     "testo": "Legge n. 51/2010 sul legittimo impedimento a comparire in udienza",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-07-05",
+     "testo": "Corte costituzionale, sentenza n. 249/2010 (depositata l'8 luglio): illegittima l'aggravante dell'art. 61, n. 11-bis, del codice penale",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-07-05",
+     "testo": "Corte costituzionale, sentenza n. 250/2010 (depositata l'8 luglio): non fondate le questioni sul reato di ingresso e soggiorno illegale",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2010,
+     "circa": false,
+     "data": "2010-12-30",
+     "testo": "Legge n. 240/2010 sull'organizzazione delle università, il personale accademico e il reclutamento; in vigore dal 29 gennaio 2011",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-01-13",
+     "testo": "Corte costituzionale, sentenza n. 23/2011 (depositata il 25 gennaio): illegittimi l'art. 1, comma 4, della legge n. 51/2010 e il comma 3 nella parte in cui non prevede che il giudice valuti in concreto l'impedimento",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-06-12",
+     "testo": "Referendum (12–13 giugno): raggiunto il quorum. Abrogate le norme residue della legge n. 51/2010 sul legittimo impedimento e i commi 1 e 8 dell'art. 5 del decreto-legge n. 34/2011 sulla produzione di energia nucleare",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-07-06",
+     "testo": "Decreto-legge n. 98/2011 per la stabilizzazione finanziaria; convertito con la legge 15 luglio 2011, n. 111",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-08-13",
+     "testo": "Decreto-legge n. 138/2011, ulteriori misure per la stabilizzazione finanziaria e lo sviluppo; convertito con la legge 14 settembre 2011, n. 148",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2011,
+     "circa": false,
+     "data": "2011-09-06",
+     "testo": "Decreto legislativo n. 159/2011, codice delle leggi antimafia e delle misure di prevenzione (attuazione della legge n. 136/2010)",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2013,
+     "circa": false,
+     "data": "2013-12-04",
+     "testo": "Corte costituzionale, sentenza n. 1/2014 (depositata il 13 gennaio 2014): illegittimi il premio di maggioranza senza soglia minima di voti, alla Camera e al Senato, e le liste che non consentono di esprimere una preferenza",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-02-12",
+     "testo": "Corte costituzionale, sentenza n. 32/2014: illegittimi gli artt. 4-bis e 4-vicies ter del decreto-legge n. 272/2005, perché inseriti in sede di conversione senza nesso con il decreto (art. 77 della Costituzione); torna in vigore la legge Iervolino-Vassalli, come modificata dal referendum del 1993",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2014,
+     "circa": false,
+     "data": "2014-04-09",
+     "testo": "Corte costituzionale, sentenza n. 162/2014 (depositata il 10 giugno): illegittimo il divieto di fecondazione eterologa per le coppie con sterilità o infertilità assolute e irreversibili",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2015,
+     "circa": false,
+     "data": "2015-05-14",
+     "testo": "Corte costituzionale, sentenza n. 96/2015 (depositata il 5 giugno): illegittima l'esclusione dalla procreazione assistita delle coppie fertili portatrici di malattie genetiche trasmissibili gravi",
+     "stato": "✅ ⚖️",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+    },
+    {
+     "anno": 2015,
+     "circa": false,
+     "data": "2015-05-27",
+     "testo": "Legge n. 69/2015: l'art. 9 sostituisce l'art. 2621 del codice civile (false comunicazioni sociali), con la reclusione da uno a cinque anni",
+     "stato": "✅",
+     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
     }
    ]
   },

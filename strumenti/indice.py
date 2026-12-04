@@ -157,6 +157,14 @@ def genera(radice: Path, avvisi=None) -> dict:
                 elif percorso not in testi:
                     testi[percorso] = intero.read_text(encoding='utf-8')
                     errori += [f'{percorso}: {e}' for e in controlla(testi[percorso], rimandi)]
+            if c.get('foto'):
+                foto = str(c['foto'])
+                if not re.fullmatch(r'casi-di-studio/[^?#:\\]+\.(jpg|jpeg|png|webp)', foto) or radice / 'casi-di-studio' not in (radice / foto).resolve().parents:
+                    errori.append(f'{p.name}: foto non ammessa: {foto}')
+                elif not (radice / foto).is_file():
+                    errori.append(f'{p.name}: foto mancante: {foto}')
+                if vuoto(c.get('fotoCredito')):
+                    errori.append(f'{p.name}: foto senza fotoCredito (autore e licenza)')
             for f in c.get('fili', []):
                 nome = f'{p.name}, filo {f.get("id")}'
                 if f.get('certezza') not in CERTEZZE:

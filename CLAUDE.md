@@ -4,23 +4,23 @@ Sito statico (GitHub Pages da `main`) con le schede pubbliche dei casi. Si lavor
 
 ## Regole
 - Formato e soglia di verifica: `docs/formato-scheda.md` (vincolante).
-- Sorgenti di ricerca: cartella `sorgenti/` (NON versionata: contiene nodi aperti e ipotesi; non va mai committata).
+- Sorgenti di ricerca: cartella `sorgenti/` (NON versionata: contiene nodi aperti e ipotesi; non va mai committata). Una cartella per caso, `sorgenti/<caso>/` (stesso nome di `casi-di-studio/<caso>/`; le persone con il cognome, es. `dell-utri`), con tre sottocartelle: `originali/` (file del Project, con il nome della pagina pubblica), `rapporti/`, `non-verificati/`.
 - Lingua italiana, tono neutro, nessun giudizio. Prescrizione, amnistia, archiviazione ≠ assoluzione. Berlusconi non fu imputato nel processo Dell'Utri.
 - Ogni link citato va aperto e letto; conta solo se conferma la voce. Wikipedia mai. Voce sotto soglia: nuova ricerca, poi esclusione.
 - Non inventare fonti, numeri o citazioni. Date discordanti: pubblicare solo ciò su cui le fonti concordano (es. solo anno).
 - Da confermare con l'utente: testo integrale di sentenze su siti terzi (eius.it, PDF di giornali) contato come istituzionale.
 
 ## Procedimento per un file
-1. Leggi la sorgente in `sorgenti/` e `docs/formato-scheda.md`.
+1. Leggi la sorgente in `sorgenti/<caso>/originali/` e `docs/formato-scheda.md`.
 2. Elenca le affermazioni di fatto; verifica con WebFetch/WebSearch (soglia B).
 3. Scrivi la pagina pubblica in `casi-di-studio/<caso>/<file>.md` e aggiungila a `file[]` in `casi/<SIGLA>.json` (percorso, titolo, pubblicatoIl "").
-4. Scrivi il rapporto in `sorgenti/rapporti/<file>.md` (non versionato) con voci tenute, link illeggibili, fonti nuove, dubbi. Le voci escluse vanno in `sorgenti/non-verificati/<file>.md`, sezione "## Eventi non verificati": per ognuna motivo, fonti provate, data dell'ultima ricerca. Quando una voce supera la soglia, passa nella pagina pubblica e si toglie da lì. Mai nelle pagine pubbliche (il repo è pubblico).
+4. Scrivi il rapporto in `sorgenti/<caso>/rapporti/<file>.md` (non versionato) con voci tenute, link illeggibili, fonti nuove, dubbi. Le voci escluse vanno in `sorgenti/<caso>/non-verificati/<file>.md`, sezione "## Eventi non verificati": per ognuna motivo, fonti provate, data dell'ultima ricerca. Quando una voce supera la soglia, passa nella pagina pubblica e si toglie da lì. Mai nelle pagine pubbliche (il repo è pubblico).
 5. Controlli: `python3 strumenti/indice.py` (deve chiudere senza errori), `node --test test/logica.test.js`, `python3 -m unittest discover -s strumenti`, `python3 test/anteprima.py`.
 6. Commit su `develop`, push. L'utente approva prima di `main`.
 
 ## Lavoro in corso: caso BER (Silvio Berlusconi)
-Fatta: `casi-di-studio/berlusconi/berlusconi-silvio.md` (pagina principale).
-Da fare, una pagina per riga (sorgente da scaricare dal Project "Storia Italiana Recente" in `sorgenti/`):
+Fatte tutte le pagine (principale `berlusconi-silvio.md` + le sei sotto). Restano: i dubbi in `sorgenti/berlusconi/rapporti/` (sezioni "Dubbi"), le divergenze di `00-scheda-caso.md` §4c non ancora applicate, `pubblicatoIl` vuoto in `casi/BER.json`.
+Pagine e sorgenti (in `sorgenti/berlusconi/originali/`, scaricate dal Project "Storia Italiana Recente"):
 
 | Pagina pubblica | Sorgente |
 |---|---|

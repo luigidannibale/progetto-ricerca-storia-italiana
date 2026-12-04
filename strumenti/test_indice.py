@@ -60,6 +60,17 @@ class Indice(unittest.TestCase):
     def test_percorso_fuori(self):
         self.errore('percorso', caso(file=[{'percorso': 'casi-di-studio/../../x.md', 'titolo': 'x'}]))
 
+    def test_foto(self):
+        self.errore('foto mancante', caso(foto='casi-di-studio/x.jpg', fotoCredito='c'))
+        self.errore('foto non ammessa', caso(foto='casi-di-studio/../x.jpg', fotoCredito='c'))
+        self.errore('foto non ammessa', caso(foto='https://x.it/a.jpg', fotoCredito='c'))
+        d = self.radice(caso(foto='casi-di-studio/a.jpg'))
+        (d / 'casi-di-studio/a.jpg').write_bytes(b'x')
+        with self.assertRaisesRegex(ValueError, 'fotoCredito'):
+            genera(d)
+        (d / 'casi/0.json').write_text(json.dumps(caso(foto='casi-di-studio/a.jpg', fotoCredito='c')))
+        self.assertEqual(genera(d)['casi'][0]['foto'], 'casi-di-studio/a.jpg')
+
     def test_filo_non_valido(self):
         self.errore('certezza', caso(fili=[filo(certezza='forse')]))
         self.errore('motivo', caso(fili=[filo(motivo='')]))

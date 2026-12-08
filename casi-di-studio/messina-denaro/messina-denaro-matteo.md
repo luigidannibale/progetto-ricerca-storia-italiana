@@ -3,7 +3,7 @@
 **Ultima verifica:** 2026-12-08
 
 ## Profilo
-- Nato a Castelvetrano (Trapani) nel 1962, figlio di Francesco, detto "don Ciccio". [3] [4] [5]
+- Nato a Castelvetrano (Trapani) il 26 aprile 1962, figlio di Francesco, detto "don Ciccio". [3] [4] [5] [140] [141]
 - Capo mafioso, rimase latitante per circa trent'anni fino all'arresto del 16 gennaio 2023. [8] [10]
 - Condannato all'ergastolo come mandante delle stragi di Capaci e via D'Amelio (1992), in primo grado nel 2020 e in appello nel 2023; la sentenza d'appello non è definitiva. [12] [13] [14] [15]
 - Condannato all'ergastolo anche per il sequestro e l'omicidio di Giuseppe Di Matteo (1993–1996) e per gli attentati del 1993 a Firenze, Roma e Milano. [1] [6] [31] [32]
@@ -80,7 +80,7 @@
 
 ## Note
 - La cronologia non descrive come si siano chiusi i procedimenti dopo la morte.
-- Il giorno di nascita e la data d'inizio della latitanza non sono indicati: le fonti non concordano. Dal 2 giugno 1993 il nome è nell'elenco dei ricercati.
+- La data d'inizio della latitanza non è indicata: le fonti non concordano. Dal 2 giugno 1993 il nome è nell'elenco dei ricercati.
 - Quando le fonti divergono sull'entità di una pena (Luppino) si indica la misura approssimata.
 
 
@@ -224,3 +224,5 @@
 137. La Sicilia, "Mafia, confermata condanna per i parenti di Matteo Messina Denaro", 2018-04-16 — https://www.lasicilia.it/news/trapani/936644/mafia-confermata-condanna-per-i-parenti-di-matteo-messina-denaro.html
 138. La Sicilia, "Confermata la condanna a 14 anni per Rosalia Messina Denaro", 2026-01-23 — https://www.lasicilia.it/news/cronaca/3014810/confermata-in-appello-la-condanna-a-14-anni-per-associazione-mafiosa-per-rosalia-messina-denaro.html
 139. LiveSicilia, "Rosalia Messina Denaro donna boss, condannata a 14 anni", 2026-01-23 — https://livesicilia.it/?p=1926564
+140. Avvenire (ANSA), "Chi è Messina Denaro. Il primo omicidio a 18 anni", 2023-01-16 — https://www.avvenire.it/attualita/chi-e-messina-denaro-il-primo-omicidio-a-18-anni_64763
+141. RSI, "Ecco chi è il boss Matteo Messina Denaro", 2023-01-16 — https://www.rsi.ch/info/mondo/Ecco-chi-%C3%A8-il-boss-Matteo-Messina-Denaro--1808587.html

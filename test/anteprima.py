@@ -36,9 +36,7 @@ with sync_playwright() as p:
         for nome, h in [('archivio', '#archivio-DEL'), ('lavagna', '#lavagna')]:
             g.goto(url + h); g.wait_for_timeout(600); g.screenshot(path=str(qui / f'.superpowers/{nome}-{w}.png'))
             print(nome, w, 'larghezza', g.evaluate('document.querySelector("main").scrollWidth'))
-        if w == 1280:
-            g.click('[data-arco="0"]', force=True) if False else g.click('[data-nodo="caso:DEL"]')
-            print('pannello:', g.inner_text('#pannello').replace('\n', ' | ')[:200])
+        verifica(f'lavagna in cantiere {w}', g.locator('.cantiere').is_visible() and g.locator('#tela').is_hidden() and 'Lavori in corso' in g.inner_text('#lavagna'))
         g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500)
         ic = g.locator('#lettore .icona').first; ic.focus()
         verifica(f'icone {w}', ic.get_attribute('tabindex') == '0' and ic.get_attribute('title') == ic.get_attribute('aria-label') == 'Confermato da fonti verificate'
@@ -63,8 +61,7 @@ with sync_playwright() as p:
         g.click('[data-ev="0"]'); print('punto:', g.inner_text('#biglietto').replace('\n', ' ')[:60])
         g.click('[data-anno="1990"]'); print('anno:', g.locator('#biglietto li').count())
         g.focus('[data-ev="1"]'); g.keyboard.press('Enter'); print('tastiera:', g.inner_text('#biglietto').replace('\n', ' ')[:40])
-        g.click('#temi a >> nth=0') if g.locator('#temi a').count() else g.click('#nomi a >> nth=0'); g.wait_for_timeout(400)
-        print('nodo:', g.inner_text('#pannello').replace('\n', ' | ')[:80]); print('PWN:', g.evaluate('window.PWN || null'))
+        verifica(f'niente mini lavagna {w}', g.locator('#mini').count() == 0 and g.locator('#nomi a, #temi a').count() == 0); print('PWN:', g.evaluate('window.PWN || null'))
         g.goto(url + '#lavagna-%E0%A4'); g.wait_for_timeout(300)
     (d / 'casi/rimandi.json').unlink(); g = pagina(); g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500)
     verifica('senza rimandi.json', 'MOR (non ancora pubblicata)' in g.inner_text('#lettore') and g.inner_text('#lettore a[href="#archivio-PRE"]') == 'PRE')

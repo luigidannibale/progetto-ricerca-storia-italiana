@@ -62,7 +62,7 @@ blockquote{border-left:4px solid var(--cartella);margin:8px 0;padding:2px 12px}p
 #pannello{position:absolute;right:10px;bottom:10px;width:min(360px,calc(100% - 20px));max-height:60%;overflow:auto}
 #pannello li{margin-bottom:10px}
 #scrivania{display:grid;gap:18px;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start}#scrivania>section{min-width:0}
-.tempo{grid-column:1/-1}.fascicoli,.mini{grid-column:span 7;color:var(--carta)}.nomi,.temi{grid-column:span 5}.mini,.temi{align-self:stretch}
+.tempo{grid-column:1/-1}.fascicoli{grid-column:1/-1;color:var(--carta)}.nomi,.temi{grid-column:span 6;align-self:stretch}
 .testa{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}#scrivania h2{font-size:24px}
 .fascicoli .cartella{color:var(--inchiostro)}.cartella .timbro{font-size:12px;white-space:nowrap}
 #legendaTempo{margin:0;font-size:14px}.scorri{overflow-x:auto}.scorri svg{display:block;width:100%;min-width:760px}.scorri text{font:15px var(--timbro);fill:var(--inchiostro)}
@@ -70,7 +70,11 @@ blockquote{border-left:4px solid var(--cartella);margin:8px 0;padding:2px 12px}p
 .biglietto{border-top:1px dashed #1f2a4466;padding-top:12px;margin-top:8px}.biglietto ul{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto}.biglietto li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;padding:4px 0}
 .marca{font:700 13px var(--timbro);color:var(--foglio);padding:1px 6px;border-radius:2px;white-space:nowrap}
 .lista{list-style:none;margin:0;padding:0}.lista li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;padding:7px 0;border-bottom:1px solid #1f2a4422}.lista li span{display:flex;gap:4px;flex-wrap:wrap}
-details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}#mini{display:block;border:1px solid #fff3;border-radius:3px;background:radial-gradient(#ffffff14 1px,transparent 1.5px) 0 0/22px 22px;min-height:120px}#mini svg{display:block;width:100%;max-height:340px}#mini p{padding:12px;color:var(--carta)}#mini text{font-family:var(--titoli);fill:var(--inchiostro)}
+details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
+.cantiere{height:100%;display:grid;place-content:center;gap:28px;padding:20px;text-align:center}
+.nastro{height:34px;margin:0 -16px;background:repeating-linear-gradient(-45deg,#F2C230 0 26px,#1b1b1b 26px 52px);box-shadow:0 3px 0 #0004}.nastro:first-child{transform:rotate(-2deg)}.nastro:last-child{transform:rotate(1.5deg)}
+.cartello{justify-self:center;max-width:30em;background:#F2C230;border:6px solid #1b1b1b;border-radius:6px;padding:22px 28px;box-shadow:0 5px 0 #0005}
+.cartello h2{font-size:clamp(30px,6vw,46px);text-transform:uppercase;letter-spacing:.04em}.cartello p{margin:6px 0 0;font-size:18px}.cartello .segno{font-size:52px;line-height:1}
 @media(max-width:760px){#scrivania>section{grid-column:1/-1}.biglietto li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}#elenco{max-height:230px;overflow:auto}}
 </style></head><body>
 <header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#scrivania">Scrivania</a><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
@@ -81,7 +85,6 @@ details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
 <section class="tempo foglio"><div class="testa"><h2>Linea del tempo</h2><label>Caso <select id="filtroCaso"></select></label></div><p id="legendaTempo"></p><div class="scorri" id="linea"></div><div class="biglietto" id="biglietto" aria-live="polite"></div></section>
 <section class="fascicoli"><div class="testa"><h2>Ultimi fascicoli</h2><a href="#archivio">tutto l’archivio</a></div><div class="griglia" id="ultimi"></div></section>
 <section class="nomi foglio"><h2>Nomi che ritornano</h2><div id="nomi"></div></section>
-<section class="mini"><div class="testa"><h2>Lavagna</h2><a href="#lavagna">apri a tutto schermo</a></div><a href="#lavagna" id="mini" aria-label="Apri la lavagna"></a></section>
 <section class="temi foglio"><h2>Temi in comune</h2><div id="temi"></div></section></section>
 <section class="vista" id="archivio" hidden><div class="archivio">
 <div><form class="filtri" id="filtri">
@@ -89,8 +92,9 @@ details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
 </form><ul id="elenco"></ul></div>
 <div><div id="fascicolo"></div><article id="lettore" class="foglio" hidden></article></div></div></section>
 <section id="lavagna" hidden>
-<svg id="tela" tabindex="0" aria-label="Lavagna dei collegamenti. Frecce per spostarsi, più e meno per lo zoom."><g id="mondo"></g></svg>
-<details class="comandi foglio" id="comandi" open><summary>Fili e filtri</summary>
+<div class="cantiere"><div class="nastro"></div><div class="cartello"><div class="segno" aria-hidden="true">🚧</div><h2>Lavori in corso</h2><p>La lavagna dei collegamenti tra i casi è in costruzione.</p><p><a href="#scrivania">Torna alla scrivania</a></p></div><div class="nastro"></div></div>
+<svg hidden id="tela" tabindex="0" aria-label="Lavagna dei collegamenti. Frecce per spostarsi, più e meno per lo zoom."><g id="mondo"></g></svg>
+<details hidden class="comandi foglio" id="comandi" open><summary>Fili e filtri</summary>
 <p><b>accertato</b>: fatto dichiarato tale dalla scheda; <b>ipotesi</b>: non accertato; <b>tematico</b>: accostamento, non un rapporto provato.</p>
 <div><label><input type="checkbox" id="c-accertato" checked><span class="tratto"></span>accertato</label><label><input type="checkbox" id="c-ipotesi" checked><span class="tratto ipotesi"></span>ipotesi</label><label><input type="checkbox" id="c-tematico" checked><span class="tratto tematico"></span>tematico</label></div>
 <div><label><input type="checkbox" id="t-persona" checked>persone</label><label><input type="checkbox" id="t-organizzazione" checked>organizzazioni</label><label><input type="checkbox" id="t-luogo" checked>luoghi</label><label><input type="checkbox" id="t-evento" checked>eventi</label><label><input type="checkbox" id="t-tema">temi</label></div>
@@ -359,23 +363,14 @@ $('filtroCaso').addEventListener('change',()=>{
 });
 function comune(id,campi,vuoto){
   const l=L.inComune(dati.casi,dati.tag,campi);
-  const riga=v=>`<li><a href="#lavagna-${E(encodeURIComponent(v.id))}">${E(v.nome)}</a><span>${v.sigle.map(marca).join('')}</span></li>`;
+  const riga=v=>`<li>${E(v.nome)}<span>${v.sigle.map(marca).join('')}</span></li>`;
   $(id).innerHTML=l.length?`<ul class="lista">${l.slice(0,6).map(riga).join('')}</ul>${l.length>6?`<details><summary>altri ${l.length-6}</summary><ul class="lista">${l.slice(6).map(riga).join('')}</ul></details>`:''}`:`<p>${caricato?vuoto:'Apro l’archivio…'}</p>`;
-}
-function mini(){
-  const g=L.grafo(dati.casi,dati.tag,dati.fili),p=L.disposizione(g),q=Object.values(p),el=$('mini');
-  if(!q.length){el.innerHTML=`<p>${caricato?'La lavagna si riempirà con i casi pubblicati.':'Apro l’archivio…'}</p>`;return}
-  const xs=q.map(v=>v.x),ys=q.map(v=>v.y),a=Math.min(...xs)-125,b=Math.min(...ys)-45,nomi=g.nodi.length<=12;
-  el.innerHTML=`<svg viewBox="${a} ${b} ${Math.max(...xs)+125-a} ${Math.max(...ys)+45-b}" aria-hidden="true">`
-  +g.archi.map(r=>`<line x1="${p[r.da].x}" y1="${p[r.da].y}" x2="${p[r.a].x}" y2="${p[r.a].y}" stroke="${r.certezza==='tematico'?'#c9ccc8':'#ff5a4d'}" stroke-width="${r.certezza==='tematico'?2:5}"${r.certezza==='ipotesi'?' stroke-dasharray="9 8"':''}/>`).join('')
-  +g.nodi.map(n=>{const v=p[n.id],caso=n.tipo==='caso',w=caso?150:176,h=caso?60:40;return `<rect x="${v.x-w/2}" y="${v.y-h/2}" width="${w}" height="${h}" rx="3" fill="${caso?'#C9A66B':'#E8E6DC'}"/>${caso||nomi?`<text x="${v.x}" y="${v.y+(caso?9:6)}" text-anchor="middle" font-size="${caso?28:18}">${E(caso?n.sigla:corto(n.nome,22))}</text>`:''}`}).join('')+'</svg>';
 }
 function scrivania(){
   tempo();
   $('ultimi').innerHTML=L.ultimiCasi(dati.casi,4).map(c=>`<a class="cartella" href="#archivio-${E(c.sigla)}">${marca(c.sigla)}<h3>${E(c.titolo)}</h3><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></a>`).join('')||`<p class="vuoto">${caricato?'Nessun caso pubblicato.':'Apro l’archivio…'}</p>`;
   comune('nomi',['persone','organizzazioni'],'Compariranno quando due casi condividono un nome.');
   comune('temi',['temi'],'Compariranno quando due casi condividono un tema.');
-  mini();
 }
 function vaiAlNodo(id){
   const tipo=id.startsWith('nodo:')?id.slice(5).split('.')[0]:'';
@@ -391,7 +386,7 @@ function disegna(){
   for(const n of ['scrivania','archivio','lavagna'])$(n).hidden=n!==base;
   document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+base?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(base==='scrivania')scrivania();else if(base==='archivio'){elenco();fascicolo()}
-  else{$('pannello').hidden=true;if(v.startsWith('lavagna-')&&caricato){let id='';try{id=decodeURIComponent(v.slice(8))}catch{}vaiAlNodo(id)}else lavagna()}
+  // shortcut: lavagna in cantiere, la tela non si disegna; per riaprirla togliere .cantiere e gli hidden di #tela e #comandi e ripristinare qui vaiAlNodo/lavagna
 }
 addEventListener('hashchange',disegna);disegna();
 (async()=>{

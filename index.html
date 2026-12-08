@@ -32,7 +32,7 @@ section.vista{padding:20px 16px;max-width:1200px;margin:auto}[hidden]{display:no
 .cartella{position:relative;display:block;width:100%;text-align:left;background:var(--cartella);border:0;border-radius:0 6px 6px 6px;padding:12px;margin-top:14px;text-decoration:none;color:inherit}
 .cartella::before{content:"";position:absolute;left:0;top:-10px;width:70px;height:10px;background:var(--cartella);border-radius:6px 6px 0 0}
 .cartella h3{font-size:22px;margin:6px 0}.cartella p{margin:6px 0}
-.riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chiudi{margin-left:auto;text-decoration:none;font-size:14px;padding:3px 10px}
 .griglia{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
 .archivio{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}
 .filtri{display:grid;gap:8px}.filtri input,.filtri select{width:100%;padding:7px;border:0;border-radius:3px;background:var(--foglio)}
@@ -251,7 +251,7 @@ function fascicolo(){
   if(!f.some(x=>x.percorso===percorso))percorso=principale?.percorso||'';
   const bottone=(x,pin='')=>`<button data-file="${E(x.percorso)}"${pin?' class="puntina"':''}${x.percorso===percorso?' aria-current="true"':''} title="${E(x.percorso)}">${pin}${E(pin&&x.titolo===c.titolo?'Sinossi':x.titolo||x.percorso.split('/').pop())}${x.pubblicatoIl?`<br><small>pubblicato ${E(x.pubblicatoIl)}</small>`:''}</button>`;
   const foto=typeof c.foto==='string'&&/^casi-di-studio\/[^?#:\\]+\.(jpe?g|png|webp)$/.test(c.foto)&&!c.foto.split('/').includes('..');
-  el.innerHTML=`${c.pensiero?`<section class="taccuino" aria-label="Perché studio questo caso">${String(c.pensiero).split(/\n\s*\n/).map(p=>`<p>${E(p)}</p>`).join('')}<p class="firma">Luigi</p></section>`:''}<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></div><div class="riga titolo"><h2>${E(c.titolo)}</h2>${principale?bottone(principale,'<span aria-hidden="true">📌</span> '):''}</div>${foto?`<figure class="foto"><img src="${E(encodeURI(c.foto))}" alt="Ritratto di ${E(c.titolo)}"><figcaption>${E(c.fotoCredito||'')}</figcaption></figure>`:''}<p>${[c.periodo,c.pubblicatoIl&&`pubblicato il ${c.pubblicatoIl}`].filter(Boolean).map(E).join(' · ')}</p>
+  el.innerHTML=`${c.pensiero?`<section class="taccuino" aria-label="Perché studio questo caso">${String(c.pensiero).split(/\n\s*\n/).map(p=>`<p>${E(p)}</p>`).join('')}<p class="firma">Luigi</p></section>`:''}<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span><a class="btn chiudi" href="#archivio" aria-label="Chiudi il fascicolo">Chiudi ✕</a></div><div class="riga titolo"><h2>${E(c.titolo)}</h2>${principale?bottone(principale,'<span aria-hidden="true">📌</span> '):''}</div>${foto?`<figure class="foto"><img src="${E(encodeURI(c.foto))}" alt="Ritratto di ${E(c.titolo)}"><figcaption>${E(c.fotoCredito||'')}</figcaption></figure>`:''}<p>${[c.periodo,c.pubblicatoIl&&`pubblicato il ${c.pubblicatoIl}`].filter(Boolean).map(E).join(' · ')}</p>
   ${altri.length?`<h3>Altri file (${altri.length})</h3><div class="filo">${altri.map(x=>bottone(x)).join('')}</div>`:''}</div>`;
   leggi(f.find(x=>x.percorso===percorso));
 }
@@ -398,7 +398,7 @@ function vaiAlNodo(id){
 }
 function disegna(){
   const v=location.hash.slice(1),base=/^lavagna(-|$)/.test(v)?'lavagna':/^(archivio|file-)/.test(v)?'archivio':'scrivania';
-  if(v.startsWith('archivio-')){sigla=v.slice(9);aperto=null}
+  if(/^archivio(-|$)/.test(v)){sigla=v.slice(9);aperto=null}// #archivio da solo = nessun caso aperto
   if(v.startsWith('file-')){const p=decodeURIComponent(v.slice(5)).replace(/~/g,'/'),c=dati.casi.find(c=>c.sigla===sigla&&c.file.some(f=>f.percorso===p))||casoDi(p);if(c){sigla=c.sigla;percorso=p;aperto=null}}
   for(const n of ['scrivania','archivio','lavagna'])$(n).hidden=n!==base;
   document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+base?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));

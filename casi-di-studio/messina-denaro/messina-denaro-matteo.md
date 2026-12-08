@@ -13,6 +13,7 @@
 | Data | Evento | Stato | Fonti |
 |---|---|---|---|
 | 1962 | Nasce a Castelvetrano (Trapani), figlio di Francesco, detto "don Ciccio" | ✅ | [3] [4] [5] |
+| 1962 | Dalla scrivania del sindaco di Castelvetrano scompare l'Efebo di Selinunte; secondo le fonti gli inquirenti sospettarono Francesco Messina Denaro, padre di Matteo. La statua è recuperata a Foligno nel 1968 | ✅ | [91] [92] |
 | 1989 | Prima denuncia a suo carico per associazione mafiosa | ✅ | [33] [34] |
 | 1990 | Il procuratore di Marsala Paolo Borsellino chiede misure di prevenzione contro il padre, Francesco Messina Denaro; il tribunale di Trapani respinge il divieto di soggiorno. Nello stesso anno viene emesso un ordine di cattura per associazione mafiosa e il padre diventa latitante | ✅ | [35] [33] |
 | 1991 | Secondo il collaboratore Vincenzo Sinacori, riportato dalla sentenza della Corte d'assise di Firenze, in autunno si tiene a Castelvetrano una riunione con Salvatore Riina, Mariano Agate, i fratelli Graviano e Matteo Messina Denaro, in cui si discute di attentati contro Falcone, Martelli e Costanzo | ⚖️ | [36] [12] |
@@ -20,48 +21,66 @@
 | 1992-05-23 | Strage di Capaci: muoiono il giudice Giovanni Falcone, la moglie Francesca Morvillo e gli agenti di scorta Vito Schifani, Antonio Montinaro e Rocco Dicillo. Messina Denaro è poi condannato all'ergastolo come uno dei mandanti | ✅ ⚖️ | [38] [12] [13] [14] |
 | 1992-07-19 | Strage di via D'Amelio: muoiono il giudice Paolo Borsellino e gli agenti di scorta Agostino Catalano, Vincenzo Li Muli, Eddie Walter Cosina, Claudio Traina ed Emanuela Loi. Messina Denaro è poi condannato all'ergastolo come uno dei mandanti | ✅ ⚖️ | [38] [12] [13] [14] |
 | 1992-09-14 | A Mazara del Vallo un commando di Cosa nostra spara contro il commissario Rino Germanà, che risponde al fuoco, si getta in mare e sopravvive. Secondo il racconto di Germanà nell'auto c'erano Messina Denaro, Giuseppe Graviano e Leoluca Bagarella; secondo il collaboratore Fabio Tranchina, dopo l'agguato Graviano e Messina Denaro dissero che il bersaglio era ancora vivo | ✅ | [39] [40] [33] |
+| 1993 | A Santa Flavia (Palermo) si tengono riunioni sulla preparazione degli attentati nel continente. Secondo il collaboratore Gaspare Spatuzza (ordinanza del gip di Firenze) vi partecipa Messina Denaro; secondo il collaboratore Giovanni Brusca (sentenza della Corte d'assise di Firenze) era presente a riunioni a Santa Flavia tra gennaio e marzo. Le fonti non concordano su giorno e luogo esatti | ⚖️ | [93] [94] [95] |
 | 1993-05-14 | A Roma un'autobomba in via Fauro esplode al passaggio di Maurizio Costanzo e Maria De Filippi, che restano illesi | ✅ | [20] [21] |
 | 1993-05-27 | A Firenze l'esplosione in via dei Georgofili, vicino agli Uffizi, uccide cinque persone: Nadia Nencioni (9 anni), il padre Fabrizio, la madre Angela Fiume, la sorella Caterina (50 giorni) e lo studente Dario Capolicchio | ✅ | [19] [21] |
 | 1993-06-02 | Il suo nome è inserito nell'elenco dei ricercati | ✅ | [3] [41] |
 | 1993-07-27 | A Milano un'autobomba in via Palestro, presso il Padiglione di arte contemporanea, uccide cinque persone | ✅ | [20] [22] |
 | 1993-07-27/28 | A Roma esplodono due autobombe, davanti alla basilica di San Giovanni in Laterano e alla chiesa di San Giorgio al Velabro: 22 feriti | ✅ | [20] [22] |
 | 1993-11-23 | Giuseppe Di Matteo, figlio del collaboratore di giustizia Santino Di Matteo, è rapito al maneggio di Villabate da uomini travestiti da poliziotti. Resta prigioniero 779 giorni | ✅ | [6] [7] |
+| 1995-12-23 | A Palma, frazione di Trapani, è ucciso Giuseppe Montalto, agente di polizia penitenziaria in servizio all'Ucciardone di Palermo. Per il delitto sono poi condannati all'ergastolo, come mandanti, Matteo Messina Denaro, Vincenzo Virga e Nicolò Di Trapani | ✅ ⚖️ | [96] [97] |
 | 1996-01-11 | Giuseppe Di Matteo, che non aveva ancora quindici anni, è strangolato e il corpo sciolto nell'acido | ✅ | [6] [7] |
 | 2004 → 2006 | Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito | ✅ | [23] [24] [42] [43] |
 | 2011-01-31 | Il Tribunale di Marsala condanna Giuseppe Grigoli, imprenditore della grande distribuzione, a 12 anni e Matteo Messina Denaro a 27 anni e 1 mese per associazione mafiosa; per continuazione con una precedente condanna definitiva la pena complessiva del boss è fissata a 30 anni | ⚖️ | [27] [28] |
 | 2012 | La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni | ⚖️ | [44] [45] |
 | 2012 | Fermi dell'antimafia di Palermo nell'Agrigentino; tra i fermati Leo Sutera, indicato dagli inquirenti come capo del mandamento di Sambuca di Sicilia e figura di collegamento per arrivare al latitante | ✅ | [46] [47] |
 | 2013 | Omicidio Di Matteo, appello: confermati gli ergastoli a Matteo Messina Denaro, Giuseppe Graviano, Giovanni Brusca e Leoluca Bagarella | ⚖️ | [6] |
-| 2013-09-24 | La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro | ⚖️ | [45] [48] [49] |
 | 2013 | Riina, intercettato in carcere in colloquio con Alberto Lorusso, commenta gli investimenti nell'eolico attribuiti a Messina Denaro; le conversazioni sono rese note dalla stampa nel 2014 | ✅ | [50] [51] |
+| 2013 | In un colloquio registrato nel carcere di Trapani, Vincenzo Panicola, cognato di Messina Denaro, parla con la moglie Patrizia, sorella del latitante, dei timori che Giuseppe Grigoli collabori con gli inquirenti; Patrizia riferisce la risposta «che nessuno lo tocchi», presentata come proveniente dal fratello. Le fonti divergono sul giorno del colloquio | ✅ | [98] [99] |
+| 2013-09-24 | La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro; 12 società, 220 fabbricati e 133 terreni | ⚖️ | [45] [48] [49] |
 | 2014 | Aggiornamento dell'identikit di Messina Denaro, il primo dal 2011 | ✅ | [52] [53] |
 | 2015-04 | Patrizia Messina Denaro, sorella del boss, è condannata a 13 anni in primo grado dal Tribunale di Marsala | ⚖️ | [54] [55] |
+| 2017 | Muore Lorenzo Cimarosa, imprenditore di Castelvetrano imparentato con il boss, divenuto collaboratore di giustizia | ✅ | [100] [101] |
 | 2017-08 | Giuseppe Tuzzolino, collaboratore di giustizia, è arrestato per calunnia: le sue accuse, comprese quelle su presunti contatti con Messina Denaro, sono giudicate infondate | ✅ ⚖️ | [56] [57] |
 | 2017-11-15 | Sequestro dei beni del mercante d'arte Gianfranco Becchina, indicato dagli inquirenti come legato a Messina Denaro; Becchina nega ogni rapporto | ✅ | [58] [59] [60] |
+| 2017-11-15 | Secondo il collaboratore Concetto Mariano, riportato dalla stampa, Messina Denaro avrebbe voluto far rubare il Satiro danzante per rivenderlo a un collezionista straniero; il furto non fu eseguito. Non risultano riscontri né esiti processuali | ✅ | [91] [59] |
 | 2017-12-21 | La Commissione parlamentare antimafia approva la relazione sulle infiltrazioni di Cosa nostra e 'ndrangheta nella massoneria: per Castelvetrano rileva 6 logge su 19 in provincia di Trapani e riferisce indicazioni, non accertate, secondo cui Messina Denaro avrebbe proseguito il disegno di costituire logge riservate a persone di rango | ✅ | [61] |
+| 2019-04 | Tribunale di Caltanissetta: Marcello Viola, ex procuratore di Trapani, è prosciolto nel merito; Maria Teresa Principato, ex procuratore aggiunto di Palermo che seguiva la ricerca del latitante, è condannata a 40 giorni con pena sospesa per rivelazione di segreto d'ufficio; il finanziere Calogero Pulici è assolto | ⚖️ | [102] [103] |
+| 2019-10 | Il giudice per l'udienza preliminare di Palermo condanna a 9 anni, con rito abbreviato, l'imprenditore Vito Nicastri, indicato dall'accusa tra i finanziatori della latitanza di Messina Denaro, per concorso esterno in associazione mafiosa e intestazione fittizia di beni. Le fonti divergono sul giorno e su cosa il giudice abbia stabilito sul sostegno alla latitanza | ⚖️ | [104] [105] |
+| 2019-11-26 | Corte d'appello di Caltanissetta: Principato è assolta perché il fatto non sussiste; confermata l'assoluzione di Pulici dall'accusa di accesso abusivo a un sistema informatico | ⚖️ | [106] [107] |
 | 2020 | Nel processo a Vaccarino a Marsala il generale Mario Mori, già direttore del SISDE, dichiara di aver riferito a Pietro Grasso che Vaccarino «era uno del Sisde» (dichiarazione testimoniale) | ✅ | [62] [63] |
+| 2020 → 2021 | Dopo la diagnosi di un tumore al colon, nel 2020, è operato a Palermo, alla clinica La Maddalena, nel maggio 2021 | ✅ | [108] [109] |
+| 2020-07-02 | Tribunale di Marsala: Antonio Vaccarino, ex sindaco di Castelvetrano, è condannato a 6 anni per concorso in rivelazione di segreto d'ufficio e favoreggiamento personale aggravato dalla finalità mafiosa. Lo stesso giorno la giudice per l'udienza preliminare di Palermo Annalisa Tesoriere condanna con rito abbreviato a 4 anni il tenente colonnello dei carabinieri Marco Alfio Zappalà e a 1 anno, con pena patteggiata, l'appuntato Giuseppe Barcellona | ⚖️ | [110] [111] [112] |
 | 2020-10-21 | La Corte d'assise di Caltanissetta lo condanna all'ergastolo come uno dei mandanti delle stragi di Capaci e via D'Amelio (1992) | ⚖️ | [12] [13] |
 | 2020-11-27 | La Cassazione, sull'omicidio del giornalista Mauro Rostagno, rende definitivo l'ergastolo per Vincenzo Virga; nelle motivazioni il mandante è indicato in Francesco Messina Denaro, padre di Matteo, sulla base delle dichiarazioni di Sinacori. Matteo non è indicato come mandante | ⚖️ | [64] [65] [66] |
+| 2021-01 | La Corte d'appello di Palermo assolve Nicastri dal concorso esterno e lo condanna solo per intestazione fittizia di beni, a circa 4 anni (le fonti divergono sui mesi). È una sentenza d'appello | ⚖️ | [105] [113] |
 | 2021-07-21 | La Corte d'appello di Palermo, nel giudizio di rinvio, condanna a 6 anni per concorso esterno in associazione mafiosa l'ex senatore Antonio D'Alì | ⚖️ | [67] [68] [69] |
 | 2021-08 | Il TG1 diffonde una registrazione della sua voce in un'udienza a Marsala (interrogatorio come testimone del 18 marzo 1993), ritrovata negli archivi del tribunale grazie a un'associazione antimafia | ✅ | [29] [30] [70] |
+| 2021-08 | Motivazioni della sentenza della Corte d'assise di Caltanissetta del 20 ottobre 2020: per i giudici la «primazia» di Messina Denaro in Cosa nostra emerge anche dal suo ruolo nel progetto politico autonomista Sicilia Libera, sorto nel 1993 | ⚖️ | [114] [115] |
 | 2022–2023 | Nei mesi precedenti l'arresto i carabinieri del ROS incrociano i dati sanitari nazionali con le intercettazioni di familiari e conoscenti, restringendo la ricerca ai pazienti oncologici di età compatibile | ✅ | [71] [72] [73] |
 | 2022-12-13 | La Cassazione rende definitiva la condanna di D'Alì a 6 anni: secondo i giudici la sua disponibilità verso Cosa nostra va dai primi anni Ottanta all'inizio del 2006 e i rapporti con la famiglia Messina Denaro, dal padre Francesco a Matteo, sono consolidati. In precedenza l'appello del 2016, che aveva dichiarato prescritti i fatti anteriori al 1994 e assolto per i successivi, era stato annullato dalla Cassazione nel gennaio 2018 | ⚖️ | [67] [68] [69] [74] |
 | 2023-01-16 | Il ROS dei Carabinieri lo arresta a Palermo, nella clinica La Maddalena, dove era in cura e si presentava come Andrea Bonafede | ✅ | [8] [9] [10] |
-| 2023-01-18 | A Campobello di Mazara è scoperto in via Maggiore Toselli un secondo covo del latitante, con un ambiente blindato nascosto da una parete | ✅ | [75] [76] |
-| 2023-02 | Il medico di base Alfonso Tumbarello, che aveva in cura il «finto» Bonafede e risultava indagato da gennaio, è arrestato | ✅ | [77] [78] [79] |
+| 2023-01-18 | A Campobello di Mazara è scoperto in via Maggiore Toselli un secondo covo del latitante, con un ambiente blindato nascosto da una parete; nell'ambiente blindato gli inquirenti trovano gioielli, argenteria e pietre preziose | ✅ | [75] [76] [116] [117] [118] |
+| 2023-01-19 | A Campobello di Mazara è scoperto un terzo covo, un appartamento vuoto in via San Giovanni, a meno di 200 metri dal primo | ✅ | [119] [120] [118] |
+| 2023-02 | Il medico di base Alfonso Tumbarello, che aveva in cura il «finto» Bonafede e risultava indagato da gennaio, è arrestato. Con lui è arrestato Andrea Bonafede, cugino e omonimo del geometra che aveva prestato l'identità al boss: secondo gli inquirenti ritirava e consegnava le ricette. I magistrati indicano oltre cento ricette firmate da Tumbarello in due anni a nome del geometra | ✅ | [77] [78] [79] [121] [122] [123] |
 | 2023-03-03 | Il ROS arresta la sorella Rosalia con l'accusa di associazione mafiosa; secondo la Procura di Palermo gestiva i pizzini e le risorse economiche della famiglia | ✅ | [25] [26] |
 | 2023-07-19 | La Corte d'assise d'appello di Caltanissetta conferma l'ergastolo per le stragi del 1992; la sentenza non è definitiva | ⚖️ | [14] [15] [16] |
 | 2023-09-25 | Muore nel reparto detenuti dell'ospedale San Salvatore dell'Aquila, a 61 anni, per un tumore al colon in stadio avanzato; era detenuto in regime di 41 bis | ✅ | [1] [2] [11] |
 | 2024-03-13 | L'autista Giovanni Luppino, arrestato insieme a Messina Denaro, è condannato in primo grado a circa 9 anni per favoreggiamento aggravato; l'accusa di associazione mafiosa non è accolta. Le fonti divergono sui mesi | ⚖️ | [80] [81] [82] [83] |
 | 2024-06-11 | Andrea Bonafede, che gli prestò l'identità, è condannato in primo grado a 14 anni per associazione mafiosa | ⚖️ | [17] [18] |
-| 2024-07-11 | Rosalia Messina Denaro è condannata a 14 anni in primo grado dal giudice per l'udienza preliminare di Palermo, con rito abbreviato | ⚖️ | [84] [85] |
+| 2024-07-11 | Rosalia Messina Denaro è condannata a 14 anni in primo grado dalla giudice per l'udienza preliminare di Palermo Clelia Maltese, con rito abbreviato, per associazione mafiosa aggravata e ricettazione; l'accusa aveva chiesto 20 anni | ⚖️ | [84] [85] [124] [125] [126] |
 | 2025-05 | La Corte d'appello di Palermo conferma la condanna a 14 anni per Andrea Bonafede | ⚖️ | [86] [87] [88] |
 | 2025-12-10 | Il Tribunale di Marsala condanna in primo grado a 15 anni Alfonso Tumbarello, medico di Bonafede, per concorso esterno in associazione mafiosa e falso ideologico | ⚖️ | [89] [90] |
+| 2026-01-15 | Nel giudizio d'appello su Giovanni Luppino la procura generale di Palermo chiede 12 anni | ✅ | [127] [128] |
+| 2026-03 | La Corte d'appello di Palermo revoca la confisca, disposta nel 2021, del patrimonio di Gianfranco Becchina, mercante d'arte ritenuto dagli inquirenti vicino a Messina Denaro | ⚖️ | [129] [130] |
+| 2026-03-04 | La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata) | ⚖️ | [131] [132] [133] |
+| 1981 | Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto "don Ciccio", è campiere dei terreni della famiglia D'Alì | ⚖️ | [68] [74] [134] |
 
 ## Note
 - La cronologia non descrive come si siano chiusi i procedimenti dopo la morte.
 - Il giorno di nascita e la data d'inizio della latitanza non sono indicati: le fonti non concordano. Dal 2 giugno 1993 il nome è nell'elenco dei ricercati.
 - Quando le fonti divergono sull'entità di una pena (Luppino) si indica la misura approssimata.
+
 
 ## Fonti
 1. Il Post, "Matteo Messina Denaro è morto", 2023-09-25 — https://www.ilpost.it/2023/09/25/matteo-messina-denaro-morto/
@@ -154,3 +173,47 @@
 88. Fanpage, "Andrea Bonafede condannato in appello: 14 anni" — https://www.fanpage.it/attualita/andrea-bonafede-il-prestanome-di-messina-denaro-condannato-in-appello-14-anni-per-associazione-mafiosa/
 89. LiveSicilia, "Tumbarello, il medico di Messina Denaro, condannato a 15 anni", 2025-12-10 — https://livesicilia.it/alnfonso-tumbarello-medico-messina-denaro-mafia/
 90. QdS, "Messina Denaro, arriva la condanna per Tumbarello: 15 anni", 2025-12-10 — https://qds.it/messina-denaro-arriva-la-condanna-per-tumbarello-15-anni/
+91. LiveSicilia, "Quando Matteo Messina Denaro voleva rubare il Satiro danzante", 2017-11-15 — https://livesicilia.it/?p=357907
+92. La Sicilia, 2017-11-16 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20171116sica-1.pdf
+93. LiveSicilia, "Il meeting prima della strage", 2010-03-17 — https://livesicilia.it/il-meeting-prima-della-strage-3/
+94. l'Unità, "Gaspare Spatuzza è attendibile", 2010-03-18 — https://archivio.unita.news/assets/main/2010/03/18/page_022.pdf
+95. Domani, "Gli incontri dei boss per decidere la guerra contro lo Stato", 2026-06-07 — https://www.editorialedomani.it/gli-incontri-dei-boss-per-decidere-la-guerra-contro-lo-stato-ynvhpfcp
+96. Tp24, Rino Giacalone, "Giuseppe Montalto, la sua vita come regalo alla mafia", 2012-12-23 — https://www.tp24.it/2012/12/23/rassegna-stampa/giuseppe-montalto-la-sua-vita-come-regalo-alla-mafia/64733
+97. Il Messaggero, "Matteo Messina Denaro, cosa ha fatto? Il boss di Castelvetrano ha una sfilza di ergastoli", 2023 — https://www.ilmessaggero.it/italia/matteo_messina_denaro_cosa_ha_fatto_ergastoli-7566171.html
+98. LiveSicilia, "«Grigoli non si deve toccare» | Così Messina Denaro lo salvò", 2014-11-28 — https://livesicilia.it/?p=263521
+99. Tp24, "Operazione Eden. Il capo della mafia sempre Messina Denaro. Lo informano di tutto", 2013-12-16 — https://www.tp24.it/2013/12/16/caccia-a-messina-denaro/operazione-eden-il-capo-della-mafia-e-sempre-messina-denaro-lo-informano-di-tutto/79797
+100. Il Fatto Quotidiano, "Mafia, i verbali del pentito Cimarosa al processo Giambalvo", 2018-10-18 — https://www.ilfattoquotidiano.it/2018/10/18/mafia-i-verbali-del-pentito-cimarosa-al-processo-giambalvo-ex-consigliere-che-rischiava-galera-per-messina-denaro/4702647/
+101. Open, "Il nipote che ha rinnegato Messina Denaro", 2023-01-19 — https://www.open.online/2023/01/19/giuseppe-cimarosa-nipote-messina-denaro-rinnega-zio/
+102. Il Fatto Quotidiano, "Caltanissetta, processo a due magistrati per rivelazione di segreto: Viola prosciolto. Principato condannata", 2019-04-05 — https://www.ilfattoquotidiano.it/2019/04/05/caltanissetta-processo-a-due-magistrati-per-rivelazione-di-segreto-viola-prosciolto-principato-condannata/5090186/
+103. LiveSicilia, "Due magistrati sotto processo. Viola assolto, Principato condannata", 2019-04-05 — https://livesicilia.it/2019/04/05/due-magistrati-sotto-processo-viola-assolto-principato-condannata_1049175/
+104. BlogSicilia, "Finanziò la latitanza di Messina Denaro, la procura chiede 10 anni per il re dell'eolico" — https://www.blogsicilia.it/palermo/finanzio-latitanza-messina-denaro-procura-condanna-10-anni-re-delleolico/874260/
+105. AGI, "Re dell'eolico condannato per intestazione fittizia", 2021-01-21 — https://www.agi.it/cronaca/news/2021-01-21/re-eolico-condannato-intestazione-fittizia-11109704/
+106. LiveSicilia, "Il magistrato Principato assolta, sentenza ribaltata in appello", 2019-11-26 — https://livesicilia.it/?p=422269
+107. Giornale di Sicilia, "Rivelazione di segreto, assolti il pm Principato e il finanziere Pulici", 2019-11-26 — https://palermo.gds.it/articoli/cronaca/2019/11/26/rivelazione-di-segreto-assolti-il-pm-principato-e-il-finanziere-pulici-ed75693b-79ff-4e5b-9a47-e2d261bec2a7/
+108. Il Fatto Quotidiano, "Peggiorano le condizioni di salute di Messina Denaro", 2023-08-08 — https://www.ilfattoquotidiano.it/2023/08/08/peggiorano-le-condizioni-di-salute-di-messina-denaro-lavvocato-del-boss-non-puo-piu-stare-in-carcere-e-bullismo-di-stato/7256021/
+109. Fanpage, "Le condizioni di salute di Matteo Messina Denaro: operato due volte perché malato di tumore al colon" — https://www.fanpage.it/attualita/le-condizioni-di-salute-di-matteo-messina-denaro-operato-due-volte-perche-malato-di-tumore-al-colon/
+110. LiveSicilia, "Vaccarino e Messina Denaro, condannato l'ex sindaco Dc di Castelvetrano", 2020-07-02 — https://livesicilia.it/2020/07/02/vaccarino-e-messina-denarocondannato-lex-sindaco-dc/
+111. BlogSicilia, "Inchiesta talpe Messina Denaro, condannato a sei anni ex sindaco Vaccarino", 2020-07-02 — https://www.blogsicilia.it/trapani/inchiesta-talpe-messina-denaro-condannato-a-sei-anni-ex-sindaco-vaccarino/542507/
+112. QdS, "Mafia, latitanza Messina Denaro, condannato l'ex sindaco di Castelvetrano", 2020-07-02 — https://qds.it/mafia-latitanza-messina-denaro-condannato-lex-sindaco-di-castelvetrano/
+113. BlogSicilia, "Vito Nicastri assolto in appello da accusa concorso esterno" — https://www.blogsicilia.it/palermo/vito-nicastri-assolto-in-appello-da-accusa-concorso-esterno-mafia-confermata-condanna-intestazione-fittizia-beni/573690/
+114. AGI, "Matteo Messina Denaro comandava il partito Sicilia Libera", 2021-08-24 — https://www.agi.it/cronaca/news/2021-08-24/matteo-messina-denaro-comandava-partito-sicilia-libera-13652244/
+115. Sistema Penale, scheda sulla sentenza della Corte d'assise di Caltanissetta (concorso morale di Matteo Messina Denaro nelle stragi) — https://sistemapenale.it/it/scheda/corte-assise-caltanissetta-amarelli-stragi-mafiose-responsabilita-mandanti-concorso-morale-matteo-messina-denaro
+116. Fanpage, "Dal bunker di Messina Denaro portati via tre scatoloni di documenti, scoperte anche pietre preziose" — https://www.fanpage.it/attualita/dal-bunker-di-messina-denaro-portati-via-tre-scatoloni-di-documenti-scoperte-anche-pietre-preziose/
+117. AGI, "Messina Denaro, covo bunker al setaccio", 2023-01-19 — https://www.agi.it/cronaca/news/2023-01-19/messina-denaro-covo-bunker-al-setaccio-19703647/
+118. Il Post, "I nascondigli di Matteo Messina Denaro", 2023-01-20 — https://www.ilpost.it/2023/01/20/nascondigli-matteo-messina-denaro/
+119. LaPresse, "Messina Denaro, trovato terzo covo a Campobello Mazara", 2023-01-19 — https://www.lapresse.it/cronaca/2023/01/19/messina-denaro-trovato-terzo-covo/
+120. Fanpage, "Trovato il terzo covo di Matteo Messina Denaro a Campobello di Mazara", 2023-01-19 — https://www.fanpage.it/attualita/trovato-il-terzo-covo-di-matteo-messina-denaro-a-campobello-di-mazara/
+121. LaPresse, "Messina Denaro, arrestato medico Tumbarello", 2023-02-07 — https://www.lapresse.it/cronaca/2023/02/07/messina-denaro-arrestato-medico-tumbarello/
+122. Il Fatto Quotidiano, "Messina Denaro, arrestato il medico Tumbarello", 2023-02-07 — https://www.ilfattoquotidiano.it/2023/02/07/messina-denaro-arrestato-il-medico-tumbarello-melliflua-e-sfuggente-capacita-delinquenziale-ha-consapevolmente-curato-il-latitante-i-pm-a-campobello-silenzio-assordante/7032584/
+123. ANSA (ed. inglese), "Messina Denaro's doctor arrested", 2023-02-07 — https://www.ansa.it/english/news/general_news/2023/02/07/messina-denaros-doctor-arrested_9ff693fb-2f9f-44be-942b-f2b7a57ba8b3.html
+124. QdS, "Rosalia Messina Denaro condannata a 14 anni di reclusione", 2024-07-11 — https://qds.it/rosalia-messina-denaro-condanna-14-anni-reclusione/
+125. Affaritaliani, "Messina Denaro, sorella condannata a 14 anni: aiutò il boss nella latitanza", 2024-07-11 — https://www.affaritaliani.it/cronache/messina-denaro-sorella-condannata-a-14-anni-aiuto-il-boss-nella-latitanza-928044.html
+126. Tp24, "Palermo judge sentences Rosalia Messina Denaro to 14 years in prison", 2024-07-13 — https://tp24.it/2024/07/13/international-news/palermo-judge-sentences-rosalia-messina-denaro-to-14-years-in-prison/206268
+127. LiveSicilia, "Mafia: chiesti 12 anni in appello per l'autista di Messina Denaro", 2026-01-15 — https://livesicilia.it/?p=1922224
+128. L'Adige (ANSA), "Mafia, chiesti 12 anni in appello per l'autista di Messina Denaro", 2026-01-15 — https://www.ladige.it/attualita/mafia-chiesti-12-anni-in-appello-per-lautista-di-messina-denaro-jn057n5u
+129. Tp24, "Restituito il patrimonio al mercante d'arte castelvetranese Gianfranco Becchina", 2026-03-07 — https://www.tp24.it/2026/03/07/giudiziaria/restituito-il-patrimonio-al-mercante-d-arte-castelvetranese-gianfranco-becchina/230755
+130. LiveSicilia, "Il mercante Becchina, dalle ombre mafiose alla restituzione dei beni", 2026-03-09 — https://livesicilia.it/?p=1950597
+131. ANSA, "Mafia, confiscati covo e auto di Messina Denaro", 2026-03-04 — https://www.ansa.it/sicilia/notizie/2026/03/04/mafia-confiscati-covo-e-auto-di-messina-denaro_75f0aadb-c0a5-416b-845a-b077c8a28512.html
+132. BlogSicilia, "Confiscati i beni di Andrea Bonafede, l'uomo che diede l'identità a Matteo Messina Denaro", 2026-03-04 — https://www.blogsicilia.it/palermo/confiscati-i-beni-di-andrea-bonafede-luomo-che-diede-lidentita-a-matteo-messina-denaro/1233690/
+133. AGI, "Messina Denaro, ultimo covo", 2026-03-04 — https://www.agi.it/cronaca/news/2026-03-04/messina-denaro-ultimo-covo-35927195/
+134. LiveSicilia, "Mafia, l'ex senatore D'Alì si costituisce al carcere di Opera", 2022-12-14 — https://livesicilia.it/?p=1364424

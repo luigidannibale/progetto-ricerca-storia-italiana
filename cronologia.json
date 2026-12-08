@@ -2111,6 +2111,14 @@
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
+    "anno": 1962,
+    "circa": false,
+    "data": "1962",
+    "testo": "Dalla scrivania del sindaco di Castelvetrano scompare l'Efebo di Selinunte; secondo le fonti gli inquirenti sospettarono Francesco Messina Denaro, padre di Matteo. La statua è recuperata a Foligno nel 1968",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
     "anno": 1989,
     "circa": false,
     "data": "1989",
@@ -2169,6 +2177,14 @@
    {
     "anno": 1993,
     "circa": false,
+    "data": "1993",
+    "testo": "A Santa Flavia (Palermo) si tengono riunioni sulla preparazione degli attentati nel continente. Secondo il collaboratore Gaspare Spatuzza (ordinanza del gip di Firenze) vi partecipa Messina Denaro; secondo il collaboratore Giovanni Brusca (sentenza della Corte d'assise di Firenze) era presente a riunioni a Santa Flavia tra gennaio e marzo. Le fonti non concordano su giorno e luogo esatti",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 1993,
+    "circa": false,
     "data": "1993-05-14",
     "testo": "A Roma un'autobomba in via Fauro esplode al passaggio di Maurizio Costanzo e Maria De Filippi, che restano illesi",
     "stato": "✅",
@@ -2212,6 +2228,14 @@
     "data": "1993-11-23",
     "testo": "Giuseppe Di Matteo, figlio del collaboratore di giustizia Santino Di Matteo, è rapito al maneggio di Villabate da uomini travestiti da poliziotti. Resta prigioniero 779 giorni",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 1995,
+    "circa": false,
+    "data": "1995-12-23",
+    "testo": "A Palma, frazione di Trapani, è ucciso Giuseppe Montalto, agente di polizia penitenziaria in servizio all'Ucciardone di Palermo. Per il delitto sono poi condannati all'ergastolo, come mandanti, Matteo Messina Denaro, Vincenzo Virga e Nicolò Di Trapani",
+    "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
@@ -2265,17 +2289,25 @@
    {
     "anno": 2013,
     "circa": false,
-    "data": "2013-09-24",
-    "testo": "La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro",
-    "stato": "⚖️",
+    "data": "2013",
+    "testo": "Riina, intercettato in carcere in colloquio con Alberto Lorusso, commenta gli investimenti nell'eolico attribuiti a Messina Denaro; le conversazioni sono rese note dalla stampa nel 2014",
+    "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
     "anno": 2013,
     "circa": false,
     "data": "2013",
-    "testo": "Riina, intercettato in carcere in colloquio con Alberto Lorusso, commenta gli investimenti nell'eolico attribuiti a Messina Denaro; le conversazioni sono rese note dalla stampa nel 2014",
+    "testo": "In un colloquio registrato nel carcere di Trapani, Vincenzo Panicola, cognato di Messina Denaro, parla con la moglie Patrizia, sorella del latitante, dei timori che Giuseppe Grigoli collabori con gli inquirenti; Patrizia riferisce la risposta «che nessuno lo tocchi», presentata come proveniente dal fratello. Le fonti divergono sul giorno del colloquio",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2013,
+    "circa": false,
+    "data": "2013-09-24",
+    "testo": "La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro; 12 società, 220 fabbricati e 133 terreni",
+    "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
@@ -2297,6 +2329,14 @@
    {
     "anno": 2017,
     "circa": false,
+    "data": "2017",
+    "testo": "Muore Lorenzo Cimarosa, imprenditore di Castelvetrano imparentato con il boss, divenuto collaboratore di giustizia",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2017,
+    "circa": false,
     "data": "2017-08",
     "testo": "Giuseppe Tuzzolino, collaboratore di giustizia, è arrestato per calunnia: le sue accuse, comprese quelle su presunti contatti con Messina Denaro, sono giudicate infondate",
     "stato": "✅ ⚖️",
@@ -2313,9 +2353,41 @@
    {
     "anno": 2017,
     "circa": false,
+    "data": "2017-11-15",
+    "testo": "Secondo il collaboratore Concetto Mariano, riportato dalla stampa, Messina Denaro avrebbe voluto far rubare il Satiro danzante per rivenderlo a un collezionista straniero; il furto non fu eseguito. Non risultano riscontri né esiti processuali",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2017,
+    "circa": false,
     "data": "2017-12-21",
     "testo": "La Commissione parlamentare antimafia approva la relazione sulle infiltrazioni di Cosa nostra e 'ndrangheta nella massoneria: per Castelvetrano rileva 6 logge su 19 in provincia di Trapani e riferisce indicazioni, non accertate, secondo cui Messina Denaro avrebbe proseguito il disegno di costituire logge riservate a persone di rango",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2019,
+    "circa": false,
+    "data": "2019-04",
+    "testo": "Tribunale di Caltanissetta: Marcello Viola, ex procuratore di Trapani, è prosciolto nel merito; Maria Teresa Principato, ex procuratore aggiunto di Palermo che seguiva la ricerca del latitante, è condannata a 40 giorni con pena sospesa per rivelazione di segreto d'ufficio; il finanziere Calogero Pulici è assolto",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2019,
+    "circa": false,
+    "data": "2019-10",
+    "testo": "Il giudice per l'udienza preliminare di Palermo condanna a 9 anni, con rito abbreviato, l'imprenditore Vito Nicastri, indicato dall'accusa tra i finanziatori della latitanza di Messina Denaro, per concorso esterno in associazione mafiosa e intestazione fittizia di beni. Le fonti divergono sul giorno e su cosa il giudice abbia stabilito sul sostegno alla latitanza",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2019,
+    "circa": false,
+    "data": "2019-11-26",
+    "testo": "Corte d'appello di Caltanissetta: Principato è assolta perché il fatto non sussiste; confermata l'assoluzione di Pulici dall'accusa di accesso abusivo a un sistema informatico",
+    "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
@@ -2324,6 +2396,22 @@
     "data": "2020",
     "testo": "Nel processo a Vaccarino a Marsala il generale Mario Mori, già direttore del SISDE, dichiara di aver riferito a Pietro Grasso che Vaccarino «era uno del Sisde» (dichiarazione testimoniale)",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2020,
+    "circa": false,
+    "data": "2020 → 2021",
+    "testo": "Dopo la diagnosi di un tumore al colon, nel 2020, è operato a Palermo, alla clinica La Maddalena, nel maggio 2021",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2020,
+    "circa": false,
+    "data": "2020-07-02",
+    "testo": "Tribunale di Marsala: Antonio Vaccarino, ex sindaco di Castelvetrano, è condannato a 6 anni per concorso in rivelazione di segreto d'ufficio e favoreggiamento personale aggravato dalla finalità mafiosa. Lo stesso giorno la giudice per l'udienza preliminare di Palermo Annalisa Tesoriere condanna con rito abbreviato a 4 anni il tenente colonnello dei carabinieri Marco Alfio Zappalà e a 1 anno, con pena patteggiata, l'appuntato Giuseppe Barcellona",
+    "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
@@ -2345,6 +2433,14 @@
    {
     "anno": 2021,
     "circa": false,
+    "data": "2021-01",
+    "testo": "La Corte d'appello di Palermo assolve Nicastri dal concorso esterno e lo condanna solo per intestazione fittizia di beni, a circa 4 anni (le fonti divergono sui mesi). È una sentenza d'appello",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2021,
+    "circa": false,
     "data": "2021-07-21",
     "testo": "La Corte d'appello di Palermo, nel giudizio di rinvio, condanna a 6 anni per concorso esterno in associazione mafiosa l'ex senatore Antonio D'Alì",
     "stato": "⚖️",
@@ -2356,6 +2452,14 @@
     "data": "2021-08",
     "testo": "Il TG1 diffonde una registrazione della sua voce in un'udienza a Marsala (interrogatorio come testimone del 18 marzo 1993), ritrovata negli archivi del tribunale grazie a un'associazione antimafia",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2021,
+    "circa": false,
+    "data": "2021-08",
+    "testo": "Motivazioni della sentenza della Corte d'assise di Caltanissetta del 20 ottobre 2020: per i giudici la «primazia» di Messina Denaro in Cosa nostra emerge anche dal suo ruolo nel progetto politico autonomista Sicilia Libera, sorto nel 1993",
+    "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
@@ -2386,7 +2490,15 @@
     "anno": 2023,
     "circa": false,
     "data": "2023-01-18",
-    "testo": "A Campobello di Mazara è scoperto in via Maggiore Toselli un secondo covo del latitante, con un ambiente blindato nascosto da una parete",
+    "testo": "A Campobello di Mazara è scoperto in via Maggiore Toselli un secondo covo del latitante, con un ambiente blindato nascosto da una parete; nell'ambiente blindato gli inquirenti trovano gioielli, argenteria e pietre preziose",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2023,
+    "circa": false,
+    "data": "2023-01-19",
+    "testo": "A Campobello di Mazara è scoperto un terzo covo, un appartamento vuoto in via San Giovanni, a meno di 200 metri dal primo",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2394,7 +2506,7 @@
     "anno": 2023,
     "circa": false,
     "data": "2023-02",
-    "testo": "Il medico di base Alfonso Tumbarello, che aveva in cura il «finto» Bonafede e risultava indagato da gennaio, è arrestato",
+    "testo": "Il medico di base Alfonso Tumbarello, che aveva in cura il «finto» Bonafede e risultava indagato da gennaio, è arrestato. Con lui è arrestato Andrea Bonafede, cugino e omonimo del geometra che aveva prestato l'identità al boss: secondo gli inquirenti ritirava e consegnava le ricette. I magistrati indicano oltre cento ricette firmate da Tumbarello in due anni a nome del geometra",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2442,7 +2554,7 @@
     "anno": 2024,
     "circa": false,
     "data": "2024-07-11",
-    "testo": "Rosalia Messina Denaro è condannata a 14 anni in primo grado dal giudice per l'udienza preliminare di Palermo, con rito abbreviato",
+    "testo": "Rosalia Messina Denaro è condannata a 14 anni in primo grado dalla giudice per l'udienza preliminare di Palermo Clelia Maltese, con rito abbreviato, per associazione mafiosa aggravata e ricettazione; l'accusa aveva chiesto 20 anni",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2459,6 +2571,38 @@
     "circa": false,
     "data": "2025-12-10",
     "testo": "Il Tribunale di Marsala condanna in primo grado a 15 anni Alfonso Tumbarello, medico di Bonafede, per concorso esterno in associazione mafiosa e falso ideologico",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-01-15",
+    "testo": "Nel giudizio d'appello su Giovanni Luppino la procura generale di Palermo chiede 12 anni",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-03",
+    "testo": "La Corte d'appello di Palermo revoca la confisca, disposta nel 2021, del patrimonio di Gianfranco Becchina, mercante d'arte ritenuto dagli inquirenti vicino a Messina Denaro",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-03-04",
+    "testo": "La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata)",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 1981,
+    "circa": false,
+    "data": "1981",
+    "testo": "Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto \"don Ciccio\", è campiere dei terreni della famiglia D'Alì",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    }

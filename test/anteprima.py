@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 qui = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(qui / 'strumenti'))
-from indice import genera
+from indice import genera, dividi
 d = Path(tempfile.mkdtemp()); shutil.copy(qui / 'index.html', d); shutil.copy(qui / 'favicon.svg', d)
 (d / 'casi').mkdir(); (d / 'casi-di-studio').mkdir(); shutil.copy(qui / 'casi/rimandi.json', d / 'casi')
 FONTI = '\n## Fonti\n1. Senato della Repubblica, "Atto", 2001 — https://www.senato.it/x (istituzionale)\n2. Il Post, "Articolo", 2001 — https://www.ilpost.it/x\n3. Corriere della Sera, "Articolo con un titolo molto lungo per provare lo spazio", 2001 — https://www.corriere.it/un/indirizzo/molto/lungo/senza/spazi/per/provare/lo/scorrimento/orizzontale\n'
@@ -16,7 +16,7 @@ def caso(s, f, fili=()):
                 file=[dict(percorso=f, titolo=s, pubblicatoIl='2026-12-01')], tag={'luoghi': ['Milano'], 'persone': ['Comune, X'], 'temi': ['mafia']}, fili=list(fili))
 for c in [caso('DEL', 'casi-di-studio/a.md', [dict(id='f1', a='caso:PRE', certezza='ipotesi', motivo='Motivo di prova', file='casi-di-studio/a.md')]), caso('PRE', 'casi-di-studio/b.md')]:
     (d / f'casi/{c["sigla"]}.json').write_text(json.dumps(c))
-(d / 'indice.json').write_text(json.dumps(genera(d)))
+for nome, x in zip(('indice.json', 'cronologia.json'), dividi(genera(d))): (d / nome).write_text(json.dumps(x))
 class Muto(SimpleHTTPRequestHandler):
     def log_message(self, *a): pass
 srv = ThreadingHTTPServer(('127.0.0.1', 0), functools.partial(Muto, directory=d))
@@ -61,10 +61,11 @@ with sync_playwright() as p:
     for w in (1280, 390):
         g = pagina(w); g.goto(url); g.wait_for_timeout(600)
         g.screenshot(path=str(qui / f'.superpowers/scrivania-{w}.png'), full_page=True)
-        print('scrivania', w, 'larghezza', g.evaluate('document.querySelector("main").scrollWidth'), '|', g.inner_text('#biglietto').replace('\n', ' ')[:60])
-        g.click('[data-ev="0"]'); print('punto:', g.inner_text('#biglietto').replace('\n', ' ')[:60])
-        g.click('[data-anno="1990"]'); print('anno:', g.locator('#biglietto li').count())
-        g.focus('[data-ev="1"]'); g.keyboard.press('Enter'); print('tastiera:', g.inner_text('#biglietto').replace('\n', ' ')[:40])
+        print('scrivania', w, 'larghezza', g.evaluate('document.querySelector("main").scrollWidth'), '|', g.inner_text('#registro').replace('\n', ' ')[:60])
+        g.click('[data-anno="1990"]', force=True); verifica(f'anno 1990 {w}', g.inner_text('#registro h3').startswith('1990') and g.locator('#registro li').count() == 9)
+        g.focus('#tav'); g.keyboard.press('ArrowRight'); verifica(f'tastiera {w}', g.inner_text('#registro h3').startswith('1991'))
+        g.fill('#fFatti', 'fitto'); verifica(f'cerca un fatto {w}', 'in 9 fatti' in g.inner_text('#legendaTempo')); g.fill('#fFatti', '')
+        g.fill('#fCasi', 'zzz'); verifica(f'filtro vuoto {w}', g.locator('#linea').is_hidden() and 'Nessun caso corrisponde' in g.inner_text('#registro')); g.fill('#fCasi', '')
         verifica(f'niente mini lavagna {w}', g.locator('#mini').count() == 0 and g.locator('#nomi a, #temi a').count() == 0); print('PWN:', g.evaluate('window.PWN || null'))
         g.goto(url + '#lavagna-%E0%A4'); g.wait_for_timeout(300)
     (d / 'casi/rimandi.json').unlink(); g = pagina(); g.goto(url + '#archivio-DEL'); g.wait_for_timeout(500)

@@ -77,9 +77,11 @@ blockquote{border-left:4px solid var(--cartella);margin:8px 0;padding:2px 12px}p
 .tempo{grid-column:1/-1}.fascicoli{grid-column:1/-1;color:var(--carta)}.nomi,.temi{grid-column:span 6;align-self:stretch}
 .testa{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px}#scrivania h2{font-size:24px}
 .fascicoli .cartella{color:var(--inchiostro)}.cartella .timbro{font-size:12px;white-space:nowrap}
-#legendaTempo{margin:0;font-size:14px}.scorri{overflow-x:auto}.scorri svg{display:block;width:100%;min-width:760px}.scorri text{font:15px var(--timbro);fill:var(--inchiostro)}
-.punto{cursor:pointer}.punto circle{stroke-width:2.5}.punto.spento{opacity:.2}.punto .anello{fill:none;stroke:none}.punto.scelto .anello,.punto:focus-visible .anello{stroke:var(--cartella);stroke-width:4}.punto:focus{outline:0}
-.biglietto{border-top:1px dashed #1f2a4466;padding-top:12px;margin-top:8px}.biglietto ul{list-style:none;margin:0;padding:0;max-height:260px;overflow:auto}.biglietto li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 14px;align-items:center;padding:4px 0}
+#legendaTempo{margin:0;font-size:14px}.scorri{overflow-x:auto}.scorri svg{display:block;width:100%;min-width:760px}.scorri text{font-family:var(--timbro);font-size:13px;fill:var(--inchiostro)}
+.comandi-tempo{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:6px 0 10px;font-size:15px}.comandi-tempo input{padding:5px 8px;border:1px solid #1f2a4466;border-radius:3px;background:#fff;min-width:12em}
+#tav .col{fill:transparent;cursor:pointer}#tav .col:hover{fill:#C9A66B33}#tav:focus{outline:0}#tav:focus-visible{outline:3px solid var(--filo)}#pan{margin-top:6px;cursor:crosshair;touch-action:none}#pan text{font-size:12px}
+.registro{border-top:1px dashed #1f2a4466;margin-top:10px;padding-top:10px}.registro h3{font-size:22px}.registro .nota{margin:0 0 6px;font-size:14px;color:var(--grigio)}.registro details{border-bottom:1px solid #1f2a4422}
+.registro ul{list-style:none;margin:0 0 8px;padding:0}.registro li{display:grid;grid-template-columns:7.5em 1fr auto;gap:4px 12px;align-items:center;padding:4px 0 4px 6px;border-left:3px solid transparent}.registro li.trovato{border-left-color:var(--filo);background:#B3261E10}.registro .d{font:14px var(--timbro)}
 .marca{font:700 13px var(--timbro);color:var(--foglio);padding:1px 6px;border-radius:2px;white-space:nowrap}
 .lista{list-style:none;margin:0;padding:0}.lista li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 10px;padding:7px 0;border-bottom:1px solid #1f2a4422}.lista li span{display:flex;gap:4px;flex-wrap:wrap}
 details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
@@ -87,14 +89,17 @@ details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
 .nastro{height:34px;margin:0 -16px;background:repeating-linear-gradient(-45deg,#F2C230 0 26px,#1b1b1b 26px 52px);box-shadow:0 3px 0 #0004}.nastro:first-child{transform:rotate(-2deg)}.nastro:last-child{transform:rotate(1.5deg)}
 .cartello{justify-self:center;max-width:30em;background:#F2C230;border:6px solid #1b1b1b;border-radius:6px;padding:22px 28px;box-shadow:0 5px 0 #0005}
 .cartello h2{font-size:clamp(30px,6vw,46px);text-transform:uppercase;letter-spacing:.04em}.cartello p{margin:6px 0 0;font-size:18px}.cartello .segno{font-size:52px;line-height:1}
-@media(max-width:760px){#scrivania>section{grid-column:1/-1}.biglietto li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}}
+@media(max-width:760px){#scrivania>section{grid-column:1/-1}.registro li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}}
 </style></head><body>
 <header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#scrivania">Scrivania</a><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
 <p id="avviso" role="status" hidden></p>
 <main>
 <section class="vista" id="scrivania">
 <section class="taccuino" aria-label="Nota sul progetto"><p>Il progetto nasce dalla mia curiosità personale nei confronti della storia, in particolare di quella storia italiana recente che ancora oggi ci influenza tutti in modo diretto o indiretto. I palazzi in cui viviamo, i prodotti che acquistiamo e consumiamo. Non sono cresciuti sugli alberi, ma sono il frutto del lavoro di uomini venuti prima di noi, e non conoscere questi frutti sarebbe come mangiare la prima bacca trovata su un cespuglio: molto pericoloso.</p><p>Cercherò in questo progetto di rispettare la verità storica, pubblicando quindi solo eventi opportunamente accertabili, ma essendo umano posso commettere errori, quindi è bene verificare le informazioni lette dalle fonti citate.</p><p class="firma">Luigi</p></section>
-<section class="tempo foglio"><div class="testa"><h2>Linea del tempo</h2><label>Caso <select id="filtroCaso"></select></label></div><p id="legendaTempo"></p><div class="scorri" id="linea"></div><div class="biglietto" id="biglietto" aria-live="polite"></div></section>
+<section class="tempo foglio"><div class="testa"><h2>Linea del tempo</h2><p id="legendaTempo"></p></div>
+<div class="comandi-tempo"><label>Filtra i casi <input type="search" id="fCasi" placeholder="nome o sigla"></label><label>Cerca un fatto <input type="search" id="fFatti" placeholder="es. Mondadori"></label><button type="button" id="tutto">Tutto il periodo</button></div>
+<div class="scorri" id="linea"><svg id="tav" tabindex="0" aria-label="Fili dei casi: un clic sceglie l’anno, frecce sinistra e destra per cambiarlo."></svg><svg id="pan" aria-label="Periodo mostrato: trascina per restringerlo"></svg></div>
+<div class="registro" id="registro" aria-live="polite"></div></section>
 <section class="fascicoli"><div class="testa"><h2>Ultimi fascicoli</h2><a href="#archivio">tutto l’archivio</a></div><div class="griglia" id="ultimi"></div></section>
 <section class="nomi foglio"><h2>Nomi che ritornano</h2><div id="nomi"></div></section>
 <section class="temi foglio"><h2>Temi in comune</h2><div id="temi"></div></section></section>
@@ -208,10 +213,10 @@ function disposizione(g){
   return p;
 }
 const lineaDelTempo=casi=>casi.flatMap(c=>(c.eventi||[]).map(e=>({...e,sigla:c.sigla}))).sort((a,b)=>a.anno-b.anno||ord(String(a.data),String(b.data))||ord(a.sigla,b.sigla));
-function pile(eventi,max=8){
-  const anni=new Map();for(const e of eventi){if(!anni.has(e.anno))anni.set(e.anno,[]);anni.get(e.anno).push(e)}
-  return[...anni].map(([anno,tutti])=>{const n=tutti.length>max?max-1:tutti.length;return{anno,tutti,visibili:tutti.slice(0,n),altri:tutti.length-n}});
-}
+// periodo del caso: "1936–2023", "1941–" (aperto, fino a ora) o, se manca, dal primo all'ultimo evento
+const periodoCaso=(c,ora)=>{const m=String(c.periodo||'').match(/(\d{4})\s*[–-]\s*(\d{4})?/),y=(c.eventi||[]).map(e=>e.anno);return m?[+m[1],m[2]?+m[2]:ora]:y.length?[Math.min(...y),Math.max(...y)]:null};
+const limiti=eventi=>{const y=eventi.map(e=>e.anno);return[Math.floor(Math.min(...y)/10)*10,Math.floor(Math.max(...y)/10)*10+10]};
+const stessoAnno=(casi,anno)=>casi.map(caso=>({caso,eventi:(caso.eventi||[]).filter(e=>e.anno===anno).sort((a,b)=>ord(String(a.data),String(b.data)))})).filter(g=>g.eventi.length);
 // principale = primo di file[]; gli altri per primo anno nel titolo (es. "(1936–1961)"), poi percorso
 const fileDelCaso=c=>{const f=c?.file||[],anno=x=>(String(x.titolo||'').match(/\b\d{4}\b/)||['9999'])[0];return{principale:f[0]||null,altri:f.slice(1).sort((a,b)=>ord(anno(a),anno(b))||ord(String(a.percorso),String(b.percorso)))}};
 const CASSETTI=['A–C','D–F','G–L','M–O','P–R','S–U','V–Z'];
@@ -230,7 +235,7 @@ function inComune(casi,tag,campi){
   }
   return[...voci.values()].filter(v=>v.sigle.size>1).map(v=>({...v,sigle:[...v.sigle].sort(ord)})).sort((a,b)=>b.sigle.length-a.sigle.length||per('nome')(a,b));
 }
-return{cassetti,lineaDelTempo,pile,ultimiCasi,fileDelCaso,inComune,percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
+return{cassetti,lineaDelTempo,periodoCaso,limiti,stessoAnno,ultimiCasi,fileDelCaso,inComune,percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
 })();
 </script>
 <script>
@@ -338,56 +343,68 @@ $('comandi').addEventListener('change',()=>{$('pannello').hidden=true;lavagna()}
 if(innerWidth<760)$('comandi').open=false;
 /* scrivania */
 const TINTE=['#1F2A44','#B3261E','#23423A','#8A5A12','#5B3A78','#1F6F8B'];
-let evScelto='',annoAperto=0,portaVista=true;
-const tinta=s=>{if(dati.casi.length>TINTE.length)return TINTE[0];return TINTE[dati.casi.map(c=>c.sigla).sort().indexOf(s)]};
+const tinta=s=>TINTE[Math.max(0,dati.casi.map(c=>c.sigla).sort().indexOf(s))%TINTE.length];
 const marca=s=>`<span class="marca" style="background:${tinta(s)}">${E(s)}</span>`;
-const chiaveEv=e=>[e.sigla,e.percorso,e.data,e.testo].join('|');
-function biglietto(lista){
-  $('biglietto').innerHTML='<ul>'+lista.map(e=>`<li><span>${marca(e.sigla)} ${E(e.data)}</span><span>${E(e.testo)} <small>${E(e.stato)}</small></span><a class="btn" href="${E(L.ancora(e.percorso))}">Apri la scheda</a></li>`).join('')+'</ul>';
+const ORA=new Date().getFullYear(),norm=L.normalizza;
+// anno: scelto (0 = il più recente); finestra: [da,a) mostrato, null = tutto; lim e geo servono alla striscia del periodo
+let anno=0,finestra=null,portaVista=true,lim=[0,1],geo={W:1,SX:0,DX:0};
+// cronologia.json si scarica una volta, alla prima apertura della scrivania; statoTempo: '' in arrivo, 'ok', o il messaggio d'errore
+let cronologia=null,statoTempo='';
+function caricaCronologia(){
+  cronologia??=fetch('cronologia.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(d=>{if(!d||typeof d.eventi!=='object'||Array.isArray(d.eventi))throw new Error('formato non valido');for(const c of dati.casi)c.eventi=Array.isArray(d.eventi[c.sigla])?d.eventi[c.sigla]:[];statoTempo='ok'})
+    .catch(e=>{statoTempo=`La linea del tempo non è disponibile (${e.message}). Ricarica la pagina tra qualche minuto.`})
+    .finally(()=>{if(!$('scrivania').hidden)tempo()});
 }
+const mese=e=>{const m=String(e.data).match(/^\d{4}-(\d{2})/);return m?(m[1]-.5)/12:.5};
 function tempo(){
-  const eventi=L.lineaDelTempo(dati.casi),sel=$('filtroCaso'),scelta=sel.value;
-  sel.innerHTML='<option value="">tutti</option>'+dati.casi.map(c=>`<option value="${E(c.sigla)}">${E(c.sigla)} ${E(c.titolo)}</option>`).join('');sel.value=scelta;
-  if(!eventi.length){$('legendaTempo').textContent='';$('biglietto').innerHTML='';$('linea').innerHTML=`<p>${caricato?'La linea del tempo si riempirà con le cronologie dei casi pubblicati.':'Apro l’archivio…'}</p>`;return}
-  const molti=dati.casi.length>TINTE.length;
-  $('legendaTempo').innerHTML=`${eventi.length} eventi da ${dati.casi.filter(c=>c.eventi?.length).length} casi. ${molti?'':dati.casi.map(c=>marca(c.sigla)).join(' ')} Cerchio vuoto: data approssimata.`;
-  const pile=L.pile(eventi,8),da=Math.floor(eventi[0].anno/10)*10,a=Math.floor(eventi.at(-1).anno/10)*10+10;
-  const W=1160,passo=18,alt=Math.max(...pile.map(p=>p.visibili.length+(p.altri?1:0)))*passo+14,x=n=>24+(n-da)*(W-48)/(a-da);
-  if(!eventi.some(e=>chiaveEv(e)===evScelto)){evScelto=chiaveEv(eventi.at(-1));annoAperto=0}
-  const spento=l=>sel.value&&!l.some(e=>e.sigla===sel.value)?' spento':'';
-  let svg='';
-  for(const p of pile){
-    p.visibili.forEach((e,i)=>{const col=molti&&e.sigla===sel.value?TINTE[1]:tinta(e.sigla),k=chiaveEv(e);
-      svg+=`<g class="punto${spento([e])}${!annoAperto&&k===evScelto?' scelto':''}" data-ev="${eventi.indexOf(e)}" tabindex="0" role="button" aria-label="${E(e.sigla+' '+e.data+': '+e.testo)}" transform="translate(${x(e.anno)} ${alt-14-i*passo})"><title>${E(e.data+' · '+e.sigla)}</title><circle class="anello" r="12"/><circle r="7" fill="${e.circa?'#F7F6F0':col}" stroke="${col}"/></g>`});
-    if(p.altri)svg+=`<g class="punto${spento(p.tutti)}${annoAperto===p.anno?' scelto':''}" data-anno="${p.anno}" tabindex="0" role="button" aria-label="Tutti gli eventi del ${p.anno}" transform="translate(${x(p.anno)} ${alt-14-p.visibili.length*passo})"><circle class="anello" r="12"/><text text-anchor="middle" y="5">+${p.altri}</text></g>`;
-  }
-  svg+=`<line x1="10" x2="${W-10}" y1="${alt}" y2="${alt}" stroke="#1F2A44" stroke-width="2"/>`;
-  for(let n=da;n<=a;n+=10)svg+=`<line x1="${x(n)}" x2="${x(n)}" y1="${alt}" y2="${alt+8}" stroke="#1F2A44" stroke-width="2"/><text x="${x(n)}" y="${alt+28}" text-anchor="middle">${n}</text>`;
-  const vecchio=$('linea').scrollLeft;
-  $('linea').innerHTML=`<svg viewBox="0 0 ${W} ${alt+36}">${svg}</svg>`;
-  $('linea').scrollLeft=vecchio;
-  const scelti=annoAperto?pile.find(p=>p.anno===annoAperto).tutti:eventi.filter(e=>chiaveEv(e)===evScelto).slice(0,1);
-  biglietto(scelti);
-  if(portaVista&&$('linea').clientWidth){portaVista=false;$('linea').scrollLeft=x(scelti[0].anno)/W*$('linea').scrollWidth-$('linea').clientWidth/2}
+  const tutti=L.lineaDelTempo(dati.casi),qc=norm($('fCasi').value),qf=norm($('fFatti').value),trovato=e=>qf&&norm(e.testo).includes(qf);
+  const vis=dati.casi.map(c=>({c,p:L.periodoCaso(c,ORA)})).filter(v=>v.p&&(!qc||norm(v.c.sigla+' '+v.c.titolo).includes(qc))).sort((x,y)=>x.p[0]-y.p[0]||x.c.sigla.localeCompare(y.c.sigla));
+  $('linea').hidden=!tutti.length||!vis.length;
+  if($('linea').hidden){$('legendaTempo').textContent='';$('registro').innerHTML=`<p>${tutti.length?'Nessun caso corrisponde al filtro.':statoTempo==='ok'?'La linea del tempo si riempirà con le cronologie dei casi pubblicati.':statoTempo||'Apro l’archivio…'}</p>`;return}
+  lim=L.limiti(tutti);const [da,a]=finestra||lim;
+  anno=Math.min(Math.max(anno||tutti.at(-1).anno,da),a-1);
+  const W=$('tav').clientWidth||1100,SX=62,DX=10,h=vis.length>10?16:28,TOP=8,H=TOP+vis.length*h+30,cw=(W-SX-DX)/(a-da),x=y=>SX+(y-da)*cw;geo={W,SX,DX};
+  let s='';
+  for(let y=da;y<a;y++)s+=`<rect class="col" data-anno="${y}" x="${x(y)}" y="0" width="${cw}" height="${H-22}"><title>${y}</title></rect>`;
+  const passo=a-da>60?10:a-da>20?5:1;
+  for(let y=Math.ceil(da/passo)*passo;y<=a;y+=passo)s+=`<line x1="${x(y)}" x2="${x(y)}" y1="0" y2="${H-24}" stroke="#1f2a44" stroke-opacity="${y%10?.06:.14}"/><text x="${x(y)}" y="${H-8}" text-anchor="middle">${y}</text>`;
+  vis.forEach(({c,p},i)=>{const yc=TOP+i*h+h/2,col=tinta(c.sigla),p0=Math.max(p[0],da),p1=Math.min(p[1]+1,a);
+    s+=`<text x="4" y="${yc+4}" style="font-size:${h>20?14:12}px;font-weight:700;fill:${col}"><title>${E(c.titolo)}</title>${E(c.sigla)}</text><line x1="${SX}" x2="${W-DX}" y1="${yc}" y2="${yc}" stroke="#1f2a44" stroke-opacity=".08"/>`;
+    if(p1>p0)s+=`<rect x="${x(p0)}" y="${yc-h*.22}" width="${x(p1)-x(p0)}" height="${h*.44}" rx="2" fill="${col}" fill-opacity=".14"/>`;
+    for(const e of c.eventi||[])if(e.anno>=da&&e.anno<a){const t=trovato(e),xx=x(e.anno+mese(e));s+=`<line x1="${xx}" x2="${xx}" y1="${yc-h*.36}" y2="${yc+h*.36}" stroke="${t?'#B3261E':col}" stroke-width="${t?2.5:1.4}" stroke-opacity="${qf&&!t?.12:t?1:.5}"${e.circa?' stroke-dasharray="2 2"':''}/>`}});
+  s+=`<rect x="${x(anno)}" y="0" width="${cw}" height="${H-22}" fill="#B3261E" fill-opacity=".1" pointer-events="none"/><line x1="${x(anno)+cw/2}" x2="${x(anno)+cw/2}" y1="0" y2="${H-22}" stroke="#B3261E" stroke-width="2" pointer-events="none"/>`;
+  $('tav').setAttribute('viewBox',`0 0 ${W} ${H}`);$('tav').setAttribute('height',H);$('tav').innerHTML=s;
+  const xp=y=>SX+(y-lim[0])*(W-SX-DX)/(lim[1]-lim[0]);
+  let t=`<text x="4" y="17">periodo</text><rect x="${SX}" y="2" width="${W-SX-DX}" height="20" fill="#1f2a4410"/>`;
+  for(const e of tutti)t+=`<line x1="${xp(e.anno+mese(e))}" x2="${xp(e.anno+mese(e))}" y1="5" y2="19" stroke="#1f2a44" stroke-opacity=".12"/>`;
+  t+=`<rect x="${xp(da)}" y="1" width="${xp(a)-xp(da)}" height="22" fill="#C9A66B55" stroke="#8A5A12" stroke-width="2"/>`;
+  for(let y=lim[0];y<=lim[1];y+=10)t+=`<text x="${xp(y)}" y="35" text-anchor="middle">${y}</text>`;
+  $('pan').setAttribute('viewBox',`0 0 ${W} 38`);$('pan').setAttribute('height',38);$('pan').innerHTML=t;
+  const n=vis.reduce((k,v)=>k+(v.c.eventi||[]).length,0),k=qf?tutti.filter(trovato).length:0;
+  $('legendaTempo').textContent=`${vis.length} ${vis.length===1?'caso':'casi'} · ${n} eventi · ${da}–${a-1}${qf?` · «${$('fFatti').value.trim()}» in ${k} fatti`:''} · tacca tratteggiata: data approssimata`;
+  const g=L.stessoAnno(vis.map(v=>v.c),anno),m=g.reduce((k,x)=>k+x.eventi.length,0);
+  $('registro').innerHTML=`<h3>${anno} · nello stesso anno</h3><p class="nota">${m?`${m} ${m===1?'fatto':'fatti'} in ${g.length} ${g.length===1?'caso':'casi'}`:'Nessun fatto registrato in questo anno.'}</p>`
+  +g.map(({caso:c,eventi:l})=>`<details open><summary>${marca(c.sigla)} ${E(c.titolo)} <small>(${l.length})</small></summary><ul>${l.map(e=>`<li${trovato(e)?' class="trovato"':''}><span class="d">${E(e.data)}</span><span>${E(e.testo)} <small>${E(e.stato)}</small></span><a class="btn" href="${E(L.ancora(e.percorso))}">Apri la scheda</a></li>`).join('')}</ul></details>`).join('');
+  if(portaVista&&$('linea').clientWidth){portaVista=false;$('linea').scrollLeft=x(anno)-$('linea').clientWidth/2}
 }
-function scegliEvento(t){
-  const g=t.closest?.('.punto');if(!g)return;
-  if(g.dataset.anno)annoAperto=Number(g.dataset.anno);else{annoAperto=0;evScelto=chiaveEv(L.lineaDelTempo(dati.casi)[g.dataset.ev])}
-  const fuoco=document.activeElement===g,sel=g.dataset.anno?`[data-anno="${g.dataset.anno}"]`:`[data-ev="${g.dataset.ev}"]`;
-  tempo();if(fuoco)$('linea').querySelector(sel)?.focus();
-}
-$('linea').addEventListener('click',e=>scegliEvento(e.target));
-$('linea').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();scegliEvento(e.target)}});
-$('filtroCaso').addEventListener('change',()=>{
-  const l=L.lineaDelTempo(dati.casi).filter(e=>e.sigla===$('filtroCaso').value);
-  if(l.length){evScelto=chiaveEv(l.at(-1));annoAperto=0;portaVista=true}tempo();
-});
+$('tav').addEventListener('click',e=>{const r=e.target.closest('[data-anno]');if(r){anno=+r.dataset.anno;tempo()}});
+$('tav').addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(!d)return;e.preventDefault();anno+=d;tempo()});
+let tira=null;
+const annoPan=e=>{const r=$('pan').getBoundingClientRect(),{W,SX,DX}=geo;return Math.round(lim[0]+((e.clientX-r.left)*W/r.width-SX)/(W-SX-DX)*(lim[1]-lim[0]))};
+$('pan').addEventListener('pointerdown',e=>{$('pan').setPointerCapture(e.pointerId);tira=annoPan(e)});
+$('pan').addEventListener('pointermove',e=>{if(tira==null)return;const b=annoPan(e),m=Math.max(lim[0],Math.min(tira,b)),M=Math.min(lim[1],Math.max(tira,b));if(M-m>=3){finestra=[m,M];tempo()}});
+for(const t of ['pointerup','pointercancel'])$('pan').addEventListener(t,()=>tira=null);
+$('tutto').addEventListener('click',()=>{finestra=null;tempo()});
+$('fCasi').addEventListener('input',tempo);$('fFatti').addEventListener('input',tempo);
+addEventListener('resize',()=>{if(!$('scrivania').hidden)tempo()});
 function comune(id,campi,vuoto){
   const l=L.inComune(dati.casi,dati.tag,campi);
   const riga=v=>`<li>${E(v.nome)}<span>${v.sigle.map(marca).join('')}</span></li>`;
   $(id).innerHTML=l.length?`<ul class="lista">${l.slice(0,6).map(riga).join('')}</ul>${l.length>6?`<details><summary>altri ${l.length-6}</summary><ul class="lista">${l.slice(6).map(riga).join('')}</ul></details>`:''}`:`<p>${caricato?vuoto:'Apro l’archivio…'}</p>`;
 }
 function scrivania(){
+  if(caricato)caricaCronologia();
   tempo();
   $('ultimi').innerHTML=L.ultimiCasi(dati.casi,4).map(c=>`<a class="cartella" href="#archivio-${E(c.sigla)}">${marca(c.sigla)}<h3>${E(c.titolo)}</h3><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></a>`).join('')||`<p class="vuoto">${caricato?'Nessun caso pubblicato.':'Apro l’archivio…'}</p>`;
   comune('nomi',['persone','organizzazioni'],'Compariranno quando due casi condividono un nome.');

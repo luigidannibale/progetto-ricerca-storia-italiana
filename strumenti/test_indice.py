@@ -1,6 +1,6 @@
 import json, tempfile, unittest
 from pathlib import Path
-from indice import genera, eventi
+from indice import genera, eventi, dividi
 
 F = 'casi-di-studio/persone/a.md'
 VALIDA = '''# Alfa, Uno
@@ -131,6 +131,13 @@ class Eventi(unittest.TestCase):
         avvisi = []
         genera(Indice.radice(self, caso(), caso('BB')), avvisi)
         self.assertEqual(avvisi, [])
+
+    def test_dividi(self):
+        i = genera(Indice.radice(self, caso()))
+        senza, cron = dividi(i)
+        self.assertTrue(all('eventi' not in c for c in senza['casi']))
+        self.assertEqual(cron, {'versione': 1, 'eventi': {'AA': i['casi'][0]['eventi']}})
+        self.assertEqual(senza['tag'], i['tag'])
 
     def test_quattro_colonne(self):
         l, _ = eventi('## Cronologia\n| Data | Evento | Stato | Fonti |\n|---|---|---|---|\n| 2001 | x | ⚖️ | [1] |\n')

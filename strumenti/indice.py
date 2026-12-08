@@ -1,4 +1,4 @@
-"""Genera indice.json dai file casi/*.json. Si ferma se trova errori."""
+"""Genera indice.json e cronologia.json dai file casi/*.json. Si ferma se trova errori."""
 import json, re, sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -200,6 +200,11 @@ def genera(radice: Path, avvisi=None) -> dict:
         'fili': fili,
     }
 
+def dividi(indice: dict):
+    """Toglie gli eventi dall'indice: vanno in cronologia.json, che scarica solo la scrivania."""
+    senza = {**indice, 'casi': [{k: v for k, v in c.items() if k != 'eventi'} for c in indice['casi']]}
+    return senza, {'versione': 1, 'eventi': {c['sigla']: c['eventi'] for c in indice['casi']}}
+
 if __name__ == '__main__':
     radice = Path(__file__).resolve().parent.parent
     avvisi = []
@@ -207,7 +212,8 @@ if __name__ == '__main__':
         indice = genera(radice, avvisi)
     except ValueError as e:
         sys.exit(f'Indice non generato:\n{e}')
-    (radice / 'indice.json').write_text(json.dumps(indice, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    for nome, dati in zip(('indice.json', 'cronologia.json'), dividi(indice)):
+        (radice / nome).write_text(json.dumps(dati, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     for a in avvisi:
         print('Avviso:', a)
-    print(f'indice.json: {len(indice["casi"])} casi, {len(indice["fili"])} fili')
+    print(f'indice.json: {len(indice["casi"])} casi, {len(indice["fili"])} fili; cronologia.json: {sum(len(c["eventi"]) for c in indice["casi"])} eventi')

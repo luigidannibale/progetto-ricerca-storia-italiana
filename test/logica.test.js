@@ -29,7 +29,11 @@ test('percorso ammesso',()=>{assert.ok(L.percorsoValido('casi-di-studio/persone/
 const ev=(anno,data=String(anno))=>({anno,data,testo:'t',stato:'✅',circa:false,percorso:'casi-di-studio/a.md'});
 const J=x=>JSON.parse(JSON.stringify(x));
 test('lineaDelTempo',()=>{const l=L.lineaDelTempo([c('B',{eventi:[ev(2000),ev(1990)]}),c('A',{eventi:[ev(2000,'2000-05'),ev(2000)]}),c('Z')]);assert.equal(l.map(e=>e.sigla+' '+e.data).join(','),'B 1990,A 2000,B 2000,A 2000-05');assert.equal(L.lineaDelTempo([]).length,0)});
-test('pile',()=>{const l=[...Array(10)].map(()=>ev(2000)).concat(ev(2001));const p=L.pile(l,8);assert.deepStrictEqual(J(p.map(x=>[x.anno,x.visibili.length,x.altri])),[[2000,7,3],[2001,1,0]]);assert.deepStrictEqual(J(L.pile(l.slice(0,8),8).map(x=>[x.visibili.length,x.altri])),[[8,0]])});
+test('periodoCaso',()=>{assert.deepStrictEqual(J(L.periodoCaso({periodo:'1936–2023'},2026)),[1936,2023]);assert.deepStrictEqual(J(L.periodoCaso({periodo:'1941–'},2026)),[1941,2026]);
+assert.deepStrictEqual(J(L.periodoCaso({periodo:'',eventi:[ev(1990),ev(1950)]},2026)),[1950,1990]);assert.equal(L.periodoCaso({},2026),null)});
+test('limiti',()=>{assert.deepStrictEqual(J(L.limiti([ev(2023),ev(1936)])),[1930,2030]);assert.deepStrictEqual(J(L.limiti([ev(1990)])),[1990,2000])});
+test('stessoAnno',()=>{const r=L.stessoAnno([c('A',{eventi:[ev(1990,'1990-05'),ev(1991),ev(1990,'1990-01')]}),c('B',{eventi:[ev(1985)]}),c('C')],1990);
+assert.deepStrictEqual(J(r.map(g=>[g.caso.sigla,g.eventi.map(e=>e.data).join()])),[['A','1990-01,1990-05']]);assert.equal(L.stessoAnno([],1990).length,0)});
 test('ultimiCasi',()=>{const l=['A','B','C','D','E'].map((s,i)=>c(s,{pubblicatoIl:'2026-0'+(i<2?1:i)+'-01'}));assert.equal(sig(L.ultimiCasi(l,4)),'E,D,C,A')});
 test('inComune',()=>{const l=[c('AA',{titolo:'Alfa, Uno'}),c('BB',{titolo:'Beta, Due'}),c('CC')];const t={AA:{persone:['Comune, X','Solo, Y','Beta, Due'],temi:['mafia']},BB:{persone:['Comune, X'],organizzazioni:['IMI'],temi:['mafia']},CC:{persone:['comune, x'],organizzazioni:['IMI']}};
 const n=L.inComune(l,t,['persone','organizzazioni']);assert.deepStrictEqual(J(n.map(x=>[x.nome,x.sigle.join()])),[['Comune, X','AA,BB,CC'],['Beta, Due','AA,BB'],['IMI','BB,CC']]);

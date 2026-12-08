@@ -40,6 +40,7 @@
 | 2013-09-24 | La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro; 12 società, 220 fabbricati e 133 terreni | ⚖️ | [45] [48] [49] |
 | 2014 | Aggiornamento dell'identikit di Messina Denaro, il primo dal 2011 | ✅ | [52] [53] |
 | 2015-04 | Patrizia Messina Denaro, sorella del boss, è condannata a 13 anni in primo grado dal Tribunale di Marsala | ⚖️ | [54] [55] |
+| 2016-10-10 | La Corte d'appello di Palermo aumenta a 14 anni e mezzo la condanna di Patrizia Messina Denaro (13 anni in primo grado), riconoscendola partecipe dell'associazione mafiosa e non concorrente esterna | ⚖️ | [135] [136] [137] |
 | 2017 | Muore Lorenzo Cimarosa, imprenditore di Castelvetrano imparentato con il boss, divenuto collaboratore di giustizia | ✅ | [100] [101] |
 | 2017-08 | Giuseppe Tuzzolino, collaboratore di giustizia, è arrestato per calunnia: le sue accuse, comprese quelle su presunti contatti con Messina Denaro, sono giudicate infondate | ✅ ⚖️ | [56] [57] |
 | 2017-11-15 | Sequestro dei beni del mercante d'arte Gianfranco Becchina, indicato dagli inquirenti come legato a Messina Denaro; Becchina nega ogni rapporto | ✅ | [58] [59] [60] |
@@ -72,6 +73,7 @@
 | 2025-05 | La Corte d'appello di Palermo conferma la condanna a 14 anni per Andrea Bonafede | ⚖️ | [86] [87] [88] |
 | 2025-12-10 | Il Tribunale di Marsala condanna in primo grado a 15 anni Alfonso Tumbarello, medico di Bonafede, per concorso esterno in associazione mafiosa e falso ideologico | ⚖️ | [89] [90] |
 | 2026-01-15 | Nel giudizio d'appello su Giovanni Luppino la procura generale di Palermo chiede 12 anni | ✅ | [127] [128] |
+| 2026-01-23 | La Corte d'appello di Palermo conferma la condanna a 14 anni per associazione mafiosa di Rosalia Messina Denaro | ⚖️ | [138] [139] |
 | 2026-03 | La Corte d'appello di Palermo revoca la confisca, disposta nel 2021, del patrimonio di Gianfranco Becchina, mercante d'arte ritenuto dagli inquirenti vicino a Messina Denaro | ⚖️ | [129] [130] |
 | 2026-03-04 | La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata) | ⚖️ | [131] [132] [133] |
 | 1981 | Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto "don Ciccio", è campiere dei terreni della famiglia D'Alì | ⚖️ | [68] [74] [134] |
@@ -217,3 +219,8 @@
 132. BlogSicilia, "Confiscati i beni di Andrea Bonafede, l'uomo che diede l'identità a Matteo Messina Denaro", 2026-03-04 — https://www.blogsicilia.it/palermo/confiscati-i-beni-di-andrea-bonafede-luomo-che-diede-lidentita-a-matteo-messina-denaro/1233690/
 133. AGI, "Messina Denaro, ultimo covo", 2026-03-04 — https://www.agi.it/cronaca/news/2026-03-04/messina-denaro-ultimo-covo-35927195/
 134. LiveSicilia, "Mafia, l'ex senatore D'Alì si costituisce al carcere di Opera", 2022-12-14 — https://livesicilia.it/?p=1364424
+135. La Sicilia (ANSA), "Trapani, processo Eden, aumentata in appello condanna per la sorella del super boss", 2016-10-10 — https://www.lasicilia.it/news/trapani/1007555/trapani-processo-eden-aumentata-in-appello-condanna-per-la-sorella-del-super-boss-matteo-messina-denaro.html
+136. ANSA English, "Messina Denaro sister's jail term extended", 2016-10-10 — https://www.ansa.it/english/news/2016/10/10/messina-denaro-sisters-jail-term-extended_e006c7c6-c4cf-4839-9939-1d10d88f99ff.html
+137. La Sicilia, "Mafia, confermata condanna per i parenti di Matteo Messina Denaro", 2018-04-16 — https://www.lasicilia.it/news/trapani/936644/mafia-confermata-condanna-per-i-parenti-di-matteo-messina-denaro.html
+138. La Sicilia, "Confermata la condanna a 14 anni per Rosalia Messina Denaro", 2026-01-23 — https://www.lasicilia.it/news/cronaca/3014810/confermata-in-appello-la-condanna-a-14-anni-per-associazione-mafiosa-per-rosalia-messina-denaro.html
+139. LiveSicilia, "Rosalia Messina Denaro donna boss, condannata a 14 anni", 2026-01-23 — https://livesicilia.it/?p=1926564

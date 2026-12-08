@@ -7,7 +7,7 @@ Sito statico (GitHub Pages da `main`) con le schede pubbliche dei casi. Si lavor
 - Sorgenti di ricerca: cartella `sorgenti/` (NON versionata: contiene nodi aperti e ipotesi; non va mai committata). Una cartella per caso, `sorgenti/<caso>/` (stesso nome di `casi-di-studio/<caso>/`; le persone con il cognome, es. `dell-utri`), con tre sottocartelle: `originali/` (file del Project, con il nome della pagina pubblica), `rapporti/`, `non-verificati/`.
 - Lingua italiana, tono neutro, nessun giudizio. Prescrizione, amnistia, archiviazione ≠ assoluzione. Berlusconi non fu imputato nel processo Dell'Utri.
 - Ogni link citato va aperto e letto; conta solo se conferma la voce. Wikipedia mai. Voce sotto soglia: nuova ricerca, poi esclusione.
-- Non inventare fonti, numeri o citazioni. Date discordanti: pubblicare solo ciò su cui le fonti concordano (es. solo anno).
+- Non inventare fonti, numeri o citazioni. Fonti discordanti su una data o un dato: se sono due o poche, il dato è incerto e si pubblica solo ciò su cui concordano (es. solo l'anno). Se una fonte dice X e almeno tre o quattro dicono il contrario, si assume vero il contrario (es. nascita di Messina Denaro: 26 aprile, un solo articolo dice 16); la fonte isolata va annotata nel rapporto.
 - Da confermare con l'utente: testo integrale di sentenze su siti terzi (eius.it, PDF di giornali) contato come istituzionale.
 
 ## Procedimento per un file

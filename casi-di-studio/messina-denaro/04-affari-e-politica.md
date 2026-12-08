@@ -15,10 +15,12 @@
 |---|---|---|---|
 | 1981 | Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto "don Ciccio", è campiere dei terreni della famiglia D'Alì | ⚖️ | [19] [21] [32] |
 | 2004 → 2006 | Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito | ✅ | [24] [25] [26] [27] |
+| 2010-09 | La DIA esegue il sequestro dei beni dell'imprenditore Vito Nicastri, per oltre 1,5 miliardi di euro | ✅ | [53] [54] [55] |
 | 2011-01-31 | Il Tribunale di Marsala condanna Giuseppe Grigoli, imprenditore della grande distribuzione, a 12 anni e Matteo Messina Denaro a 27 anni e 1 mese per associazione mafiosa; per continuazione con una precedente condanna definitiva la pena complessiva del boss è fissata a 30 anni | ⚖️ | [2] [3] |
 | 2012-07 | La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni e riduce da 27 a 20 anni la pena di Matteo Messina Denaro | ⚖️ | [4] [5] [50] |
 | 2013 | Riina, intercettato in carcere in colloquio con Alberto Lorusso, commenta gli investimenti nell'eolico attribuiti a Messina Denaro; le conversazioni sono rese note dalla stampa nel 2014 | ✅ | [33] [34] |
 | 2013 | In un colloquio registrato nel carcere di Trapani, Vincenzo Panicola, cognato di Messina Denaro, parla con la moglie Patrizia, sorella del latitante, dei timori che Giuseppe Grigoli collabori con gli inquirenti; Patrizia riferisce la risposta «che nessuno lo tocchi», presentata come proveniente dal fratello. Le fonti divergono sul giorno del colloquio | ✅ | [35] [36] |
+| 2013-04-03 | La DIA esegue la confisca, disposta dal Tribunale di Trapani, dei beni di Nicastri per 1,3 miliardi di euro | ⚖️ | [54] [55] |
 | 2013-09-24 | La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro; 12 società, 220 fabbricati e 133 terreni | ⚖️ | [5] [6] [7] |
 | 2017 | Muore Lorenzo Cimarosa, imprenditore di Castelvetrano imparentato con il boss, divenuto collaboratore di giustizia | ✅ | [37] [38] |
 | 2017-08 | Giuseppe Tuzzolino, collaboratore di giustizia, è arrestato per calunnia: le sue accuse, comprese quelle su presunti contatti con Messina Denaro, sono giudicate infondate | ✅ ⚖️ | [39] [40] |
@@ -39,7 +41,7 @@
 
 ## Note
 - Le ricostruzioni di collaboratori di giustizia e le motivazioni delle sentenze sono riportate come tali; per Becchina e Satiro non risultano esiti processuali che attribuiscano i fatti a Messina Denaro.
-- Le fonti divergono su data e natura del provvedimento sul patrimonio di Nicastri (sequestro o confisca; 2010, 2012, 2013 o 2015): non è indicata una data.
+- Per il patrimonio di Nicastri: sequestro nel settembre 2010 e confisca nell'aprile 2013; la DIA indica anche un provvedimento di confisca dell'agosto 2015, senza chiarirne il rapporto con quello del 2013.
 
 ## Fonti
 1. Camera dei deputati e Senato della Repubblica, XV legislatura, Disegni di legge e relazioni – Documenti, relazione della commissione parlamentare, pp. 49-50 (operazione "Mida", Gruppo 6 GDO) — https://documenti.camera.it/_dati/leg15/lavori/documentiparlamentari/indiceetesti/023/007/00000005.pdf (istituzionale)
@@ -83,7 +85,7 @@
 39. Il Fatto Quotidiano, "Mafia, attentati inventati e rivelazioni su Messina Denaro copiate dai giornali: le false accuse del pentito Tuzzolino", 2017-08-18 — https://www.ilfattoquotidiano.it/2017/08/18/mafia-attentati-inventati-e-rivelazioni-su-messina-denaro-copiate-dai-giornali-le-false-accuse-del-pentito-tuzzolino/3788722/
 40. LiveSicilia, "Le calunnie del pentito Tuzzolino. Condannato a 3 anni e 8 mesi", 2018-02-15 — https://livesicilia.it/?p=365548
 41. LiveSicilia, "Quando Matteo Messina Denaro voleva rubare il Satiro danzante", 2017-11-15 — https://livesicilia.it/?p=357907
-42. Commissione parlamentare antimafia, XVII legislatura, Relazione sulle infiltrazioni di cosa nostra e della 'ndrangheta nella massoneria in Sicilia e Calabria, Doc. XXIII n. 33, approvata il 2017-12-21 — https://documenti.camera.it/leg17/resoconti/commissioni/bollettini/pdf/2017/12/21/leg.17.bol0936.data20171221.com24.pdf (istituzionale)
+42. Commissione parlamentare antimafia, XVII legislatura, Relazione sulle infiltrazioni di cosa nostra e della 'ndrangheta nella massoneria in Sicilia e Calabria, bollettino del 2017-12-21, relazione approvata il 2017-12-21 — https://documenti.camera.it/leg17/resoconti/commissioni/bollettini/pdf/2017/12/21/leg.17.bol0936.data20171221.com24.pdf (istituzionale)
 43. AGI, processo Vaccarino (testimonianza di Mori), 2020-05-02 — https://www.agi.it/cronaca/news/2020-05-02/messina-denaro-processo-vaccarino-mafia-8500008/
 44. LiveSicilia, "Messina Denaro: inquinatori di pozzi, 007 e scrivani misteriosi" — https://livesicilia.it/?p=1267784
 45. AGI, "Matteo Messina Denaro comandava il partito Sicilia Libera", 2021-08-24 — https://www.agi.it/cronaca/news/2021-08-24/matteo-messina-denaro-comandava-partito-sicilia-libera-13652244/
@@ -94,3 +96,6 @@
 50. Giornale di Sicilia, "Pena confermata al «re dei supermercati». Leggero sconto per Messina Denaro", 2012-07-05 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20120705gdsb.pdf
 51. La Repubblica, "Il mercante d'arte e le buste dei soldi per Messina Denaro. Sequestro della Dia", 2017-11-16 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20171116repa.pdf
 52. Giornale di Sicilia, "«Borse di soldi per Matteo». Grigoli svela i traffici del boss", 2017-11-16 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20171116gdsa.pdf
+53. Direzione Investigativa Antimafia, Ministero dell'Interno, scheda «Operazione Vento del Sud (confisca Nicastri)» — https://direzioneinvestigativaantimafia.interno.gov.it/pannello09/ (istituzionale)
+54. Il Sole 24 Ore, Nino Amadore, "Confiscato l'impero eolico", 2013-04-04 — https://st.ilsole24ore.com/art/notizie/2013-04-04/confiscato-impero-eolico-064156.shtml
+55. Sky TG24, "Mafia, maxi confisca Dia: 1 miliardo e 300 milioni", 2013-04-03 — https://tg24.sky.it/cronaca/2013/04/03/mafia_maxi_confisca_dia_1_miliardo_300_milioni

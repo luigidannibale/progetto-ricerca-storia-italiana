@@ -23,7 +23,7 @@
 | 2023-02-13 | Nel carcere dell'Aquila è interrogato dal procuratore di Palermo Maurizio de Lucia e dall'aggiunto Paolo Guido e risponde ad alcune domande | ✅ | [34] [35] |
 | 2023-03-03 | Il ROS arresta la sorella Rosalia con l'accusa di associazione mafiosa; l'indagine parte da un appunto sulla salute del fratello trovato in casa sua | ✅ | [36] [37] [38] [39] |
 | 2023-07-19 | La Corte d'assise d'appello di Caltanissetta conferma l'ergastolo per le stragi del 1992; la sentenza non è definitiva | ⚖️ | [40] [41] [42] |
-| 2023-08-08 | Dal carcere è trasferito all'ospedale San Salvatore dell'Aquila dopo un peggioramento delle condizioni ed è operato per un blocco intestinale; nello stesso giorno sono depositati i verbali dell'interrogatorio del 13 febbraio, nei quali dice che non si pentirà | ✅ | [42] [43] [44] [35] |
+| 2023-08-08 | Dal carcere è trasferito all'ospedale San Salvatore dell'Aquila dopo un peggioramento delle condizioni ed è operato per un blocco intestinale; nello stesso giorno sono depositati i verbali dell'interrogatorio del 13 febbraio, nei quali dice che non si pentirà | ✅ | [1] [43] [44] [35] |
 | 2023-08-09 | Dopo l'intervento è ricoverato in rianimazione | ✅ | [43] [44] |
 | 2023-09-22 | Entra in coma irreversibile; secondo il suo testamento biologico non è prolungata la nutrizione forzata | ✅ | [10] [45] |
 | 2023-09-25 | Muore nel reparto detenuti dell'ospedale San Salvatore dell'Aquila, a 61 anni, per un tumore al colon in stadio avanzato; era detenuto in regime di 41 bis | ✅ | [11] [10] [12] |

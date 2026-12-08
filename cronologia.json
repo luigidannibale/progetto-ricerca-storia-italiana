@@ -2130,7 +2130,7 @@
     "anno": 1990,
     "circa": false,
     "data": "1990",
-    "testo": "Il procuratore di Marsala Paolo Borsellino chiede misure di prevenzione contro il padre, Francesco Messina Denaro; il tribunale di Trapani respinge il divieto di soggiorno. Nello stesso anno viene emesso un ordine di cattura per associazione mafiosa e il padre diventa latitante",
+    "testo": "Il procuratore di Marsala Paolo Borsellino chiede misure di prevenzione contro il padre, Francesco Messina Denaro; il tribunale di Trapani respinge il divieto di soggiorno. Nello stesso anno viene emesso contro di lui un ordine di cattura per associazione mafiosa",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2249,8 +2249,16 @@
    {
     "anno": 2004,
     "circa": false,
-    "data": "2004 → 2006",
-    "testo": "Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito",
+    "data": "2004",
+    "testo": "Dal 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2010,
+    "circa": false,
+    "data": "2010-09",
+    "testo": "La DIA esegue il sequestro dei beni dell'imprenditore Vito Nicastri, per oltre 1,5 miliardi di euro",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2313,6 +2321,14 @@
    {
     "anno": 2013,
     "circa": false,
+    "data": "2013-04-03",
+    "testo": "La DIA esegue la confisca, disposta dal Tribunale di Trapani, dei beni di Nicastri per 1,3 miliardi di euro",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2013,
+    "circa": false,
     "data": "2013-09-24",
     "testo": "La sezione misure di prevenzione del Tribunale di Trapani confisca i beni di Giuseppe Grigoli, eseguita dalla DIA di Palermo: patrimonio di circa 700 milioni di euro; 12 società, 220 fabbricati e 133 terreni",
     "stato": "⚖️",
@@ -2346,7 +2362,7 @@
     "anno": 2018,
     "circa": false,
     "data": "2018-04",
-    "testo": "La Corte di cassazione conferma la condanna di Patrizia Messina Denaro per associazione mafiosa, che diventa definitiva",
+    "testo": "La Corte di cassazione conferma la condanna di Patrizia Messina Denaro per associazione mafiosa, che diventa definitiva; la pena è di 14 anni e mezzo",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2602,7 +2618,7 @@
     "anno": 2025,
     "circa": false,
     "data": "2025-01-17",
-    "testo": "Il gup di Palermo Marco Gaeta, con rito abbreviato, condanna a 10 anni l'architetto Massimo Gentile e a 8 anni il tecnico radiologo Cosimo Leone, imputati di avere aiutato la latitanza di Messina Denaro; assolve Leonardo Gulotta",
+    "testo": "Il gup di Palermo Marco Gaeta, con rito abbreviato, condanna a 10 anni l'architetto Massimo Gentile e a 8 anni il tecnico radiologo Cosimo Leone, imputati di avere aiutato la latitanza di Messina Denaro; assolve Leonardo Gulotta per non aver commesso il fatto",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2651,6 +2667,14 @@
     "circa": false,
     "data": "2026-03-04",
     "testo": "La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata)",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-05-07",
+    "testo": "La Corte d'appello di Palermo riduce a 8 anni e 6 mesi la pena dell'architetto Massimo Gentile, escludendo l'aggravante del reimpiego di denaro, conferma gli 8 anni di Cosimo Leone e l'assoluzione di Leonardo Gulotta",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2873,8 +2897,8 @@
    {
     "anno": 2004,
     "circa": false,
-    "data": "2004 → 2006",
-    "testo": "Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito",
+    "data": "2004",
+    "testo": "Dal 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/03-latitanza-1993-2019.md"
    },
@@ -2975,6 +2999,14 @@
     "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
    },
    {
+    "anno": 2010,
+    "circa": false,
+    "data": "2010-09",
+    "testo": "La DIA esegue il sequestro dei beni dell'imprenditore Vito Nicastri, per oltre 1,5 miliardi di euro",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
+   },
+   {
     "anno": 2011,
     "circa": false,
     "data": "2011-01-31",
@@ -3004,6 +3036,14 @@
     "data": "2013",
     "testo": "In un colloquio registrato nel carcere di Trapani, Vincenzo Panicola, cognato di Messina Denaro, parla con la moglie Patrizia, sorella del latitante, dei timori che Giuseppe Grigoli collabori con gli inquirenti; Patrizia riferisce la risposta «che nessuno lo tocchi», presentata come proveniente dal fratello. Le fonti divergono sul giorno del colloquio",
     "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
+   },
+   {
+    "anno": 2013,
+    "circa": false,
+    "data": "2013-04-03",
+    "testo": "La DIA esegue la confisca, disposta dal Tribunale di Trapani, dei beni di Nicastri per 1,3 miliardi di euro",
+    "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
    },
    {
@@ -3162,7 +3202,7 @@
     "anno": 1990,
     "circa": false,
     "data": "1990",
-    "testo": "Il procuratore di Marsala Paolo Borsellino chiede misure di prevenzione contro Francesco Messina Denaro; il tribunale di Trapani respinge il divieto di soggiorno. Nello stesso anno viene emesso un ordine di cattura per associazione mafiosa e il padre diventa latitante",
+    "testo": "Il procuratore di Marsala Paolo Borsellino chiede misure di prevenzione contro Francesco Messina Denaro; il tribunale di Trapani respinge il divieto di soggiorno. Nello stesso anno viene emesso contro di lui un ordine di cattura per associazione mafiosa",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
    },
@@ -3177,8 +3217,8 @@
    {
     "anno": 2004,
     "circa": false,
-    "data": "2004 → 2006",
-    "testo": "Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006)",
+    "data": "2004",
+    "testo": "Dal 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006)",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
    },
@@ -3234,7 +3274,7 @@
     "anno": 2018,
     "circa": false,
     "data": "2018-04",
-    "testo": "La Corte di cassazione conferma la condanna di Patrizia Messina Denaro per associazione mafiosa, che diventa definitiva",
+    "testo": "La Corte di cassazione conferma la condanna di Patrizia Messina Denaro per associazione mafiosa, che diventa definitiva; la pena è di 14 anni e mezzo",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
    },
@@ -3330,7 +3370,7 @@
     "anno": 2025,
     "circa": false,
     "data": "2025-01-17",
-    "testo": "Il gup di Palermo Marco Gaeta, con rito abbreviato, condanna a 10 anni l'architetto Massimo Gentile e a 8 anni il tecnico radiologo Cosimo Leone, imputati di avere aiutato la latitanza di Messina Denaro; assolve Leonardo Gulotta",
+    "testo": "Il gup di Palermo Marco Gaeta, con rito abbreviato, condanna a 10 anni l'architetto Massimo Gentile e a 8 anni il tecnico radiologo Cosimo Leone, imputati di avere aiutato la latitanza di Messina Denaro; assolve Leonardo Gulotta per non aver commesso il fatto",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
    },
@@ -3393,8 +3433,16 @@
    {
     "anno": 2026,
     "circa": false,
+    "data": "2026-05-07",
+    "testo": "La Corte d'appello di Palermo riduce a 8 anni e 6 mesi la pena dell'architetto Massimo Gentile, escludendo l'aggravante del reimpiego di denaro, conferma gli 8 anni di Cosimo Leone e l'assoluzione di Leonardo Gulotta",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
     "data": "2026-07-16",
-    "testo": "La Corte d'appello di Palermo riduce la pena inflitta in primo grado a Laura Bonafede (11 anni e 4 mesi) e conferma l'associazione mafiosa",
+    "testo": "La Corte d'appello di Palermo riduce a 9 anni la pena inflitta in primo grado a Laura Bonafede (11 anni e 4 mesi) e conferma l'associazione mafiosa",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/05-famiglia-e-rete.md"
    },

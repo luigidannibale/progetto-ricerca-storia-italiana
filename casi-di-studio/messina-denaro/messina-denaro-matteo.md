@@ -32,7 +32,7 @@
 | 1996-01-11 | Giuseppe Di Matteo, che non aveva ancora quindici anni, è strangolato e il corpo sciolto nell'acido | ✅ | [6] [7] |
 | 2004 → 2006 | Dall'ottobre 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito | ✅ | [23] [24] [42] [43] |
 | 2011-01-31 | Il Tribunale di Marsala condanna Giuseppe Grigoli, imprenditore della grande distribuzione, a 12 anni e Matteo Messina Denaro a 27 anni e 1 mese per associazione mafiosa; per continuazione con una precedente condanna definitiva la pena complessiva del boss è fissata a 30 anni | ⚖️ | [27] [28] |
-| 2012 | La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni | ⚖️ | [44] [45] |
+| 2012-07 | La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni e riduce da 27 a 20 anni la pena di Matteo Messina Denaro | ⚖️ | [44] [45] [163] |
 | 2012 | Fermi dell'antimafia di Palermo nell'Agrigentino; tra i fermati Leo Sutera, indicato dagli inquirenti come capo del mandamento di Sambuca di Sicilia e figura di collegamento per arrivare al latitante | ✅ | [46] [47] |
 | 2012-01-16 | La Corte d'assise di Palermo condanna all'ergastolo Matteo Messina Denaro, Giuseppe Graviano, Francesco Giuliano, Luigi Giacalone e Salvatore Benigno per il sequestro e l'omicidio di Giuseppe Di Matteo; 12 anni a Gaspare Spatuzza | ⚖️ | [145] [146] |
 | 2013-03-18 | La Corte d'assise d'appello di Palermo conferma gli ergastoli a Matteo Messina Denaro, Giuseppe Graviano, Francesco Giuliano, Salvatore Benigno e Luigi Giacalone per l'omicidio di Giuseppe Di Matteo | ⚖️ | [6] [143] [144] |
@@ -47,6 +47,7 @@
 | 2017-08 | Giuseppe Tuzzolino, collaboratore di giustizia, è arrestato per calunnia: le sue accuse, comprese quelle su presunti contatti con Messina Denaro, sono giudicate infondate | ✅ ⚖️ | [56] [57] |
 | 2017-11-15 | Sequestro dei beni del mercante d'arte Gianfranco Becchina, indicato dagli inquirenti come legato a Messina Denaro; Becchina nega ogni rapporto | ✅ | [58] [59] [60] |
 | 2017-11-15 | Secondo il collaboratore Concetto Mariano, riportato dalla stampa, Messina Denaro avrebbe voluto far rubare il Satiro danzante per rivenderlo a un collezionista straniero; il furto non fu eseguito. Non risultano riscontri né esiti processuali | ✅ | [91] [59] |
+| 2017-11-16 | Secondo quanto Giuseppe Grigoli, ex titolare dei supermercati Despar condannato come braccio imprenditoriale di Messina Denaro, ha riferito ai magistrati, riportato dalla stampa, avrebbe ricevuto da Gianfranco Becchina buste di denaro, fino al 2006, da consegnare a Vincenzo Panicola, cognato del latitante | ✅ | [164] [165] |
 | 2017-12-21 | La Commissione parlamentare antimafia approva la relazione sulle infiltrazioni di Cosa nostra e 'ndrangheta nella massoneria: per Castelvetrano rileva 6 logge su 19 in provincia di Trapani e riferisce indicazioni, non accertate, secondo cui Messina Denaro avrebbe proseguito il disegno di costituire logge riservate a persone di rango | ✅ | [61] |
 | 2019-04 | Tribunale di Caltanissetta: Marcello Viola, ex procuratore di Trapani, è prosciolto nel merito; Maria Teresa Principato, ex procuratore aggiunto di Palermo che seguiva la ricerca del latitante, è condannata a 40 giorni con pena sospesa per rivelazione di segreto d'ufficio; il finanziere Calogero Pulici è assolto | ⚖️ | [102] [103] |
 | 2019-10 | Il giudice per l'udienza preliminare di Palermo condanna a 9 anni, con rito abbreviato, l'imprenditore Vito Nicastri, indicato dall'accusa tra i finanziatori della latitanza di Messina Denaro, per concorso esterno in associazione mafiosa e intestazione fittizia di beni. Le fonti divergono sul giorno e su cosa il giudice abbia stabilito sul sostegno alla latitanza | ⚖️ | [104] [105] |
@@ -128,7 +129,7 @@
 35. AGI, "Borsellino, Messina Denaro e Marsala", 2020-07-16 — https://www.agi.it/cronaca/news/2020-07-16/borsellino-messina-denaro-marsala-9169071/
 36. Domani, "La riunione di Castelvetrano: nel mirino Falcone, Martelli e i giornalisti" — https://www.editorialedomani.it/la-riunione-di-castelvetrano-nel-mirino-falcone-martelli-e-i-giornalisti-omocx043
 37. Domani, "La trasferta romana dei killer e la decisione di sospendere il piano" — https://www.editorialedomani.it/la-trasferta-romana-dei-killer-e-la-decisione-di-sospendere-il-piano-gdhgrebg
-38. Ministero dell'Istruzione e del Merito, "Gli otto «angeli» di Capaci e di via D'Amelio" — https://mim.gov.it/documents/20182/0/Gli+otto+%E2%80%9Cangeli%E2%80%9D+di+Capaci+e+di+via+D%E2%80%99Amelio.pdf/bdf516cf-d771-4244-a7f9-c205cdf8866e
+38. Ministero dell'Istruzione e del Merito, "Gli otto «angeli» di Capaci e di via D'Amelio" — https://mim.gov.it/documents/20182/0/Gli+otto+%E2%80%9Cangeli%E2%80%9D+di+Capaci+e+di+via+D%E2%80%99Amelio.pdf/bdf516cf-d771-4244-a7f9-c205cdf8866e (istituzionale)
 39. Avvenire, "Messina Denaro voleva uccidermi, fuggii gettandomi in mare" — https://www.avvenire.it/attualita/messina-denaro-voleva-uccidermi-fuggii-gettandomi-in-mare_64794
 40. LiveSicilia, "Le dichiarazioni di Tranchina", 2011-04-22 — https://livesicilia.it/?p=105400
 41. Il Giorno, "Matteo Messina Denaro, profilo criminale" — https://www.ilgiorno.it/cronaca/matteo-messina-denaro-profilo-criminale-indagini-a5a7e4bd
@@ -232,7 +233,7 @@
 139. LiveSicilia, "Rosalia Messina Denaro donna boss, condannata a 14 anni", 2026-01-23 — https://livesicilia.it/?p=1926564
 140. Avvenire (ANSA), "Chi è Messina Denaro. Il primo omicidio a 18 anni", 2023-01-16 — https://www.avvenire.it/attualita/chi-e-messina-denaro-il-primo-omicidio-a-18-anni_64763
 141. RSI, "Ecco chi è il boss Matteo Messina Denaro", 2023-01-16 — https://www.rsi.ch/info/mondo/Ecco-chi-%C3%A8-il-boss-Matteo-Messina-Denaro--1808587.html
-142. Ministero dell'Interno, "Testimonianze di coraggio, Giuseppe Montalto, la guardia dell'Ucciardone uccisa per avvertimento", 2017-12-23 — https://www.interno.gov.it/it/notizie/testimonianze-coraggio-giuseppe-montalto-guardia-dellucciardone-uccisa-avvertimento
+142. Ministero dell'Interno, "Testimonianze di coraggio, Giuseppe Montalto, la guardia dell'Ucciardone uccisa per avvertimento", 2017-12-23 — https://www.interno.gov.it/it/notizie/testimonianze-coraggio-giuseppe-montalto-guardia-dellucciardone-uccisa-avvertimento (istituzionale)
 143. Blitz Quotidiano, "Omicidio Di Matteo, confermati cinque ergastoli", 2013-03-18 — https://archivio.blitzquotidiano.it/cronaca-italia/omicidio-di-matteo-confermati-cinque-ergastoli-1506727
 144. ANSA (La Gazzetta del Mezzogiorno), "Five life sentences confirmed for boy's Mafia killers", 2013-03-18 — https://www.lagazzettadelmezzogiorno.it/news/english/443970/five-life-sentences-confirmed-for-boy-s-mafia-killers.amp
 145. LiveSicilia, "Di Matteo, cinque ergastoli", 2012-01-16 — https://livesicilia.it/di-matteo-cinque-ergastoli/
@@ -253,3 +254,6 @@
 160. TrapaniOggi, "Mafia: condannato l'autista di Messina Denaro per tentata estorsione", 2026-07-31 — https://trapanioggi.it/mafia-condannato-lautista-di-messina-denaro-per-tentata-estorsione/
 161. QdS, "Messina Denaro, confermata in Appello la condanna ai figli dell'autista del boss", 2026-10-19 — https://qds.it/messina-denaro-confermata-appello-condanna-figili-autista-boss/
 162. Antimafia Duemila, "Messina Denaro, Riesame dispone carcere alle sorelle: confermata condanna a figli dell'autista", 2026-10-20 — https://antimafiaduemila.com/home/mafie-news/cosa-nostra/messina-denaro-riesame-dispone-carcere-alle-sorelle-confermata-condanna-a-figli-dellautista.html
+163. Giornale di Sicilia, "Pena confermata al «re dei supermercati». Leggero sconto per Messina Denaro", 2012-07-05 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20120705gdsb.pdf
+164. La Repubblica, "Il mercante d'arte e le buste dei soldi per Messina Denaro. Sequestro della Dia", 2017-11-16 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20171116repa.pdf
+165. Giornale di Sicilia, "«Borse di soldi per Matteo». Grigoli svela i traffici del boss", 2017-11-16 — https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/20171116gdsa.pdf

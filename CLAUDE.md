@@ -8,7 +8,7 @@ Sito statico (GitHub Pages da `main`) con le schede pubbliche dei casi. Si lavor
 - Lingua italiana, tono neutro, nessun giudizio. Prescrizione, amnistia, archiviazione ≠ assoluzione. Berlusconi non fu imputato nel processo Dell'Utri.
 - Ogni link citato va aperto e letto; conta solo se conferma la voce. Wikipedia mai. Voce sotto soglia: nuova ricerca, poi esclusione.
 - Non inventare fonti, numeri o citazioni. Fonti discordanti su una data o un dato: se sono due o poche, il dato è incerto e si pubblica solo ciò su cui concordano (es. solo l'anno). Se una fonte dice X e almeno tre o quattro dicono il contrario, si assume vero il contrario (es. nascita di Messina Denaro: 26 aprile, un solo articolo dice 16); la fonte isolata va annotata nel rapporto.
-- Da confermare con l'utente: testo integrale di sentenze su siti terzi (eius.it, PDF di giornali) contato come istituzionale.
+- Deciso (2026-12-08): contano come istituzionali il testo integrale di sentenze su siti terzi (eius.it, Diritto Penale Contemporaneo), DIA e ministeri. Ritagli di stampa d'archivio (es. messinaantiusura.it): si cita la testata originale con il link al ritaglio, come fonte. Sistema Penale e le fonti locali/associative (Tp24, Vittime Mafia ecc.) contano come testate. Se esiste il testo della sentenza, preferirlo alla testata che la riporta.
 
 ## Procedimento per un file
 1. Leggi la sorgente in `sorgenti/<caso>/originali/` e `docs/formato-scheda.md`.

@@ -2265,8 +2265,8 @@
    {
     "anno": 2012,
     "circa": false,
-    "data": "2012",
-    "testo": "La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni",
+    "data": "2012-07",
+    "testo": "La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni e riduce da 27 a 20 anni la pena di Matteo Messina Denaro",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2379,6 +2379,14 @@
     "circa": false,
     "data": "2017-11-15",
     "testo": "Secondo il collaboratore Concetto Mariano, riportato dalla stampa, Messina Denaro avrebbe voluto far rubare il Satiro danzante per rivenderlo a un collezionista straniero; il furto non fu eseguito. Non risultano riscontri né esiti processuali",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2017,
+    "circa": false,
+    "data": "2017-11-16",
+    "testo": "Secondo quanto Giuseppe Grigoli, ex titolare dei supermercati Despar condannato come braccio imprenditoriale di Messina Denaro, ha riferito ai magistrati, riportato dalla stampa, avrebbe ricevuto da Gianfranco Becchina buste di denaro, fino al 2006, da consegnare a Vincenzo Panicola, cognato del latitante",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2977,8 +2985,8 @@
    {
     "anno": 2012,
     "circa": false,
-    "data": "2012",
-    "testo": "La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni",
+    "data": "2012-07",
+    "testo": "La Corte d'appello di Palermo conferma la condanna di Giuseppe Grigoli a 12 anni e riduce da 27 a 20 anni la pena di Matteo Messina Denaro",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
    },
@@ -3035,6 +3043,14 @@
     "circa": false,
     "data": "2017-11-15",
     "testo": "Secondo il collaboratore Concetto Mariano, riportato dalla stampa, Messina Denaro avrebbe voluto far rubare il Satiro danzante per rivenderlo a un collezionista straniero; il furto non fu eseguito. Non risultano riscontri né esiti processuali",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
+   },
+   {
+    "anno": 2017,
+    "circa": false,
+    "data": "2017-11-16",
+    "testo": "Secondo quanto Giuseppe Grigoli, ex titolare dei supermercati Despar condannato come braccio imprenditoriale di Messina Denaro, ha riferito ai magistrati, riportato dalla stampa, avrebbe ricevuto da Gianfranco Becchina buste di denaro, fino al 2006, da consegnare a Vincenzo Panicola, cognato del latitante",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/04-affari-e-politica.md"
    },

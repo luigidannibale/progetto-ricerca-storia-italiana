@@ -52,7 +52,7 @@
 15. AGI, "Borsellino, Messina Denaro e Marsala", 2020-07-16 — https://www.agi.it/cronaca/news/2020-07-16/borsellino-messina-denaro-marsala-9169071/
 16. Domani, "La riunione di Castelvetrano: nel mirino Falcone, Martelli e i giornalisti" — https://www.editorialedomani.it/la-riunione-di-castelvetrano-nel-mirino-falcone-martelli-e-i-giornalisti-omocx043
 17. Domani, "La trasferta romana dei killer e la decisione di sospendere il piano" — https://www.editorialedomani.it/la-trasferta-romana-dei-killer-e-la-decisione-di-sospendere-il-piano-gdhgrebg
-18. Ministero dell'Istruzione e del Merito, "Gli otto «angeli» di Capaci e di via D'Amelio" — https://mim.gov.it/documents/20182/0/Gli+otto+%E2%80%9Cangeli%E2%80%9D+di+Capaci+e+di+via+D%E2%80%99Amelio.pdf/bdf516cf-d771-4244-a7f9-c205cdf8866e
+18. Ministero dell'Istruzione e del Merito, "Gli otto «angeli» di Capaci e di via D'Amelio" — https://mim.gov.it/documents/20182/0/Gli+otto+%E2%80%9Cangeli%E2%80%9D+di+Capaci+e+di+via+D%E2%80%99Amelio.pdf/bdf516cf-d771-4244-a7f9-c205cdf8866e (istituzionale)
 19. LiveSicilia, "Le dichiarazioni di Tranchina", 2011-04-22 — https://livesicilia.it/?p=105400
 20. LiveSicilia, "Il meeting prima della strage", 2010-03-17 — https://livesicilia.it/il-meeting-prima-della-strage-3/
 21. l'Unità, "Gaspare Spatuzza è attendibile", 2010-03-18 — https://archivio.unita.news/assets/main/2010/03/18/page_022.pdf
@@ -63,6 +63,6 @@
 26. Il Post, "La strage al Pac di Milano, trent'anni fa", 2023-07-27 — https://www.ilpost.it/2023/07/27/strage-pac-milano-30-anni/
 27. Tp24, Rino Giacalone, "Giuseppe Montalto, la sua vita come regalo alla mafia", 2012-12-23 — https://www.tp24.it/2012/12/23/rassegna-stampa/giuseppe-montalto-la-sua-vita-come-regalo-alla-mafia/64733
 28. Il Messaggero, "Matteo Messina Denaro, cosa ha fatto? Il boss di Castelvetrano ha una sfilza di ergastoli", 2023 — https://www.ilmessaggero.it/italia/matteo_messina_denaro_cosa_ha_fatto_ergastoli-7566171.html
-29. Ministero dell'Interno, "Testimonianze di coraggio, Giuseppe Montalto, la guardia dell'Ucciardone uccisa per avvertimento", 2017-12-23 — https://www.interno.gov.it/it/notizie/testimonianze-coraggio-giuseppe-montalto-guardia-dellucciardone-uccisa-avvertimento
+29. Ministero dell'Interno, "Testimonianze di coraggio, Giuseppe Montalto, la guardia dell'Ucciardone uccisa per avvertimento", 2017-12-23 — https://www.interno.gov.it/it/notizie/testimonianze-coraggio-giuseppe-montalto-guardia-dellucciardone-uccisa-avvertimento (istituzionale)
 30. LiveSicilia, "Di Matteo, cinque ergastoli", 2012-01-16 — https://livesicilia.it/di-matteo-cinque-ergastoli/
 31. Fanpage, "Sciolsero nell'acido il quindicenne Di Matteo: 5 ergastoli", 2012-01-16 — https://www.fanpage.it/attualita/sciolsero-nell-acido-il-quindicenne-di-matteo-5-ergastoli/

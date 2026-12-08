@@ -170,6 +170,14 @@ class Controlli(unittest.TestCase):
         self.errore('soglia', '[2] [3] |', '[2] |')
         self.errore('soglia', 'https://corriere.it/x', 'https://ilpost.it/y')
 
+    def test_soglia_ritagli_per_testata(self):
+        r = 'https://www.messinaantiusura.it/wp-content/uploads/sites/2/2022/07/'
+        stessa = VALIDA.replace('https://www.ilpost.it/x', r + '20120705repa.pdf').replace('https://corriere.it/x', r + '20120706repb.pdf')
+        with self.assertRaisesRegex(ValueError, 'soglia'):
+            genera(Indice.radice(self, caso(), testo=stessa, rimandi=RIMANDI))
+        diverse = stessa.replace('20120706repb', '20120705gdsa')
+        genera(Indice.radice(self, caso(), testo=diverse, rimandi=RIMANDI))
+
     def test_vietati(self):
         self.errore('Wikipedia', 'https://corriere.it/x', 'https://it.wikipedia.org/x')
         self.errore('casi-di-studio/', 'Terzo', 'Terzo `casi-di-studio/a.md`')

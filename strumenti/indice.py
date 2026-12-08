@@ -5,6 +5,13 @@ from urllib.parse import urlparse
 
 CERTEZZE = ('accertato', 'ipotesi', 'tematico')
 
+
+def dominio(url):
+    # shortcut: i ritagli di messinaantiusura.it contano per testata (sigla nel nome del PDF: repa, gdsb, sica-1 -> rep, gds, sic)
+    host = (urlparse(url).hostname or '').removeprefix('www.')
+    m = re.search(r'/\d{8}([a-z]{2,4}?)[a-z]?(?:-\d+)?\.pdf$', url)
+    return f'{host}/{m[1]}' if host == 'messinaantiusura.it' and m else host
+
 def vuoto(v):
     return not str(v or '').strip()
 
@@ -77,7 +84,7 @@ def controlla(testo: str, rimandi: dict):
         url = re.search(r'https://[^\s)>]+', m[2])
         if not url:
             errori.append(f'fonte {n} senza URL https')
-        fonti[n] = ('(istituzionale)' in m[2], (urlparse(url[0]).hostname or '').removeprefix('www.') if url else '')
+        fonti[n] = ('(istituzionale)' in m[2], dominio(url[0]) if url else '')
     if not numeri:
         errori.append('manca la sezione "## Fonti" con elenco numerato')
     elif numeri != list(range(1, len(numeri) + 1)):

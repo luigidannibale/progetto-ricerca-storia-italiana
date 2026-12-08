@@ -27,7 +27,7 @@ File: `casi-di-studio/persone/<nome>.md` (persone) o `casi-di-studio/<caso>/<fil
 Regole
 - Colonna Stato: solo `✅`, `⚖️` oppure `✅ ⚖️`. Niente testo nella cella.
 - Colonna Fonti e fine di ogni frase del Profilo: rimandi `[n]` separati da spazio; n esiste nella sezione Fonti.
-- Fonti: elenco numerato 1..N senza buchi, una per riga, con URL https. "(istituzionale)" solo per Parlamento, testo di sentenze/decreti, corti, Gazzetta Ufficiale, archivi pubblici.
+- Fonti: elenco numerato 1..N senza buchi, una per riga, con URL https. "(istituzionale)" solo per Parlamento, ministeri e DIA, testo di sentenze/decreti (anche se ospitato su siti terzi, es. eius.it, Diritto Penale Contemporaneo), corti, Gazzetta Ufficiale, archivi pubblici.
 - Soglia B: ogni riga/frase ha almeno una fonte istituzionale oppure due testate giornalistiche diverse (dominio diverso). Wikipedia vietata.
 - Rimandi ad altri casi: `[[SIGLA]]` (es. `[[BER]]`). Mai percorsi `casi-di-studio/…` nel testo.
 - Vietati: "scheda-persona", "nodo", "mappa", "non nasce da un video", "non consultata", "Versione pubblica", stato di lavorazione, legenda, sezione Tag, bibliografia non letta. Sezioni facoltative oltre a quelle sopra: "## Governi" (tabella con Stato e Fonti come ultime due colonne), "## Note" (fatti con fonti) e "## Bibliografia" (solo opere effettivamente consultate).

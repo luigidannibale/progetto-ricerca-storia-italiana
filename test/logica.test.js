@@ -53,3 +53,6 @@ assert.ok(h.includes('<summary><h3>Profilo</h3></summary>'));assert.ok(/<h4>sott
 test('fileDelCaso',()=>{const x=(percorso,titolo)=>({percorso,titolo});const r=L.fileDelCaso({file:[x('p.md','Persona'),x('g.md','Governi (1994–2011)'),x('a.md','Senza anno'),x('b.md','Giovinezza (1936–1961)'),x('c.md','Politica (1994–2023)')]});
 assert.equal(r.principale.percorso,'p.md');assert.equal(r.altri.map(f=>f.percorso).join(),'b.md,c.md,g.md,a.md');
 const v=L.fileDelCaso({});assert.equal(v.principale,null);assert.equal(v.altri.length,0)});
+test('cassetti',()=>{const k=L.cassetti([c('ZZ',{titolo:'Žižek, Ana'}),c('DEL',{titolo:"Dell'Utri, Marcello"}),c('N',{titolo:'123'}),c('BER',{titolo:'Berlusconi, Silvio'}),c('AA',{titolo:'Abate, Uno'})]);
+assert.deepStrictEqual(J(k.map(x=>x.etichetta)),['A–C','D–F','G–L','M–O','P–R','S–U','V–Z']);
+assert.equal(sig(k[0].casi),'AA,BER');assert.equal(sig(k[1].casi),'DEL');assert.equal(sig(k[6].casi),'N,ZZ');assert.equal(k.reduce((n,x)=>n+x.casi.length,0),5)});

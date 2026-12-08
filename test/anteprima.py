@@ -47,6 +47,8 @@ with sync_playwright() as p:
         verifica(f'clic [3] {w}', g.evaluate('location.hash') == '#archivio-DEL' and g.evaluate('document.activeElement.id') == 'fonte-3'
                  and g.locator('#fonte-3').is_visible() and not g.locator('#archivio').is_hidden() and g.evaluate('(r=>r.top>=0&&r.bottom<=innerHeight)(document.getElementById("fonte-3").getBoundingClientRect())'))
         g.screenshot(path=str(qui / f'.superpowers/agenti/A1-fonte-{w}.png'))
+        verifica(f'schedario {w}', g.locator('#elenco [aria-expanded="true"]').all_inner_texts() == [g.locator('[data-cassetto="D–F"]').inner_text()]
+                 and g.locator('#elenco .scheda[aria-current]').get_attribute('href') == '#archivio-DEL' and g.locator('#elenco .cassetto').count() == 7)
         verifica(f'non pubblicata {w}', 'Moro, Aldo (non ancora pubblicata)' in g.inner_text('#lettore'))
         verifica(f'larghezza {w}', g.evaluate('document.documentElement.scrollWidth<=innerWidth && document.querySelector("main").scrollWidth<=document.querySelector("main").clientWidth'))
         verifica(f'legenda tolta {w}', 'Legenda' not in g.inner_text('body') and g.locator('#comandi').inner_text().count('tematico') >= 2)

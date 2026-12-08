@@ -60,3 +60,6 @@ const v=L.fileDelCaso({});assert.equal(v.principale,null);assert.equal(v.altri.l
 test('cassetti',()=>{const k=L.cassetti([c('ZZ',{titolo:'Žižek, Ana'}),c('DEL',{titolo:"Dell'Utri, Marcello"}),c('N',{titolo:'123'}),c('BER',{titolo:'Berlusconi, Silvio'}),c('AA',{titolo:'Abate, Uno'})]);
 assert.deepStrictEqual(J(k.map(x=>x.etichetta)),['A–C','D–F','G–L','M–O','P–R','S–U','V–Z']);
 assert.equal(sig(k[0].casi),'AA,BER');assert.equal(sig(k[1].casi),'DEL');assert.equal(sig(k[6].casi),'N,ZZ');assert.equal(k.reduce((n,x)=>n+x.casi.length,0),5)});
+test('nelPeriodo',()=>{const l=[c('A',{periodo:'1936–2023',eventi:[ev(1950),ev(1995)]}),c('B',{periodo:'1990–1992'}),c('C')];
+const r=(da,a)=>J(L.nelPeriodo(l,da,a,2026).map(v=>[v.caso.sigla,v.eventi.length]));
+assert.deepStrictEqual(r(1990,2000),[['A',1],['B',0]]);assert.deepStrictEqual(r(1960,1980),[['A',0]]);assert.deepStrictEqual(r(1930,2030),[['A',2]].concat([['B',0]]));assert.deepStrictEqual(r(2024,2030),[])});

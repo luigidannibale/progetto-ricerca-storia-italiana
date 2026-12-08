@@ -216,6 +216,7 @@ const lineaDelTempo=casi=>casi.flatMap(c=>(c.eventi||[]).map(e=>({...e,sigla:c.s
 // periodo del caso: "1936–2023", "1941–" (aperto, fino a ora) o, se manca, dal primo all'ultimo evento
 const periodoCaso=(c,ora)=>{const m=String(c.periodo||'').match(/(\d{4})\s*[–-]\s*(\d{4})?/),y=(c.eventi||[]).map(e=>e.anno);return m?[+m[1],m[2]?+m[2]:ora]:y.length?[Math.min(...y),Math.max(...y)]:null};
 const limiti=eventi=>{const y=eventi.map(e=>e.anno);return[Math.floor(Math.min(...y)/10)*10,Math.floor(Math.max(...y)/10)*10+10]};
+const nelPeriodo=(casi,da,a,ora)=>casi.map(caso=>({caso,p:periodoCaso(caso,ora)})).filter(v=>v.p&&v.p[0]<a&&v.p[1]>=da).map(v=>({...v,eventi:(v.caso.eventi||[]).filter(e=>e.anno>=da&&e.anno<a)}));
 const stessoAnno=(casi,anno)=>casi.map(caso=>({caso,eventi:(caso.eventi||[]).filter(e=>e.anno===anno).sort((a,b)=>ord(String(a.data),String(b.data)))})).filter(g=>g.eventi.length);
 // principale = primo di file[]; gli altri per primo anno nel titolo (es. "(1936–1961)"), poi percorso
 const fileDelCaso=c=>{const f=c?.file||[],anno=x=>(String(x.titolo||'').match(/\b\d{4}\b/)||['9999'])[0];return{principale:f[0]||null,altri:f.slice(1).sort((a,b)=>ord(anno(a),anno(b))||ord(String(a.percorso),String(b.percorso)))}};
@@ -235,7 +236,7 @@ function inComune(casi,tag,campi){
   }
   return[...voci.values()].filter(v=>v.sigle.size>1).map(v=>({...v,sigle:[...v.sigle].sort(ord)})).sort((a,b)=>b.sigle.length-a.sigle.length||per('nome')(a,b));
 }
-return{cassetti,lineaDelTempo,periodoCaso,limiti,stessoAnno,ultimiCasi,fileDelCaso,inComune,percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
+return{cassetti,lineaDelTempo,periodoCaso,limiti,nelPeriodo,stessoAnno,ultimiCasi,fileDelCaso,inComune,percorsoValido,ancora,per,gruppi,riprendi,messaggioChat,timbro,normalizza,idNodo,filtraCasi,rendiMarkdown,grafo,disposizione,esc};
 })();
 </script>
 <script>
@@ -359,20 +360,21 @@ function caricaCronologia(){
 const mese=e=>{const m=String(e.data).match(/^\d{4}-(\d{2})/);return m?(m[1]-.5)/12:.5};
 function tempo(){
   const tutti=L.lineaDelTempo(dati.casi),qc=norm($('fCasi').value),qf=norm($('fFatti').value),trovato=e=>qf&&norm(e.testo).includes(qf);
-  const vis=dati.casi.map(c=>({c,p:L.periodoCaso(c,ORA)})).filter(v=>v.p&&(!qc||norm(v.c.sigla+' '+v.c.titolo).includes(qc))).sort((x,y)=>x.p[0]-y.p[0]||x.c.sigla.localeCompare(y.c.sigla));
+  if(tutti.length)lim=L.limiti(tutti);const [da,a]=finestra||lim;
+  // solo i casi il cui periodo tocca la finestra, con i soli eventi dentro la finestra: fili, contatore e ricerca contano questi
+  const vis=L.nelPeriodo(dati.casi.filter(c=>!qc||norm(c.sigla+' '+c.titolo).includes(qc)),da,a,ORA).sort((x,y)=>x.p[0]-y.p[0]||x.caso.sigla.localeCompare(y.caso.sigla));
   $('linea').hidden=!tutti.length||!vis.length;
-  if($('linea').hidden){$('legendaTempo').textContent='';$('registro').innerHTML=`<p>${tutti.length?'Nessun caso corrisponde al filtro.':statoTempo==='ok'?'La linea del tempo si riempirà con le cronologie dei casi pubblicati.':statoTempo||'Apro l’archivio…'}</p>`;return}
-  lim=L.limiti(tutti);const [da,a]=finestra||lim;
+  if($('linea').hidden){$('legendaTempo').textContent='';$('registro').innerHTML=`<p>${tutti.length?qc?'Nessun caso corrisponde al filtro in questo periodo.':'Nessun caso in questo periodo.':statoTempo==='ok'?'La linea del tempo si riempirà con le cronologie dei casi pubblicati.':statoTempo||'Apro l’archivio…'}</p>`;return}
   anno=Math.min(Math.max(anno||tutti.at(-1).anno,da),a-1);
   const W=$('tav').clientWidth||1100,SX=62,DX=10,h=vis.length>10?16:28,TOP=8,H=TOP+vis.length*h+30,cw=(W-SX-DX)/(a-da),x=y=>SX+(y-da)*cw;geo={W,SX,DX};
   let s='';
   for(let y=da;y<a;y++)s+=`<rect class="col" data-anno="${y}" x="${x(y)}" y="0" width="${cw}" height="${H-22}"><title>${y}</title></rect>`;
   const passo=a-da>60?10:a-da>20?5:1;
   for(let y=Math.ceil(da/passo)*passo;y<=a;y+=passo)s+=`<line x1="${x(y)}" x2="${x(y)}" y1="0" y2="${H-24}" stroke="#1f2a44" stroke-opacity="${y%10?.06:.14}"/><text x="${x(y)}" y="${H-8}" text-anchor="middle">${y}</text>`;
-  vis.forEach(({c,p},i)=>{const yc=TOP+i*h+h/2,col=tinta(c.sigla),p0=Math.max(p[0],da),p1=Math.min(p[1]+1,a);
+  vis.forEach(({caso:c,p,eventi},i)=>{const yc=TOP+i*h+h/2,col=tinta(c.sigla),p0=Math.max(p[0],da),p1=Math.min(p[1]+1,a);
     s+=`<text x="4" y="${yc+4}" style="font-size:${h>20?14:12}px;font-weight:700;fill:${col}"><title>${E(c.titolo)}</title>${E(c.sigla)}</text><line x1="${SX}" x2="${W-DX}" y1="${yc}" y2="${yc}" stroke="#1f2a44" stroke-opacity=".08"/>`;
     if(p1>p0)s+=`<rect x="${x(p0)}" y="${yc-h*.22}" width="${x(p1)-x(p0)}" height="${h*.44}" rx="2" fill="${col}" fill-opacity=".14"/>`;
-    for(const e of c.eventi||[])if(e.anno>=da&&e.anno<a){const t=trovato(e),xx=x(e.anno+mese(e));s+=`<line x1="${xx}" x2="${xx}" y1="${yc-h*.36}" y2="${yc+h*.36}" stroke="${t?'#B3261E':col}" stroke-width="${t?2.5:1.4}" stroke-opacity="${qf&&!t?.12:t?1:.5}"${e.circa?' stroke-dasharray="2 2"':''}/>`}});
+    for(const e of eventi){const t=trovato(e),xx=x(e.anno+mese(e));s+=`<line x1="${xx}" x2="${xx}" y1="${yc-h*.36}" y2="${yc+h*.36}" stroke="${t?'#B3261E':col}" stroke-width="${t?2.5:1.4}" stroke-opacity="${qf&&!t?.12:t?1:.5}"${e.circa?' stroke-dasharray="2 2"':''}/>`}});
   s+=`<rect x="${x(anno)}" y="0" width="${cw}" height="${H-22}" fill="#B3261E" fill-opacity=".1" pointer-events="none"/><line x1="${x(anno)+cw/2}" x2="${x(anno)+cw/2}" y1="0" y2="${H-22}" stroke="#B3261E" stroke-width="2" pointer-events="none"/>`;
   $('tav').setAttribute('viewBox',`0 0 ${W} ${H}`);$('tav').setAttribute('height',H);$('tav').innerHTML=s;
   const xp=y=>SX+(y-lim[0])*(W-SX-DX)/(lim[1]-lim[0]);
@@ -381,9 +383,9 @@ function tempo(){
   t+=`<rect x="${xp(da)}" y="1" width="${xp(a)-xp(da)}" height="22" fill="#C9A66B55" stroke="#8A5A12" stroke-width="2"/>`;
   for(let y=lim[0];y<=lim[1];y+=10)t+=`<text x="${xp(y)}" y="35" text-anchor="middle">${y}</text>`;
   $('pan').setAttribute('viewBox',`0 0 ${W} 38`);$('pan').setAttribute('height',38);$('pan').innerHTML=t;
-  const n=vis.reduce((k,v)=>k+(v.c.eventi||[]).length,0),k=qf?tutti.filter(trovato).length:0;
+  const n=vis.reduce((k,v)=>k+v.eventi.length,0),k=qf?vis.reduce((k,v)=>k+v.eventi.filter(trovato).length,0):0;
   $('legendaTempo').textContent=`${vis.length} ${vis.length===1?'caso':'casi'} · ${n} eventi · ${da}–${a-1}${qf?` · «${$('fFatti').value.trim()}» in ${k} fatti`:''} · tacca tratteggiata: data approssimata`;
-  const g=L.stessoAnno(vis.map(v=>v.c),anno),m=g.reduce((k,x)=>k+x.eventi.length,0);
+  const g=L.stessoAnno(vis.map(v=>v.caso),anno),m=g.reduce((k,x)=>k+x.eventi.length,0);
   $('registro').innerHTML=`<h3>${anno} · nello stesso anno</h3><p class="nota">${m?`${m} ${m===1?'fatto':'fatti'} in ${g.length} ${g.length===1?'caso':'casi'}`:'Nessun fatto registrato in questo anno.'}</p>`
   +g.map(({caso:c,eventi:l})=>`<details open><summary>${marca(c.sigla)} ${E(c.titolo)} <small>(${l.length})</small></summary><ul>${l.map(e=>`<li${trovato(e)?' class="trovato"':''}><span class="d">${E(e.data)}</span><span>${E(e.testo)} <small>${E(e.stato)}</small></span><a class="btn" href="${E(L.ancora(e.percorso))}">Apri la scheda</a></li>`).join('')}</ul></details>`).join('');
   if(portaVista&&$('linea').clientWidth){portaVista=false;$('linea').scrollLeft=x(anno)-$('linea').clientWidth/2}

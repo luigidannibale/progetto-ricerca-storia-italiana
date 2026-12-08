@@ -82,7 +82,7 @@
 | 2026-03-04 | La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata) | ⚖️ | [131] [132] [133] |
 | 2026-07-31 | Il gup di Palermo Lorenzo Chiaramonte, con rito abbreviato, condanna Giovanni Luppino a circa 4 anni e 5 mesi per tentata estorsione a un imprenditore di Castelvetrano (operazione "Alba"); assolti gli altri due imputati | ⚖️ | [158] [159] [160] |
 | 2026-10 | La Corte d'appello di Palermo condanna Antonino e Vincenzo Luppino, figli di Giovanni, a 5 anni e 5 mesi ciascuno per favoreggiamento aggravato e procurata inosservanza della pena; l'appello della procura sulla qualificazione del reato è respinto | ⚖️ | [161] [162] |
-| 1981 | Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto "don Ciccio", è campiere dei terreni della famiglia D'Alì | ⚖️ | [68] [74] [134] |
+| primi anni '80 | Secondo i giudici d'appello nel giudizio di rinvio sull'ex senatore Antonio D'Alì, in questi anni comincia la sua vicinanza a Cosa nostra e alla famiglia Messina Denaro; Francesco Messina Denaro, detto "don Ciccio", è campiere dei terreni della famiglia D'Alì | ⚖️ | [68] [74] [134] |
 
 ## Note
 - La cronologia non descrive come si siano chiusi i procedimenti dopo la morte.

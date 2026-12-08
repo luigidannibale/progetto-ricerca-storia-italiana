@@ -30,6 +30,7 @@
 | 1993-11-23 | Giuseppe Di Matteo, figlio del collaboratore di giustizia Santino Di Matteo, è rapito al maneggio di Villabate da uomini travestiti da poliziotti. Resta prigioniero 779 giorni | ✅ | [6] [7] |
 | 1995-12-23 | A Palma, frazione di Trapani, è ucciso Giuseppe Montalto, agente di polizia penitenziaria in servizio all'Ucciardone di Palermo. Per il delitto sono poi condannati all'ergastolo l'esecutore Vito Mazzara e, come mandanti, Matteo Messina Denaro, Vincenzo Virga e Nicolò Di Trapani | ✅ ⚖️ | [96] [97] [142] |
 | 1996-01-11 | Giuseppe Di Matteo, che non aveva ancora quindici anni, è strangolato e il corpo sciolto nell'acido | ✅ | [6] [7] |
+| 2001-06-12 | Antonio D'Alì, senatore, è sottosegretario di Stato per l'interno nei governi Berlusconi II e III, fino al 16 maggio 2006 | ✅ | [173] |
 | 2004 | Dal 2004 Antonino Vaccarino, ex sindaco di Castelvetrano e collaboratore del SISDE, scambia lettere con il latitante: il boss firma «Alessio», Vaccarino «Svetonio». Vaccarino consegna le lettere al servizio; la corrispondenza si interrompe dopo l'arresto di Bernardo Provenzano (2006) e la vicenda diventa pubblica in seguito | ✅ | [23] [24] [42] [43] |
 | 2010-09 | La DIA esegue il sequestro dei beni dell'imprenditore Vito Nicastri, per oltre 1,5 miliardi di euro | ✅ | [170] [171] [172] |
 | 2011-01-31 | Il Tribunale di Marsala condanna Giuseppe Grigoli, imprenditore della grande distribuzione, a 12 anni e Matteo Messina Denaro a 27 anni e 1 mese per associazione mafiosa; per continuazione con una precedente condanna definitiva la pena complessiva del boss è fissata a 30 anni | ⚖️ | [27] [28] |
@@ -267,3 +268,4 @@
 170. Direzione Investigativa Antimafia, Ministero dell'Interno, scheda «Operazione Vento del Sud (confisca Nicastri)» — https://direzioneinvestigativaantimafia.interno.gov.it/pannello09/ (istituzionale)
 171. Il Sole 24 Ore, Nino Amadore, "Confiscato l'impero eolico", 2013-04-04 — https://st.ilsole24ore.com/art/notizie/2013-04-04/confiscato-impero-eolico-064156.shtml
 172. Sky TG24, "Mafia, maxi confisca Dia: 1 miliardo e 300 milioni", 2013-04-03 — https://tg24.sky.it/cronaca/2013/04/03/mafia_maxi_confisca_dia_1_miliardo_300_milioni
+173. Senato della Repubblica, XIV legislatura, scheda di attività di Antonio D'Alì — https://www.senato.it/leg/14/BGT/Schede/Attsen/00000752.htm (istituzionale)

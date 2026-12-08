@@ -32,7 +32,11 @@ section.vista{padding:20px 16px;max-width:1200px;margin:auto}[hidden]{display:no
 .cartella{position:relative;display:block;width:100%;text-align:left;background:var(--cartella);border:0;border-radius:0 6px 6px 6px;padding:12px;margin-top:14px;text-decoration:none;color:inherit}
 .cartella::before{content:"";position:absolute;left:0;top:-10px;width:70px;height:10px;background:var(--cartella);border-radius:6px 6px 0 0}
 .cartella h3{font-size:22px;margin:6px 0}.cartella p{margin:6px 0}
-.riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chiudi{margin-left:auto;text-decoration:none;font-size:14px;padding:3px 10px}
+.riga{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* graffetta con biglietto a mano: chiude il fascicolo */
+#fascicolo .foglio{position:relative}.graffetta{position:absolute;top:-14px;right:22px;display:flex;align-items:center;gap:6px;text-decoration:none}
+.graffetta svg{width:22px;height:46px;flex:none;filter:drop-shadow(1px 1px 0 #0004)}.graffetta span{font:500 22px/1 'Caveat',cursive;color:#23306b;background:#fdfbf2;padding:2px 8px 4px;box-shadow:1px 2px 0 #0003;transform:rotate(-3deg);margin-top:18px}.graffetta:hover span{text-decoration:underline}
+
 .griglia{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
 .archivio{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}
 .filtri{display:grid;gap:8px}.filtri input,.filtri select{width:100%;padding:7px;border:0;border-radius:3px;background:var(--foglio)}
@@ -251,7 +255,7 @@ function fascicolo(){
   if(!f.some(x=>x.percorso===percorso))percorso=principale?.percorso||'';
   const bottone=(x,pin='')=>`<button data-file="${E(x.percorso)}"${pin?' class="puntina"':''}${x.percorso===percorso?' aria-current="true"':''} title="${E(x.percorso)}">${pin}${E(pin&&x.titolo===c.titolo?'Sinossi':x.titolo||x.percorso.split('/').pop())}${x.pubblicatoIl?`<br><small>pubblicato ${E(x.pubblicatoIl)}</small>`:''}</button>`;
   const foto=typeof c.foto==='string'&&/^casi-di-studio\/[^?#:\\]+\.(jpe?g|png|webp)$/.test(c.foto)&&!c.foto.split('/').includes('..');
-  el.innerHTML=`${c.pensiero?`<section class="taccuino" aria-label="Perché studio questo caso">${String(c.pensiero).split(/\n\s*\n/).map(p=>`<p>${E(p)}</p>`).join('')}<p class="firma">Luigi</p></section>`:''}<div class="foglio"><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span><a class="btn chiudi" href="#archivio" aria-label="Chiudi il fascicolo">Chiudi ✕</a></div><div class="riga titolo"><h2>${E(c.titolo)}</h2>${principale?bottone(principale,'<span aria-hidden="true">📌</span> '):''}</div>${foto?`<figure class="foto"><img src="${E(encodeURI(c.foto))}" alt="Ritratto di ${E(c.titolo)}"><figcaption>${E(c.fotoCredito||'')}</figcaption></figure>`:''}<p>${[c.periodo,c.pubblicatoIl&&`pubblicato il ${c.pubblicatoIl}`].filter(Boolean).map(E).join(' · ')}</p>
+  el.innerHTML=`${c.pensiero?`<section class="taccuino" aria-label="Perché studio questo caso">${String(c.pensiero).split(/\n\s*\n/).map(p=>`<p>${E(p)}</p>`).join('')}<p class="firma">Luigi</p></section>`:''}<div class="foglio"><a class="graffetta" href="#archivio" aria-label="Chiudi il fascicolo"><svg viewBox="0 0 22 46" aria-hidden="true"><path d="M7 40V9a4 4 0 0 1 8 0v28a6 6 0 0 1-12 0V12" fill="none" stroke="#8a9197" stroke-width="2.2" stroke-linecap="round"/></svg><span>chiudi</span></a><div class="riga"><span class="sigla">${E(c.sigla)}</span><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></div><div class="riga titolo"><h2>${E(c.titolo)}</h2>${principale?bottone(principale,'<span aria-hidden="true">📌</span> '):''}</div>${foto?`<figure class="foto"><img src="${E(encodeURI(c.foto))}" alt="Ritratto di ${E(c.titolo)}"><figcaption>${E(c.fotoCredito||'')}</figcaption></figure>`:''}<p>${[c.periodo,c.pubblicatoIl&&`pubblicato il ${c.pubblicatoIl}`].filter(Boolean).map(E).join(' · ')}</p>
   ${altri.length?`<h3>Altri file (${altri.length})</h3><div class="filo">${altri.map(x=>bottone(x)).join('')}</div>`:''}</div>`;
   leggi(f.find(x=>x.percorso===percorso));
 }

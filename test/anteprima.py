@@ -54,7 +54,7 @@ with sync_playwright() as p:
         verifica(f'legenda tolta {w}', 'Legenda' not in g.inner_text('body') and g.locator('#comandi').inner_text().count('tematico') >= 2)
         g.click('#lettore a[href="#archivio-PRE"]'); g.wait_for_timeout(500)
         verifica(f'pubblicata {w}', g.evaluate('location.hash') == '#archivio-PRE' and 'Seconda' in g.inner_text('#lettore'))
-        g.click('#fascicolo .chiudi'); g.wait_for_timeout(300)
+        g.click('#fascicolo .graffetta'); g.wait_for_timeout(300)
         verifica(f'chiudi fascicolo {w}', g.evaluate('location.hash') == '#archivio' and g.locator('#lettore').is_hidden() and g.locator('#elenco .scheda[aria-current]').count() == 0)
         verifica(f'favicon {w}', g.evaluate('fetch(document.querySelector("link[rel=icon]").href).then(r=>r.ok)'))
         verifica(f'PWN {w}', g.evaluate('window.PWN || null') is None)

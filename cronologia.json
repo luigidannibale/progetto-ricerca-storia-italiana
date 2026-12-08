@@ -2234,7 +2234,7 @@
     "anno": 1995,
     "circa": false,
     "data": "1995-12-23",
-    "testo": "A Palma, frazione di Trapani, è ucciso Giuseppe Montalto, agente di polizia penitenziaria in servizio all'Ucciardone di Palermo. Per il delitto sono poi condannati all'ergastolo, come mandanti, Matteo Messina Denaro, Vincenzo Virga e Nicolò Di Trapani",
+    "testo": "A Palma, frazione di Trapani, è ucciso Giuseppe Montalto, agente di polizia penitenziaria in servizio all'Ucciardone di Palermo. Per il delitto sono poi condannati all'ergastolo l'esecutore Vito Mazzara e, come mandanti, Matteo Messina Denaro, Vincenzo Virga e Nicolò Di Trapani",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2279,10 +2279,18 @@
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
+    "anno": 2012,
+    "circa": false,
+    "data": "2012-01-16",
+    "testo": "La Corte d'assise di Palermo condanna all'ergastolo Matteo Messina Denaro, Giuseppe Graviano, Francesco Giuliano, Luigi Giacalone e Salvatore Benigno per il sequestro e l'omicidio di Giuseppe Di Matteo; 12 anni a Gaspare Spatuzza",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
     "anno": 2013,
     "circa": false,
-    "data": "2013",
-    "testo": "Omicidio Di Matteo, appello: confermati gli ergastoli a Matteo Messina Denaro, Giuseppe Graviano, Giovanni Brusca e Leoluca Bagarella",
+    "data": "2013-03-18",
+    "testo": "La Corte d'assise d'appello di Palermo conferma gli ergastoli a Matteo Messina Denaro, Giuseppe Graviano, Francesco Giuliano, Salvatore Benigno e Luigi Giacalone per l'omicidio di Giuseppe Di Matteo",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2331,6 +2339,14 @@
     "circa": false,
     "data": "2016-10-10",
     "testo": "La Corte d'appello di Palermo aumenta a 14 anni e mezzo la condanna di Patrizia Messina Denaro (13 anni in primo grado), riconoscendola partecipe dell'associazione mafiosa e non concorrente esterna",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2018,
+    "circa": false,
+    "data": "2018-04",
+    "testo": "La Corte di cassazione conferma la condanna di Patrizia Messina Denaro per associazione mafiosa, che diventa definitiva",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2543,6 +2559,14 @@
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
    {
+    "anno": 2023,
+    "circa": false,
+    "data": "2023-11-16",
+    "testo": "Nel processo con rito abbreviato a Giovanni Luppino l'accusa passa da favoreggiamento aggravato ad associazione mafiosa; secondo gli accertamenti del ROS avrebbe accompagnato Messina Denaro in clinica circa 50 volte in due anni; l'udienza è rinviata al 24 novembre",
+    "stato": "✅",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
     "anno": 2024,
     "circa": false,
     "data": "2024-03-13",
@@ -2563,6 +2587,14 @@
     "circa": false,
     "data": "2024-07-11",
     "testo": "Rosalia Messina Denaro è condannata a 14 anni in primo grado dalla giudice per l'udienza preliminare di Palermo Clelia Maltese, con rito abbreviato, per associazione mafiosa aggravata e ricettazione; l'accusa aveva chiesto 20 anni",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2025,
+    "circa": false,
+    "data": "2025-01-17",
+    "testo": "Il gup di Palermo Marco Gaeta, con rito abbreviato, condanna a 10 anni l'architetto Massimo Gentile e a 8 anni il tecnico radiologo Cosimo Leone, imputati di avere aiutato la latitanza di Messina Denaro; assolve Leonardo Gulotta",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },
@@ -2611,6 +2643,22 @@
     "circa": false,
     "data": "2026-03-04",
     "testo": "La sezione misure di prevenzione del Tribunale di Trapani dispone la confisca dell'appartamento di Campobello di Mazara usato come ultimo covo e dell'auto del latitante, intestati ad Andrea Bonafede; secondo le fonti la condanna di Bonafede a 14 anni è definitiva dopo la Cassazione (data non indicata)",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-07-31",
+    "testo": "Il gup di Palermo Lorenzo Chiaramonte, con rito abbreviato, condanna Giovanni Luppino a circa 4 anni e 5 mesi per tentata estorsione a un imprenditore di Castelvetrano (operazione \"Alba\"); assolti gli altri due imputati",
+    "stato": "⚖️",
+    "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
+   },
+   {
+    "anno": 2026,
+    "circa": false,
+    "data": "2026-10",
+    "testo": "La Corte d'appello di Palermo condanna Antonino e Vincenzo Luppino, figli di Giovanni, a 5 anni e 5 mesi ciascuno per favoreggiamento aggravato e procurata inosservanza della pena; l'appello della procura sulla qualificazione del reato è respinto",
     "stato": "⚖️",
     "percorso": "casi-di-studio/messina-denaro/messina-denaro-matteo.md"
    },

@@ -37,7 +37,7 @@ section.vista{padding:20px 16px;max-width:1200px;margin:auto}[hidden]{display:no
 #fascicolo .foglio{position:relative}.graffetta{position:absolute;top:-14px;right:22px;display:flex;align-items:center;gap:6px;text-decoration:none}
 .graffetta svg{width:22px;height:46px;flex:none;filter:drop-shadow(1px 1px 0 #0004)}.graffetta span{font:500 22px/1 'Caveat',cursive;color:#23306b;background:#fdfbf2;padding:2px 8px 4px;box-shadow:1px 2px 0 #0003;transform:rotate(-3deg);margin-top:18px}.graffetta:hover span{text-decoration:underline}
 
-.griglia{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
+.griglia{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}#ultimi{grid-template-columns:repeat(3,minmax(0,1fr))}
 .archivio{display:grid;grid-template-columns:300px minmax(0,1fr);gap:20px}
 .filtri{display:grid;gap:8px}.filtri input,.filtri select{width:100%;padding:7px;border:0;border-radius:3px;background:var(--foglio)}
 /* schedario: un cassetto per gruppo di iniziali, dentro le cartelline con la linguetta */
@@ -89,7 +89,7 @@ details summary{cursor:pointer;padding:6px 0}.sezione>summary h3{display:inline}
 .nastro{height:34px;margin:0 -16px;background:repeating-linear-gradient(-45deg,#F2C230 0 26px,#1b1b1b 26px 52px);box-shadow:0 3px 0 #0004}.nastro:first-child{transform:rotate(-2deg)}.nastro:last-child{transform:rotate(1.5deg)}
 .cartello{justify-self:center;max-width:30em;background:#F2C230;border:6px solid #1b1b1b;border-radius:6px;padding:22px 28px;box-shadow:0 5px 0 #0005}
 .cartello h2{font-size:clamp(30px,6vw,46px);text-transform:uppercase;letter-spacing:.04em}.cartello p{margin:6px 0 0;font-size:18px}.cartello .segno{font-size:52px;line-height:1}
-@media(max-width:760px){#scrivania>section{grid-column:1/-1}.registro li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}}
+@media(max-width:760px){#ultimi{grid-template-columns:1fr}#scrivania>section{grid-column:1/-1}.registro li{grid-template-columns:1fr}.archivio{grid-template-columns:1fr}}
 </style></head><body>
 <header><h1>Storia italiana recente</h1><nav aria-label="Viste"><a href="#scrivania">Scrivania</a><a href="#archivio">Archivio</a><a href="#lavagna">Lavagna</a></nav></header>
 <p id="avviso" role="status" hidden></p>
@@ -224,7 +224,7 @@ const CASSETTI=['A–C','D–F','G–L','M–O','P–R','S–U','V–Z'];
 // cassetto per iniziale del titolo senza accenti; ciò che non inizia per lettera finisce nell'ultimo
 const cassetti=casi=>{const k=CASSETTI.map(etichetta=>({etichetta,casi:[]})),dove=c=>{const l=normalizza(c.titolo).charAt(0).toUpperCase(),i=CASSETTI.findIndex(e=>l>=e[0]&&l<=e[2]);return i<0?k.length-1:i};
   for(const c of [...casi].sort(per('titolo')))k[dove(c)].casi.push(c);return k};
-const ultimiCasi=(casi,n=4)=>[...casi].sort((a,b)=>ord(String(b.pubblicatoIl||''),String(a.pubblicatoIl||''))||ord(a.sigla,b.sigla)).slice(0,n);
+const ultimiCasi=(casi,n=6)=>[...casi].sort((a,b)=>ord(String(b.pubblicatoIl||''),String(a.pubblicatoIl||''))||ord(a.sigla,b.sigla)).slice(0,n);
 function inComune(casi,tag,campi){
   const elenco=[...casi].sort((a,b)=>ord(a.sigla,b.sigla));
   const perTitolo=new Map(elenco.flatMap(c=>[c.titolo,...(c.alias||[])].map(t=>[normalizza(t),c.sigla])));
@@ -408,7 +408,7 @@ function comune(id,campi,vuoto){
 function scrivania(){
   if(caricato)caricaCronologia();
   tempo();
-  $('ultimi').innerHTML=L.ultimiCasi(dati.casi,4).map(c=>`<a class="cartella" href="#archivio-${E(c.sigla)}">${marca(c.sigla)}<h3>${E(c.titolo)}</h3><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></a>`).join('')||`<p class="vuoto">${caricato?'Nessun caso pubblicato.':'Apro l’archivio…'}</p>`;
+  $('ultimi').innerHTML=L.ultimiCasi(dati.casi,6).map(c=>`<a class="cartella" href="#archivio-${E(c.sigla)}">${marca(c.sigla)}<h3>${E(c.titolo)}</h3><span class="timbro ok">verificato il ${E(c.verificatoIl)}</span></a>`).join('')||`<p class="vuoto">${caricato?'Nessun caso pubblicato.':'Apro l’archivio…'}</p>`;
   comune('nomi',['persone','organizzazioni'],'Compariranno quando due casi condividono un nome.');
   comune('temi',['temi'],'Compariranno quando due casi condividono un tema.');
 }

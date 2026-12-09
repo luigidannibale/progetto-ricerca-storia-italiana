@@ -1,10 +1,10 @@
 # Messina Denaro, Matteo — Arresto, detenzione e morte (2020–2023)
 
-**Ultima verifica:** 2026-12-08
+**Ultima verifica:** 2026-12-09
 
 ## Profilo
 - Si cura per un tumore al colon, diagnosticato nel 2020, alla clinica La Maddalena di Palermo, dove è operato nel maggio 2021; per le cure usa i documenti intestati ad Andrea Bonafede, geometra di Campobello di Mazara. [1] [2] [3] [4]
-- Il 16 gennaio 2023 il ROS dei Carabinieri lo arresta a Palermo, davanti alla clinica La Maddalena, dove era in cura. [5] [6] [7] [3]
+- Il 16 gennaio 2023 il ROS dei Carabinieri lo arresta a Palermo, alla clinica La Maddalena, dove era in cura. [5] [6] [7] [3]
 - Dopo l'arresto è detenuto nel carcere di massima sicurezza dell'Aquila, in regime di 41 bis. [8] [9] [10]
 - Muore nel reparto detenuti dell'ospedale San Salvatore dell'Aquila nella notte del 25 settembre 2023, a 61 anni, per un tumore al colon. [11] [10] [12]
 - Per averlo aiutato a curarsi con un'identità falsa sono condannati in primo grado Andrea Bonafede (14 anni, 2024) e il medico Alfonso Tumbarello (15 anni, 2025). [4] [13] [14] [15]
@@ -15,7 +15,7 @@
 | 2020 → 2021 | Dopo la diagnosi di un tumore al colon, nel 2020, è operato a Palermo, alla clinica La Maddalena, nel maggio 2021 | ✅ | [1] [2] |
 | 2020-10-21 | La Corte d'assise di Caltanissetta lo condanna all'ergastolo come uno dei mandanti delle stragi di Capaci e via D'Amelio (1992) | ⚖️ | [16] [17] |
 | 2022–2023 | Nei mesi precedenti l'arresto i carabinieri del ROS incrociano i dati sanitari nazionali con le intercettazioni di familiari e conoscenti, restringendo la ricerca ai pazienti oncologici di età compatibile | ✅ | [18] [19] [20] |
-| 2023-01-16 | Il ROS dei Carabinieri lo arresta a Palermo, nella clinica La Maddalena, dove era in cura e si presentava come Andrea Bonafede | ✅ | [5] [6] [7] [3] |
+| 2023-01-16 | Il ROS dei Carabinieri lo arresta a Palermo, alla clinica La Maddalena, dove era in cura e si presentava come Andrea Bonafede | ✅ | [5] [6] [7] [3] |
 | 2023-01-16 | La sera dell'arresto è trasferito con un volo militare a Pescara e poi nel carcere di massima sicurezza dell'Aquila, dove le terapie oncologiche proseguono all'interno della struttura | ✅ | [8] [9] |
 | 2023-01-18 | A Campobello di Mazara è scoperto in via Maggiore Toselli un secondo covo del latitante, con un ambiente blindato nascosto da una parete; nell'ambiente blindato gli inquirenti trovano gioielli, argenteria e pietre preziose | ✅ | [21] [22] [23] [24] [25] |
 | 2023-01-19 | A Campobello di Mazara è scoperto un terzo covo, un appartamento vuoto in via San Giovanni, a meno di 200 metri dal primo | ✅ | [26] [27] [25] |
@@ -35,7 +35,7 @@
 | 2026-05-28 | La Guardia di Finanza di Palermo sequestra beni e società per oltre 200 milioni di euro in Spagna, Svizzera, Andorra, Gibilterra, Isole Cayman, Libano, Lussemburgo e Monaco, ritenuti riconducibili al patrimonio del boss; l'indagine è coordinata dalla DDA di Palermo e tre persone sono arrestate | ✅ | [54] [55] |
 
 ## Note
-- Le fonti divergono sull'orario dell'arresto e sull'organo e lo stadio del tumore: non sono indicati.
+- Le fonti divergono sull'orario e sul punto preciso dell'arresto (all'ingresso della clinica, in una via laterale dopo un caffè al bar, o all'uscita dai cancelli verso via San Lorenzo): non sono indicati.
 - Le sentenze sui familiari e sui fiancheggiatori (Rosalia, Patrizia, Luppino) sono nella pagina dedicata alla famiglia e alla rete.
 - La data di sepoltura non è indicata: le fonti lette sono concordi solo sul trasferimento della salma e sul divieto dei funerali pubblici.
 

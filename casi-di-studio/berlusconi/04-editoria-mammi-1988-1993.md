@@ -1,6 +1,6 @@
 # Berlusconi, Silvio — Mondadori, legge Mammì, All Iberian (1988–1993)
 
-**Ultima verifica:** 2026-12-02
+**Ultima verifica:** 2026-12-09
 
 ## Profilo
 - Tra il 1988 e il 1991 la Fininvest di Silvio Berlusconi e la CIR di Carlo De Benedetti si contendono il controllo della Mondadori. [1] [2] [3]
@@ -18,6 +18,7 @@
 | 1988-05-10 | Carlo De Benedetti (CIR) entra nella Mondadori alleandosi con parte degli eredi Formenton | ✅ | [2] [3] |
 | 1988-12-21 | Accordo tra la CIR e la famiglia Formenton sulle azioni dei Formenton nella AMEF, la holding di controllo della Mondadori | ✅ | [1] [3] [4] [27] |
 | 1989 | I proprietari del gruppo L'Espresso, titolare del 50% di Repubblica, lo cedono alla Mondadori | ✅ | [27] |
+| 1989 | Con l'Editoriale L'Espresso e Repubblica, la Mondadori è il primo gruppo editoriale italiano | ✅ | [32] [33] |
 | 1990 | Berlusconi diventa presidente della Mondadori, dopo il passaggio degli eredi Formenton dalla parte di Fininvest | ✅ | [1] [2] [3] [4] |
 | 1990-06-20 | Lodo arbitrale (arbitri Pietro Rescigno, Natalino Irti, Carlo Maria Pratis): accertata la violazione del patto tra CIR e Formenton; Berlusconi lascia la presidenza della Mondadori | ✅ | [1] [2] [3] |
 | 1990-07 | Il governo Andreotti VI pone la fiducia sulla legge Mammì; si dimettono cinque ministri della DC: Carlo Fracanzani, Calogero Mannino, Mino Martinazzoli, Sergio Mattarella, Riccardo Misasi | ✅ | [9] [10] |
@@ -71,3 +72,5 @@
 29. Avvenire, "Si chiude dopo vent'anni la Guerra di Segrate", 2013-09-16 — https://www.avvenire.it/attualita/si-chiude-dopo-ventanni-la-guerra-di-segrate_13346
 30. LaPresse, "Lodo Mondadori, Cassazione chiude Guerra Segrate", 2013-09-17 — https://www.lapresse.it/cronaca/2013/09/17/lodo-mondadori-cassazione-chiude-guerra-segrate/
 31. l'Unità, 2007-07-14, p. 9 — https://archivio.unita.news/assets/main/2007/07/14/page_009.pdf
+32. Gale, International Directory of Company Histories, "Arnoldo Mondadori Editore S.p.A." (su Encyclopedia.com), s.d. — https://encyclopedia.com/books/politics-and-business-magazines/arnoldo-mondadori-editore-spa
+33. Fanpage, A. Biondi, "Dagli anni Ottanta alla norma salva Mediaset: la storia infinita di un gruppo chiamato Mondadori", 2011-07-04 — https://www.fanpage.it/dagli-anni-ottanta-alla-norma-salva-mediaset-la-storia-infinita-di-un-gruppo-chiamato-mondadori/

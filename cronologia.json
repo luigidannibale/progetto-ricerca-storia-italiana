@@ -446,7 +446,7 @@
     "anno": 1970,
     "circa": true,
     "data": "anni '70",
-    "testo": "Acquista Villa San Martino ad Arcore dall'erede ([[CAS]]); Cesare Previti cura gli interessi della venditrice ([[PRE]])",
+    "testo": "Acquista Villa San Martino ad Arcore dall'erede ([[CAS]]); Cesare Previti, che cura gli interessi della venditrice, fa da mediatore nella vendita ([[PRE]])",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
    },
@@ -839,6 +839,14 @@
     "circa": false,
     "data": "1989",
     "testo": "I proprietari del gruppo L'Espresso, titolare del 50% di Repubblica, lo cedono alla Mondadori",
+    "stato": "✅",
+    "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
+   },
+   {
+    "anno": 1989,
+    "circa": false,
+    "data": "1989",
+    "testo": "Con l'Editoriale L'Espresso e Repubblica, la Mondadori è il primo gruppo editoriale italiano",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/04-editoria-mammi-1988-1993.md"
    },
@@ -3612,7 +3620,7 @@
     "anno": 2023,
     "circa": false,
     "data": "2023-01-16",
-    "testo": "Il ROS dei Carabinieri lo arresta a Palermo, nella clinica La Maddalena, dove era in cura e si presentava come Andrea Bonafede",
+    "testo": "Il ROS dei Carabinieri lo arresta a Palermo, alla clinica La Maddalena, dove era in cura e si presentava come Andrea Bonafede",
     "stato": "✅",
     "percorso": "casi-di-studio/messina-denaro/06-arresto-e-morte-2020-2023.md"
    },
@@ -3758,7 +3766,7 @@
     "anno": 1970,
     "circa": true,
     "data": "anni '70",
-    "testo": "Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi ([[CAS]])",
+    "testo": "Cura gli interessi dell'erede Anna Maria Casati Stampa e fa da mediatore nella vendita a Silvio Berlusconi della villa di Arcore ([[CAS]])",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },

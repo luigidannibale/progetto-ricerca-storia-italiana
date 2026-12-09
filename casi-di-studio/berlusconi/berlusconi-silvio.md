@@ -17,7 +17,7 @@
 | 1961 | Fonda la Cantieri Riuniti Milanesi, la sua prima società edilizia | ✅ | [2] [4] [13] |
 | anni '60 | Fonda la Edilnord | ✅ | [4] [13] |
 | anni '70 | La Edilnord costruisce il quartiere Milano 2 a Segrate | ✅ | [14] [15] |
-| anni '70 | Acquista Villa San Martino ad Arcore dall'erede Casati Stampa; Cesare Previti cura gli interessi della venditrice, allora minorenne ([[PRE]]) | ✅ | [16] [17] |
+| anni '70 | Acquista Villa San Martino ad Arcore dall'erede dei precedenti proprietari ([[CAS]]); Cesare Previti cura gli interessi della venditrice ([[PRE]]) | ✅ | [16] [17] |
 | 1974 | Accordo di protezione con Cosa Nostra mediato da Marcello Dell'Utri: accertato nella condanna definitiva di Dell'Utri (Cass. pen., sez. I, n. 28225/2014); Berlusconi non era imputato ([[DEL]]) | ✅ ⚖️ | [12] |
 | anni '70 | Nasce la Fininvest | ✅ | [2] [4] [13] |
 | 1978 | Iscrizione alla loggia P2 di Licio Gelli ([[GEL]]); per una testimonianza resa nel 1988 sull'iscrizione la Corte d'appello di Venezia lo ritiene colpevole di falsa testimonianza, reato estinto per amnistia | ✅ ⚖️ | [18] [19] |

@@ -38,7 +38,7 @@
     "anno": 1970,
     "circa": true,
     "data": "anni '70",
-    "testo": "Acquista Villa San Martino ad Arcore dall'erede Casati Stampa; Cesare Previti cura gli interessi della venditrice, allora minorenne ([[PRE]])",
+    "testo": "Acquista Villa San Martino ad Arcore dall'erede dei precedenti proprietari ([[CAS]]); Cesare Previti cura gli interessi della venditrice ([[PRE]])",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/berlusconi-silvio.md"
    },
@@ -445,8 +445,8 @@
    {
     "anno": 1970,
     "circa": false,
-    "data": "1970",
-    "testo": "A Roma Camillo Casati Stampa uccide la moglie Anna Fallarino e il suo amante Massimo Minorenti, poi si toglie la vita; la villa di Arcore passa alla figlia ed erede Anna Maria",
+    "data": "1970-08-30",
+    "testo": "A Roma avviene il delitto che coinvolge i proprietari della villa di Arcore; la villa passa all'erede ([[CAS]])",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
    },
@@ -470,7 +470,7 @@
     "anno": 1970,
     "circa": true,
     "data": "anni '70",
-    "testo": "Acquista Villa San Martino ad Arcore da Anna Maria Casati Stampa per mezzo miliardo di lire in azioni; Cesare Previti cura gli interessi della venditrice ([[PRE]])",
+    "testo": "Acquista Villa San Martino ad Arcore dall'erede ([[CAS]]); Cesare Previti cura gli interessi della venditrice ([[PRE]])",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
    },
@@ -1953,6 +1953,120 @@
     "testo": "Corte costituzionale, sentenza n. 229/2015 (depositata l'11 novembre): illegittimo l'art. 13 della legge n. 40/2004 nella parte in cui punisce come reato la selezione degli embrioni finalizzata a evitare l'impianto di embrioni affetti da malattie genetiche trasmissibili gravi",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
+   }
+  ],
+  "CAS": [
+   {
+    "anno": 1970,
+    "circa": false,
+    "data": "1970-08-30",
+    "testo": "A Roma, in un attico di via Puccini, il marchese Camillo Casati Stampa uccide la moglie Anna Fallarino e Massimo Minorenti e si toglie la vita",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1970,
+    "circa": false,
+    "data": "1970",
+    "testo": "L'erede del patrimonio è la figlia di primo letto, Anna Maria Casati Stampa, allora minorenne",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1970,
+    "circa": false,
+    "data": "1970-09",
+    "testo": "Anna Maria Casati Stampa viene affidata al senatore Giorgio Bergamasco",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1970,
+    "circa": false,
+    "data": "1970-09",
+    "testo": "Viene reso noto il testamento del marchese, che indicava la moglie Anna Fallarino come erede",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1971,
+    "circa": false,
+    "data": "1971",
+    "testo": "Il giudice istruttore di Roma dispone l'archiviazione dell'istruttoria su via Puccini: duplice omicidio e suicidio del marchese (la notizia è pubblicata l'8 agosto)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1970,
+    "circa": true,
+    "data": "anni '70",
+    "testo": "Villa San Martino ad Arcore viene venduta a [[BER]] per circa mezzo miliardo di lire",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 1970,
+    "circa": true,
+    "data": "anni '70",
+    "testo": "[[PRE]] è il mediatore della vendita",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2004,
+    "circa": false,
+    "data": "2004-05-03",
+    "testo": "Primo di tre articoli, firmati dal senatore Nando Dalla Chiesa, sulla gestione dell'eredità Casati Stampa e sulla vendita della villa di Arcore; gli altri escono il 5 maggio e il 14 luglio",
+    "stato": "✅",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2004,
+    "circa": false,
+    "data": "2004-11",
+    "testo": "[[PRE]] cita per danni, per diffamazione, la casa editrice, il direttore del giornale e Dalla Chiesa davanti al Tribunale di Roma",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2005,
+    "circa": false,
+    "data": "2005-03-23",
+    "testo": "Il Senato delibera che le opinioni di Dalla Chiesa sono insindacabili (art. 68, primo comma, della Costituzione)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2005,
+    "circa": false,
+    "data": "2005-11-03",
+    "testo": "Il Tribunale di Roma, sezione prima civile, solleva conflitto di attribuzione contro il Senato; il ricorso è depositato il 2006-03-02",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2006,
+    "circa": false,
+    "data": "2006-07-18",
+    "testo": "Corte costituzionale, ordinanza n. 321/2006: il conflitto è ammissibile (depositata il 2006-07-27, pubblicata in Gazzetta Ufficiale il 2006-08-02)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2006,
+    "circa": false,
+    "data": "2006-10-18",
+    "testo": "Il ricorso, depositato il 2006-10-03 dopo l'ordinanza di ammissibilità, è pubblicato nella Gazzetta Ufficiale, 1ª serie speciale, n. 42",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
+   },
+   {
+    "anno": 2007,
+    "circa": false,
+    "data": "2007-06-20",
+    "testo": "Corte costituzionale, sentenza n. 247/2007: il ricorso del Tribunale di Roma è inammissibile perché non autosufficiente (depositata il 2007-07-03, pubblicata in Gazzetta Ufficiale il 2007-07-11)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/casati-stampa/casati-stampa.md"
    }
   ],
   "DEL": [
@@ -3660,7 +3774,7 @@
     "anno": 1970,
     "circa": true,
     "data": "anni '70",
-    "testo": "Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi",
+    "testo": "Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi ([[CAS]])",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },

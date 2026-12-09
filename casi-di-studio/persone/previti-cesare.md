@@ -12,7 +12,7 @@
 ## Cronologia
 | Data | Evento | Stato | Fonti |
 |---|---|---|---|
-| anni '70 | Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi | ✅ | [7] [8] |
+| anni '70 | Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi ([[CAS]]) | ✅ | [7] [8] |
 | 1994-05-10 | Da senatore, nominato ministro della Difesa nel primo governo Berlusconi | ✅ | [1] |
 | 1996 | Passa alla Camera dei deputati | ✅ | [3] [7] |
 | 1997-12-11 | Il GIP del Tribunale di Milano emette nei suoi confronti un'ordinanza di custodia cautelare in carcere | ✅ ⚖️ | [2] |

@@ -50,6 +50,21 @@
    ]
   },
   {
+   "sigla": "CAS",
+   "titolo": "Casati Stampa, delitto e eredità",
+   "alias": [],
+   "periodo": "1970–1980",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-09",
+   "file": [
+    {
+     "percorso": "casi-di-studio/casati-stampa/casati-stampa.md",
+     "titolo": "Casati Stampa, delitto e eredità",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "DEL",
    "titolo": "Dell'Utri, Marcello",
    "alias": [],
@@ -180,6 +195,40 @@
     "P2"
    ],
    "eventi": []
+  },
+  "CAS": {
+   "persone": [
+    "Casati Stampa, Camillo",
+    "Casati Stampa, Anna Maria",
+    "Fallarino, Anna",
+    "Minorenti, Massimo",
+    "Bergamasco, Giorgio",
+    "Previti, Cesare",
+    "Berlusconi, Silvio",
+    "Dalla Chiesa, Nando"
+   ],
+   "organizzazioni": [
+    "Tribunale di Roma",
+    "Senato della Repubblica",
+    "Corte costituzionale"
+   ],
+   "luoghi": [
+    "Roma",
+    "Roma (via Puccini)",
+    "Arcore",
+    "Villa San Martino"
+   ],
+   "eventi": [
+    "delitto di via Puccini",
+    "vendita di Villa San Martino",
+    "conflitto di attribuzione Tribunale di Roma-Senato"
+   ],
+   "temi": [
+    "eredità",
+    "giustizia",
+    "immunità parlamentare",
+    "cronaca"
+   ]
   },
   "DEL": {
    "persone": [
@@ -332,9 +381,36 @@
    "id": "BER-PRE",
    "a": "caso:PRE",
    "certezza": "accertato",
-   "motivo": "Previti cura gli interessi della venditrice nell'acquisto di Villa San Martino ad Arcore; condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi prescrizione (2001)",
+   "motivo": "Condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi non luogo a procedere per prescrizione (2001)",
    "file": "casi-di-studio/berlusconi/berlusconi-silvio.md",
    "da": "caso:BER",
+   "origine": "scheda"
+  },
+  {
+   "id": "BER-CAS",
+   "a": "caso:CAS",
+   "certezza": "accertato",
+   "motivo": "Villa San Martino di Arcore, ereditata da Anna Maria Casati Stampa, fu venduta a Silvio Berlusconi negli anni '70 per circa mezzo miliardo di lire (Il Post 2010, Sky TG24 2023, Il Giorno 2023)",
+   "file": "casi-di-studio/berlusconi/02-mattone-1961-1978.md",
+   "da": "caso:BER",
+   "origine": "scheda"
+  },
+  {
+   "id": "CAS-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Villa San Martino di Arcore, ereditata da Anna Maria Casati Stampa, fu venduta a Silvio Berlusconi negli anni '70 per circa mezzo miliardo di lire (Il Post 2010, Sky TG24 2023, Il Giorno 2023)",
+   "file": "casi-di-studio/casati-stampa/casati-stampa.md",
+   "da": "caso:CAS",
+   "origine": "scheda"
+  },
+  {
+   "id": "CAS-PRE",
+   "a": "caso:PRE",
+   "certezza": "accertato",
+   "motivo": "Cesare Previti fu il mediatore della vendita di Villa San Martino (Sky TG24 2023, L'Espresso 2012, l'Unità 2009); promosse la causa civile contro Dalla Chiesa da cui nacque il conflitto di attribuzione Tribunale di Roma-Senato (Corte costituzionale, ord. 321/2006 e sent. 247/2007)",
+   "file": "casi-di-studio/casati-stampa/casati-stampa.md",
+   "da": "caso:CAS",
    "origine": "scheda"
   },
   {
@@ -351,6 +427,15 @@
    "a": "caso:BER",
    "certezza": "accertato",
    "motivo": "Ministro della Difesa nel governo Berlusconi I (Camera, seduta del 16/5/1994); mediatore nella vendita della villa di Arcore a Berlusconi; condanna definitiva per il Lodo Mondadori (2007)",
+   "file": "casi-di-studio/persone/previti-cesare.md",
+   "da": "caso:PRE",
+   "origine": "scheda"
+  },
+  {
+   "id": "PRE-CAS",
+   "a": "caso:CAS",
+   "certezza": "accertato",
+   "motivo": "Cesare Previti fu il mediatore della vendita di Villa San Martino (Sky TG24 2023, L'Espresso 2012, l'Unità 2009); causa civile contro Nando Dalla Chiesa e conflitto di attribuzione Tribunale di Roma-Senato (Corte costituzionale, ord. 321/2006 e sent. 247/2007)",
    "file": "casi-di-studio/persone/previti-cesare.md",
    "da": "caso:PRE",
    "origine": "scheda"

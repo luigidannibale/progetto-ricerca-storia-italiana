@@ -111,7 +111,7 @@
    "id": "BER-PRE",
    "a": "caso:PRE",
    "certezza": "accertato",
-   "motivo": "Previti cura gli interessi della venditrice nell'acquisto di Villa San Martino ad Arcore; condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi prescrizione (2001)",
+   "motivo": "Condanna definitiva di Previti nel Lodo Mondadori (2007), per Berlusconi non luogo a procedere per prescrizione (2001)",
    "file": "casi-di-studio/berlusconi/berlusconi-silvio.md"
   },
   {
@@ -120,6 +120,13 @@
    "certezza": "accertato",
    "motivo": "Iscrizione di Berlusconi alla loggia P2 di Gelli (1978)",
    "file": "casi-di-studio/berlusconi/berlusconi-silvio.md"
+  },
+  {
+   "id": "BER-CAS",
+   "a": "caso:CAS",
+   "certezza": "accertato",
+   "motivo": "Villa San Martino di Arcore, ereditata da Anna Maria Casati Stampa, fu venduta a Silvio Berlusconi negli anni '70 per circa mezzo miliardo di lire (Il Post 2010, Sky TG24 2023, Il Giorno 2023)",
+   "file": "casi-di-studio/berlusconi/02-mattone-1961-1978.md"
   }
  ]
 }

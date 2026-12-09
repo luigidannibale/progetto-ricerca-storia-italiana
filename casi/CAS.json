@@ -1,0 +1,65 @@
+{
+ "sigla": "CAS",
+ "titolo": "Casati Stampa, delitto e eredità",
+ "alias": [],
+ "periodo": "1970–1980",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-09",
+ "file": [
+  {
+   "percorso": "casi-di-studio/casati-stampa/casati-stampa.md",
+   "titolo": "Casati Stampa, delitto e eredità",
+   "pubblicatoIl": ""
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Casati Stampa, Camillo",
+   "Casati Stampa, Anna Maria",
+   "Fallarino, Anna",
+   "Minorenti, Massimo",
+   "Bergamasco, Giorgio",
+   "Previti, Cesare",
+   "Berlusconi, Silvio",
+   "Dalla Chiesa, Nando"
+  ],
+  "organizzazioni": [
+   "Tribunale di Roma",
+   "Senato della Repubblica",
+   "Corte costituzionale"
+  ],
+  "luoghi": [
+   "Roma",
+   "Roma (via Puccini)",
+   "Arcore",
+   "Villa San Martino"
+  ],
+  "eventi": [
+   "delitto di via Puccini",
+   "vendita di Villa San Martino",
+   "conflitto di attribuzione Tribunale di Roma-Senato"
+  ],
+  "temi": [
+   "eredità",
+   "giustizia",
+   "immunità parlamentare",
+   "cronaca"
+  ]
+ },
+ "fili": [
+  {
+   "id": "CAS-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Villa San Martino di Arcore, ereditata da Anna Maria Casati Stampa, fu venduta a Silvio Berlusconi negli anni '70 per circa mezzo miliardo di lire (Il Post 2010, Sky TG24 2023, Il Giorno 2023)",
+   "file": "casi-di-studio/casati-stampa/casati-stampa.md"
+  },
+  {
+   "id": "CAS-PRE",
+   "a": "caso:PRE",
+   "certezza": "accertato",
+   "motivo": "Cesare Previti fu il mediatore della vendita di Villa San Martino (Sky TG24 2023, L'Espresso 2012, l'Unità 2009); promosse la causa civile contro Dalla Chiesa da cui nacque il conflitto di attribuzione Tribunale di Roma-Senato (Corte costituzionale, ord. 321/2006 e sent. 247/2007)",
+   "file": "casi-di-studio/casati-stampa/casati-stampa.md"
+  }
+ ]
+}

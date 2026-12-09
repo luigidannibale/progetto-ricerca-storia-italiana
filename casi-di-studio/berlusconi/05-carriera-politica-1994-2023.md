@@ -5,7 +5,7 @@
 ## Profilo
 - Il 26 gennaio 1994 annuncia con un videomessaggio l'ingresso in politica; alle elezioni politiche di marzo Forza Italia è il primo partito con il 21%. [1] [2] [3]
 - È deputato per cinque legislature (1994–2013), parlamentare europeo nel 1999–2001 e nel 2019–2022, senatore nel 2013 e dal 2022. [4] [5] [6] [7]
-- È presidente del Consiglio in quattro governi (1994–1995, 2001–2006, 2008–2011), per un totale di 3.339 giorni. [4] [8] [7]
+- È presidente del Consiglio in quattro governi (1994–1995, 2001–2005, 2005–2006 e 2008–2011), per un totale di 3.339 giorni. [4] [8] [7]
 - Il centrodestra da lui guidato vince le elezioni politiche del 1994, del 2001 e del 2008. [9] [10]
 - Nel 2013, dopo la condanna definitiva per frode fiscale, decade da senatore; riabilitato nel 2018, torna in Senato nel 2022. [11] [12] [10] [13] [14]
 - Il suo secondo governo (2001–2005) è rimasto il più lungo della Repubblica fino al settembre 2026, quando è stato superato dal governo Meloni. [8] [15]
@@ -52,8 +52,8 @@
 | 2014-01-18 | Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: intesa su legge elettorale, riforma del Senato e del Titolo V, poi chiamata "patto del Nazareno" | ✅ | [31] [32] [82] [83] |
 | 2014-02 | Il governo Renzi ottiene la fiducia del Senato; Forza Italia vota contro | ✅ | [80] [81] |
 | 2014-04-15 | Il Tribunale di sorveglianza di Milano accoglie la richiesta, condivisa dalla Procura, di scontare la pena residua della condanna definitiva Mediaset in affidamento in prova ai servizi sociali: attività di volontariato in una struttura per anziani, obbligo di restare in Lombardia con facoltà di recarsi a Roma dal martedì al giovedì | ✅ ⚖️ | [96] [97] |
-| 2015-03-08 | Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena | ✅ ⚖️ | [27] [33] |
 | 2015-01-31 | Sergio Mattarella è eletto presidente della Repubblica; Forza Italia, contraria, vota scheda bianca | ✅ | [82] [83] |
+| 2015-03-08 | Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena | ✅ ⚖️ | [27] [33] |
 | 2017-04-13 | Fininvest cede il Milan, di proprietà di Berlusconi da 31 anni, a una società dell'imprenditore cinese Yonghong Li; in quei 31 anni il Milan ha vinto 29 trofei | ✅ | [34] [35] [84] [85] |
 | 2018-03-04 | Elezioni politiche: nel centrodestra la Lega (circa 17,4%) supera Forza Italia (circa 14%) | ✅ | [36] [37] [10] |
 | 2018-05 | Il Tribunale di sorveglianza di Milano concede la riabilitazione; torna candidabile | ✅ ⚖️ | [13] [38] |
@@ -78,7 +78,7 @@
 
 ## Fonti
 1. Il Post, "La «discesa in campo» di Berlusconi, 20 anni fa", 2014-01-26 — https://www.ilpost.it/2014/01/26/berlusconi-messaggio-1994/
-2. Panorama, "Cronistoria del Berlusconi politico", s.d. — https://www.panorama.it/news/cronistoria-del-berlusconi-politico
+2. Panorama, "Cronistoria del Berlusconi politico", 2012-07-11 — https://www.panorama.it/attualita/cronistoria-del-berlusconi-politico
 3. Il Post, "Come è nata Forza Italia", 2023-06-13 — https://www.ilpost.it/2023/06/13/forza-italia-nascita/
 4. Camera dei deputati, Portale storico, "Silvio Berlusconi", s.d. — https://storia.camera.it/deputato/silvio-berlusconi-19360929/leg-repubblica-XII (istituzionale)
 5. Parlamento europeo, scheda del deputato Silvio Berlusconi, 5ª legislatura, s.d. — https://www.europarl.europa.eu/meps/it/4391/SILVIO_BERLUSCONI/history/5 (istituzionale)
@@ -115,7 +115,7 @@
 36. Il Post, "Elezioni politiche: i risultati reali", 2018-03-05 — https://www.ilpost.it/2018/03/05/risultati-definitivi-elezioni-politiche-2018/
 37. ANSA, "Elezioni: Centrodestra, Salvini supera Berlusconi", 2018-03-05 — https://www.ansa.it/sito/notizie/speciali/elezioni/2018/03/04/elezioni-soddisfazioni-in-casa-azzurri.-romani-centrodestra-comunque-primi_221ac17a-ddec-4fb5-8a59-8a5d48109cb4.html
 38. RSI, "Berlusconi riabilitato", 2018-05 — https://www.rsi.ch/info/mondo/Berlusconi-riabilitato--1081776.html
-39. Sky Sport, articolo sull'acquisizione del Monza da parte di Fininvest, 2018-09-28 — https://sport.sky.it/calcio/lega-pro/2018/09/28/nuovo-monza-ufficiale-acquisizione-berlusconi-galliani-ad.html
+39. Sky Sport, articolo sull'acquisizione del Monza da parte di Fininvest, 2018-09-28 — https://sport.sky.it/calcio/serie-c/2018/09/28/nuovo-monza-ufficiale-acquisizione-berlusconi-galliani-ad
 40. ANSA, "Soccer: Berlusconi buys Monza", 2018-09-28 — https://ansa.it/amp/english/news/sports/2018/09/28/soccer-berlusconi-buys-monza_240e090b-3dc6-4af6-b351-fa93afc2479c.html
 41. Il Fatto Quotidiano, "Europee 2019, oltre 2 milioni di voti per Salvini, 557mila preferenze a Berlusconi", 2019-05-27 — https://www.ilfattoquotidiano.it/2019/05/27/europee-2019-oltre-2-milioni-di-voti-per-salvini-557mila-preferenze-a-berlusconi-nel-pd-in-testa-pisapia-e-calenda/5210610/
 42. MaltaToday, "At 82, Silvio Berlusconi is oldest MEP in new European Parliament", 2019-07-02 — https://www.maltatoday.com.mt/news/europe/96037/at_82_silvio_berlusconi_is_oldest_mep_in_new_european_parliament
@@ -168,8 +168,8 @@
 89. Il Fatto Quotidiano, "Silvio Berlusconi, «tracce di polmonite bilaterale». Ricoverato a Milano all'ospedale San Raffaele", 2020-09-04 — https://www.ilfattoquotidiano.it/2020/09/04/silvio-berlusconi-tracce-di-polmonite-bilaterale-ricoverato-a-milano-allospedale-san-raffaele-per-un-lieve-aggravamento/5919778/
 90. Sky Sport, "Monza in A, Berlusconi: «Traguardo storico. Ora vinciamo lo scudetto»", 2022-05-29 — https://sport.sky.it/calcio/serie-a/2022/05/29/berlusconi-monza-promozione-serie-a-intervista
 91. Il Fatto Quotidiano, "Monza promosso in Serie A per la prima volta: l'ultimo sfizio calcistico di Berlusconi (costato 70 milioni di euro)", 2022-05-30 — https://www.ilfattoquotidiano.it/2022/05/30/monza-promosso-in-serie-a-per-la-prima-volta-lultimo-sfizio-calcistico-di-berlusconi-costato-70-milioni-di-euro/6609703/
-92. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 27/03/1994, area Italia, proporzionale", copia archiviata il 2026-01-15 — https://web.archive.org/web/20260115142953/https://elezionistorico.interno.gov.it/index.php?lev0=0&levsut0=0&es0=S&ms=S&tpel=C&dtel=27%2F03%2F1994&tpa=I&tpe=A (istituzionale)
-93. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 13/05/2001, area Italia, proporzionale", copia archiviata il 2025-12-15 — https://web.archive.org/web/20251215003044/https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=13/05/2001&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
+92. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 27/03/1994, area Italia, proporzionale", s.d. — https://elezionistorico.interno.gov.it/index.php?lev0=0&levsut0=0&es0=S&ms=S&tpel=C&dtel=27%2F03%2F1994&tpa=I&tpe=A (istituzionale)
+93. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 13/05/2001, area Italia, proporzionale", s.d. — https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=13/05/2001&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
 94. Linkiesta, "Spread, Cds e crolli in borsa: il bagno di sangue è servito", 2011-11-09 — https://www.linkiesta.it/2011/11/spread-cds-e-crolli-in-borsa-il-bagno-di-sangue-e-servito/
 95. Teleborsa, "Punto sulla crisi", 2011-11-21 — https://www.teleborsa.it/Punto-sulla-Crisi/2011/11/21/la-grande-paura-11.html
 96. Il Post, "Berlusconi affidato ai servizi sociali", 2014-04-15 — https://www.ilpost.it/2014/04/15/live-berlusconi-condanna-servizi-sociali/

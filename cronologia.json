@@ -371,6 +371,14 @@
     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
    },
    {
+    "anno": 2008,
+    "circa": false,
+    "data": "2008-02-03",
+    "testo": "Muore a Milano la madre, Rosa Bossi, a 97 anni",
+    "stato": "✅",
+    "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
+   },
+   {
     "anno": 1962,
     "circa": false,
     "data": "1962",
@@ -619,10 +627,10 @@
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
    {
-    "anno": 1970,
-    "circa": true,
-    "data": "anni '70",
-    "testo": "Mike Bongiorno, allora alla Rai, accetta di lavorare per la televisione di Berlusconi",
+    "anno": 1978,
+    "circa": false,
+    "data": "1978",
+    "testo": "Mike Bongiorno, allora alla Rai, accetta di condurre i primi programmi di TeleMilano",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
@@ -741,7 +749,7 @@
    {
     "anno": 1986,
     "circa": false,
-    "data": "1986",
+    "data": "1986-07-18",
     "testo": "Il Milan viene presentato all'Arena Civica di Milano: Berlusconi e la squadra arrivano in elicottero sulle note della Cavalcata delle Valchirie di Wagner",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
@@ -805,7 +813,7 @@
    {
     "anno": 1992,
     "circa": false,
-    "data": "1992",
+    "data": "1992-04-12",
     "testo": "La Cinq, posta in liquidazione giudiziaria, cessa le trasmissioni",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
@@ -1245,17 +1253,17 @@
    {
     "anno": 2015,
     "circa": false,
-    "data": "2015-03-08",
-    "testo": "Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena",
-    "stato": "✅ ⚖️",
+    "data": "2015-01-31",
+    "testo": "Sergio Mattarella è eletto presidente della Repubblica; Forza Italia, contraria, vota scheda bianca",
+    "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
    },
    {
     "anno": 2015,
     "circa": false,
-    "data": "2015-01-31",
-    "testo": "Sergio Mattarella è eletto presidente della Repubblica; Forza Italia, contraria, vota scheda bianca",
-    "stato": "✅",
+    "data": "2015-03-08",
+    "testo": "Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena",
+    "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
    },
    {
@@ -1502,7 +1510,7 @@
     "anno": 2003,
     "circa": false,
     "data": "2003-06-30",
-    "testo": "Il Tribunale di Milano, applicando la legge n. 140/2003, separa la posizione di Berlusconi in un procedimento penale a suo carico e ne sospende il processo; con ordinanza dello stesso giorno solleva la questione di legittimità costituzionale della legge",
+    "testo": "Il Tribunale di Milano, con ordinanza, nel procedimento penale a carico di Silvio Berlusconi solleva la questione di legittimità costituzionale dell'art. 1, comma 2, in relazione al comma 1, della legge n. 140/2003",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
@@ -1550,7 +1558,7 @@
     "anno": 2004,
     "circa": false,
     "data": "2004-05-03",
-    "testo": "Legge n. 112/2004 (legge Gasparri), norme di principio sul sistema radiotelevisivo e sulla RAI e delega per il testo unico della radiotelevisione, approvata dopo il rinvio del presidente della Repubblica. Testo unificato di più proposte, tra cui il disegno di legge del ministro delle Comunicazioni Gasparri (atto Camera n. 3184)",
+    "testo": "Legge n. 112/2004 (legge Gasparri), norme di principio sul sistema radiotelevisivo e sulla RAI e delega per il testo unico della radiotelevisione, approvata dopo il rinvio del presidente della Repubblica. Testo unificato di più proposte, tra cui il disegno di legge del ministro delle Comunicazioni Gasparri (atto Camera n. 3184, presentato il 25 settembre 2002)",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
@@ -1630,7 +1638,7 @@
     "anno": 2005,
     "circa": false,
     "data": "2005-12-21",
-    "testo": "Legge n. 270/2005 sull'elezione della Camera e del Senato (Porcellum), preparata dal ministro per le Riforme Roberto Calderoli",
+    "testo": "Legge n. 270/2005 sull'elezione della Camera e del Senato, nota come Porcellum o legge Calderoli dal nome del ministro per le Riforme Roberto Calderoli",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
@@ -1661,16 +1669,16 @@
    {
     "anno": 2006,
     "circa": false,
-    "data": "2006-07-24",
-    "testo": "Legge n. 269/2006: sospende fino al 31 luglio 2007 l'efficacia del decreto legislativo n. 160/2006 (accesso in magistratura, progressione e funzioni dei magistrati), attuativo della legge n. 150/2005",
+    "data": "2006-10-03",
+    "testo": "Il decreto-legge n. 262/2006 (art. 2, comma 47) istituisce di nuovo l'imposta sulle successioni e donazioni",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
    {
     "anno": 2006,
     "circa": false,
-    "data": "2006-10-03",
-    "testo": "Il decreto-legge n. 262/2006 (art. 2, comma 47) istituisce di nuovo l'imposta sulle successioni e donazioni",
+    "data": "2006-10-24",
+    "testo": "Legge n. 269/2006, su disegno di legge del ministro della Giustizia Mastella: sospende fino al 31 luglio 2007 l'efficacia del decreto legislativo n. 160/2006 (accesso in magistratura, progressione e funzioni dei magistrati), attuativo della legge n. 150/2005",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
@@ -1718,7 +1726,7 @@
     "anno": 2008,
     "circa": false,
     "data": "2008-05-27",
-    "testo": "Decreto-legge n. 93/2008, proposto dal presidente del Consiglio e dal ministro dell'Economia Tremonti: dal 2008 esclude dall'ICI l'abitazione principale; l'art. 2 introduce, dal 1° luglio al 31 dicembre 2008, un'imposta sostitutiva del 10%, entro 3.000 euro lordi, sulle somme erogate per lavoro straordinario e per incrementi di produttività. Convertito con la legge 24 luglio 2008, n. 126. L'art. 1 è poi abrogato dal decreto-legge n. 201/2011",
+    "testo": "Decreto-legge n. 93/2008, proposto dal presidente del Consiglio e dal ministro dell'Economia Tremonti: dal 2008 esclude dall'ICI l'abitazione principale; l'art. 2 introduce, dal 1° luglio al 31 dicembre 2008, un'imposta sostitutiva del 10%, entro 3.000 euro lordi, sulle somme erogate per lavoro straordinario e per incrementi di produttività. Convertito con la legge 24 luglio 2008, n. 126. L'art. 1 è poi abrogato dal decreto-legge n. 201/2011, ad eccezione del comma 4",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/governi-e-leggi.md"
    },
@@ -3822,7 +3830,7 @@
     "anno": 2004,
     "circa": false,
     "data": "2004-05-03",
-    "testo": "Nella causa civile di risarcimento promossa da Previti contro Nando Dalla Chiesa (vedi [[CAS]]), sono contestati tre articoli di Dalla Chiesa, datati 2004-05-03, 2004-05-05 e 2004-07-14, che Previti sostiene contengano notizie false e diffamatorie; secondo l'ordinanza della Corte costituzionale sono usciti su L'Unità",
+    "testo": "Nella causa civile di risarcimento promossa da Previti contro Nando Dalla Chiesa (vedi [[CAS]]), sono contestati tre articoli di Dalla Chiesa pubblicati su L'Unità il 2004-05-03, il 2004-05-05 e il 2004-07-14 sulla gestione dell'eredità Casati Stampa; Previti ne ritiene false e diffamatorie le affermazioni",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
@@ -3830,7 +3838,7 @@
     "anno": 2005,
     "circa": false,
     "data": "2005-03-23",
-    "testo": "Il Senato delibera che le opinioni di Dalla Chiesa, senatore, sono state espresse nell'esercizio delle funzioni parlamentari e sono insindacabili ai sensi dell'art. 68, primo comma, della Costituzione (Doc. IV-quater, n. 26)",
+    "testo": "Il Senato delibera (Doc. IV-quater, n. 26) che i fatti oggetto della causa civile contro il senatore Dalla Chiesa concernono opinioni espresse nell'esercizio delle funzioni parlamentari e sono coperti da insindacabilità ai sensi dell'art. 68, primo comma, della Costituzione",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
@@ -3846,7 +3854,7 @@
     "anno": 2005,
     "circa": false,
     "data": "2005-11-03",
-    "testo": "Il Tribunale civile di Roma, sezione prima civile, solleva conflitto di attribuzione tra poteri dello Stato nei confronti del Senato sulla delibera del 2005-03-23, sostenendo l'assenza di nesso funzionale tra gli articoli e l'attività parlamentare (ordinanza-ricorso depositata il 2006-03-02)",
+    "testo": "Il Tribunale civile di Roma, sezione prima civile, in composizione monocratica, con ordinanza-ricorso solleva conflitto di attribuzione tra poteri dello Stato nei confronti del Senato sulla delibera del 2005-03-23, ritenendo che gli articoli non siano collegati all'attività istituzionale del senatore (ricorso depositato in cancelleria il 2006-03-02)",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
@@ -3886,8 +3894,16 @@
     "anno": 2006,
     "circa": false,
     "data": "2006-07-18",
-    "testo": "Corte costituzionale, ordinanza n. 321/2006: dichiara ammissibile il conflitto proposto dal Tribunale di Roma contro il Senato, limitandosi a verificarne i requisiti senza decidere nel merito",
+    "testo": "Corte costituzionale, ordinanza n. 321/2006 (depositata il 2006-07-27): dichiara ammissibile il conflitto proposto dal Tribunale di Roma contro il Senato; la verifica avviene senza contraddittorio e resta impregiudicata ogni ulteriore decisione",
     "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
+    "anno": 2006,
+    "circa": false,
+    "data": "2006-10-03",
+    "testo": "Il ricorso per conflitto di attribuzione, notificato al Senato il 2006-09-18, è depositato presso la Corte costituzionale (fase di merito); è pubblicato nella Gazzetta Ufficiale, 1ª serie speciale, n. 42 del 2006-10-18",
+    "stato": "✅",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
    {
@@ -3910,7 +3926,7 @@
     "anno": 2007,
     "circa": false,
     "data": "2007-06-20",
-    "testo": "Corte costituzionale, sentenza n. 247/2007: dichiara inammissibile il ricorso per conflitto di attribuzione proposto dal Tribunale civile di Roma nei confronti del Senato",
+    "testo": "Corte costituzionale, sentenza n. 247/2007 (depositata il 2007-07-03): dichiara inammissibile il ricorso del Tribunale civile di Roma nei confronti del Senato, accogliendo l'eccezione del Senato, perché l'atto introduttivo riproduceva solo stralci delle dichiarazioni e ne ricostruiva il significato con una libera rielaborazione, risultando non autosufficiente",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },

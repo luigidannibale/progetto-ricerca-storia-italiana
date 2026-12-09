@@ -224,7 +224,7 @@ const CASSETTI=['A–C','D–F','G–L','M–O','P–R','S–U','V–Z'];
 // cassetto per iniziale del titolo senza accenti; ciò che non inizia per lettera finisce nell'ultimo
 const cassetti=casi=>{const k=CASSETTI.map(etichetta=>({etichetta,casi:[]})),dove=c=>{const l=normalizza(c.titolo).charAt(0).toUpperCase(),i=CASSETTI.findIndex(e=>l>=e[0]&&l<=e[2]);return i<0?k.length-1:i};
   for(const c of [...casi].sort(per('titolo')))k[dove(c)].casi.push(c);return k};
-const ultimiCasi=(casi,n=6)=>[...casi].sort((a,b)=>ord(String(b.pubblicatoIl||''),String(a.pubblicatoIl||''))||ord(a.sigla,b.sigla)).slice(0,n);
+const ultimiCasi=(casi,n=6)=>[...casi].sort((a,b)=>ord(String(b.verificatoIl||''),String(a.verificatoIl||''))||ord(String(b.pubblicatoIl||''),String(a.pubblicatoIl||''))||ord(a.sigla,b.sigla)).slice(0,n);
 function inComune(casi,tag,campi){
   const elenco=[...casi].sort((a,b)=>ord(a.sigla,b.sigla));
   const perTitolo=new Map(elenco.flatMap(c=>[c.titolo,...(c.alias||[])].map(t=>[normalizza(t),c.sigla])));

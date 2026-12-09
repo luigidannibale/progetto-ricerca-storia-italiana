@@ -1,10 +1,10 @@
 # Previti, Cesare
 
-**Ultima verifica:** 2026-12-01
+**Ultima verifica:** 2026-12-09
 
 ## Profilo
 - Avvocato, nato a Reggio Calabria il 21 ottobre 1934. [2]
-- Negli anni '70 fu il mediatore nella vendita della villa di Arcore a Silvio Berlusconi ([[BER]]). [7] [8]
+- Negli anni '70, curando gli interessi dell'erede venditrice, fu il mediatore nella vendita della villa di Arcore a Silvio Berlusconi ([[BER]]). [7] [8]
 - Nel 1994, da senatore, fu nominato ministro della Difesa nel primo governo Berlusconi. [1]
 - Fu deputato dal 1996 al 2007, eletto con Forza Italia. [3] [4] [5] [7] [17]
 - Ha due condanne definitive per corruzione in atti giudiziari: IMI-SIR (2006) e Lodo Mondadori (2007) ([[IMS]], [[BER]]). [5] [11] [15] [17] [23]
@@ -12,7 +12,7 @@
 ## Cronologia
 | Data | Evento | Stato | Fonti |
 |---|---|---|---|
-| anni '70 | Mediatore nella vendita della villa di Arcore, ereditata da Anna Maria Casati Stampa, a Silvio Berlusconi ([[CAS]]) | ✅ | [7] [8] |
+| anni '70 | Cura gli interessi dell'erede Anna Maria Casati Stampa e fa da mediatore nella vendita a Silvio Berlusconi della villa di Arcore ([[CAS]]) | ✅ | [7] [8] |
 | 1994-05-10 | Da senatore, nominato ministro della Difesa nel primo governo Berlusconi | ✅ | [1] |
 | 1996 | Passa alla Camera dei deputati | ✅ | [3] [7] |
 | 1997-12-11 | Il GIP del Tribunale di Milano emette nei suoi confronti un'ordinanza di custodia cautelare in carcere | ✅ ⚖️ | [2] |

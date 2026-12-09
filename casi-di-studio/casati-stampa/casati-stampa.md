@@ -38,6 +38,7 @@
 
 ## Note
 - Nel giudizio civile [[PRE]] ha sostenuto che gli articoli contenevano notizie false e prive di fondamento, volte a screditare lui e [[BER]]. Contestava in particolare l'incarico ricevuto dai parenti della moglie del marchese, l'aver assistito la "parte vincente", l'affidamento del patrimonio a lui e a Bergamasco (a suo dire il decreto del giudice tutelare riguardava solo Bergamasco) e sosteneva che la vendita della villa fosse stata congrua e il prezzo pagato subito. È la versione di una parte, riportata nell'atto del Tribunale di Roma. [11]
+- Nella replica pubblicata dall'Unità il 14 agosto 2010, l'avvocato di [[BER]], Niccolò Ghedini, ha dichiarato che il prezzo della villa era quello fissato dalla proprietà, non oggetto di trattativa e congruo; che l'esecutore testamentario e unico soggetto autorizzato alla vendita era Bergamasco; che [[PRE]] non ebbe alcun ruolo nella vicenda. È la versione di una parte. [13]
 - Secondo gli articoli, riportati dalla Corte costituzionale, un immobile e altri beni sarebbero stati ceduti a [[BER]] a un prezzo irrisorio e dilazionato. Sono le tesi degli articoli, contestate da [[PRE]]. [10] [12]
 - Le due pronunce della Corte costituzionale riguardano soltanto il rapporto tra Tribunale e Senato (insindacabilità delle opinioni del parlamentare): non decidono sulla fondatezza delle affermazioni contenute negli articoli. [10] [12]
 - Sulla data della vendita di Villa San Martino le fonti indicano il 1973, il 1974 o la metà degli anni '70: si riporta solo il decennio. [3] [4] [6]
@@ -55,3 +56,4 @@
 10. Corte costituzionale, ordinanza n. 321/2006, 2006-07-18 — https://www.cortecostituzionale.it/scheda-pronuncia/2006/321 (istituzionale)
 11. Gazzetta Ufficiale, 1ª serie speciale Corte costituzionale n. 42, ricorso per conflitto di attribuzione del Tribunale di Roma contro il Senato, 2006-10-18 — https://www.gazzettaufficiale.it/atto/corte_costituzionale/caricaArticolo?art.progressivo=0&art.idArticolo=3&art.versione=1&art.codiceRedazionale=006C8892&art.dataPubblicazioneGazzetta=2006-10-18&art.idSottoArticolo=0 (istituzionale)
 12. Corte costituzionale, sentenza n. 247/2007, 2007-06-20 — https://www.cortecostituzionale.it/scheda-pronuncia/2007/247 (istituzionale)
+13. L'Unità, C. Fusani, "Villa di Arcore - Ghedini attacca", pp. 14-15, 2010-08-14 (testo riprodotto da Ethos) — https://www.ethosassociazione.it/ARCORE_Machiavelli.htm

@@ -51,7 +51,8 @@
 | 2013-11-27 | Il Senato delibera la mancata convalida della sua elezione a senatore (decadenza), in applicazione del d.lgs. 235/2012 (legge Severino); in base alla stessa legge diventa incandidabile per sei anni | ✅ | [12] [30] [78] [79] |
 | 2014-01-18 | Incontra Matteo Renzi, segretario del PD, nella sede del partito a Roma: intesa su legge elettorale, riforma del Senato e del Titolo V, poi chiamata "patto del Nazareno" | ✅ | [31] [32] [82] [83] |
 | 2014-02 | Il governo Renzi ottiene la fiducia del Senato; Forza Italia vota contro | ✅ | [80] [81] |
-| 2015 | Termina di scontare la pena con l'affidamento in prova ai servizi sociali, ridotta di 45 giorni per buona condotta | ✅ ⚖️ | [27] [33] |
+| 2014-04-15 | Il Tribunale di sorveglianza di Milano accoglie la richiesta, condivisa dalla Procura, di scontare la pena residua della condanna definitiva Mediaset in affidamento in prova ai servizi sociali: attività di volontariato in una struttura per anziani, obbligo di restare in Lombardia con facoltà di recarsi a Roma dal martedì al giovedì | ✅ ⚖️ | [96] [97] |
+| 2015-03-08 | Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena | ✅ ⚖️ | [27] [33] |
 | 2015-01-31 | Sergio Mattarella è eletto presidente della Repubblica; Forza Italia, contraria, vota scheda bianca | ✅ | [82] [83] |
 | 2017-04-13 | Fininvest cede il Milan, di proprietà di Berlusconi da 31 anni, a una società dell'imprenditore cinese Yonghong Li; in quei 31 anni il Milan ha vinto 29 trofei | ✅ | [34] [35] [84] [85] |
 | 2018-03-04 | Elezioni politiche: nel centrodestra la Lega (circa 17,4%) supera Forza Italia (circa 14%) | ✅ | [36] [37] [10] |
@@ -171,3 +172,5 @@
 93. Ministero dell'Interno, Eligendo, Archivio storico delle elezioni, "Camera 13/05/2001, area Italia, proporzionale", copia archiviata il 2025-12-15 — https://web.archive.org/web/20251215003044/https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=13/05/2001&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
 94. Linkiesta, "Spread, Cds e crolli in borsa: il bagno di sangue è servito", 2011-11-09 — https://www.linkiesta.it/2011/11/spread-cds-e-crolli-in-borsa-il-bagno-di-sangue-e-servito/
 95. Teleborsa, "Punto sulla crisi", 2011-11-21 — https://www.teleborsa.it/Punto-sulla-Crisi/2011/11/21/la-grande-paura-11.html
+96. Il Post, "Berlusconi affidato ai servizi sociali", 2014-04-15 — https://www.ilpost.it/2014/04/15/live-berlusconi-condanna-servizi-sociali/
+97. LaPresse, "Berlusconi ai servizi sociali: assisterà anziani. A Roma solo dal martedì al giovedì", 2014-04-15 — https://www.lapresse.it/politica/2014/04/15/berlusconi-ai-servizi-sociali-assistera-anziani-a-roma-solo-dal-martedi-al-giovedi/

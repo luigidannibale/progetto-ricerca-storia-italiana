@@ -339,14 +339,6 @@
     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
    },
    {
-    "anno": 1957,
-    "circa": false,
-    "data": "1957",
-    "testo": "Il padre Luigi, alla Banca Rasini dagli anni '30, ne diventa direttore",
-    "stato": "✅",
-    "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
-   },
-   {
     "anno": 1950,
     "circa": true,
     "data": "anni '50",
@@ -358,7 +350,7 @@
     "anno": 1961,
     "circa": false,
     "data": "1961",
-    "testo": "Laurea con il massimo dei voti in Giurisprudenza all'Università Statale di Milano; tesi \"Il contratto di pubblicità per inserzione\", premiata dall'agenzia pubblicitaria Manzoni",
+    "testo": "Laurea in Giurisprudenza all'Università Statale di Milano; tesi \"Il contratto di pubblicità per inserzione\", premiata dall'agenzia pubblicitaria Manzoni",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
    },
@@ -366,7 +358,7 @@
     "anno": 1961,
     "circa": false,
     "data": "1961",
-    "testo": "Fonda con il costruttore Pietro Canali, cliente della Banca Rasini, la Cantieri Riuniti Milanesi, la sua prima società edilizia",
+    "testo": "Fonda con il costruttore Pietro Canali la Cantieri Riuniti Milanesi, la sua prima società edilizia",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
    },
@@ -374,23 +366,7 @@
     "anno": 1961,
     "circa": false,
     "data": "1961",
-    "testo": "Acquista per 190 milioni di lire un terreno in via Alciati, a Milano, con una fideiussione della Banca Rasini",
-    "stato": "✅",
-    "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
-   },
-   {
-    "anno": 1973,
-    "circa": false,
-    "data": "1973",
-    "testo": "Il padre lascia la Banca Rasini per seguire gli affari del figlio",
-    "stato": "✅",
-    "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
-   },
-   {
-    "anno": 2008,
-    "circa": false,
-    "data": "2008-02",
-    "testo": "La madre Rosa Bossi muore nella sua casa di Milano, a 97 anni",
+    "testo": "Acquista per 190 milioni di lire un terreno in via Alciati, a Milano",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/01-giovinezza-1936-1961.md"
    },
@@ -630,7 +606,7 @@
     "anno": 1976,
     "circa": false,
     "data": "1976",
-    "testo": "Berlusconi rileva TeleMilano per una lira simbolica, accollandosi circa 18 milioni di lire di debiti",
+    "testo": "Berlusconi rileva TeleMilano; secondo il racconto del fondatore Giacomo Properzj, per una lira simbolica, accollandosi circa 18 milioni di lire di debiti",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
@@ -643,10 +619,10 @@
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
    {
-    "anno": 1978,
-    "circa": false,
-    "data": "1978",
-    "testo": "Mike Bongiorno accetta di condurre i primi programmi di TeleMilano",
+    "anno": 1970,
+    "circa": true,
+    "data": "anni '70",
+    "testo": "Mike Bongiorno, allora alla Rai, accetta di lavorare per la televisione di Berlusconi",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
@@ -829,8 +805,8 @@
    {
     "anno": 1992,
     "circa": false,
-    "data": "1992-04-12",
-    "testo": "La Cinq cessa le trasmissioni dopo la liquidazione giudiziaria",
+    "data": "1992",
+    "testo": "La Cinq, posta in liquidazione giudiziaria, cessa le trasmissioni",
     "stato": "✅",
     "percorso": "casi-di-studio/berlusconi/03-televisione-1978-1990.md"
    },
@@ -1259,10 +1235,18 @@
     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
    },
    {
+    "anno": 2014,
+    "circa": false,
+    "data": "2014-04-15",
+    "testo": "Il Tribunale di sorveglianza di Milano accoglie la richiesta, condivisa dalla Procura, di scontare la pena residua della condanna definitiva Mediaset in affidamento in prova ai servizi sociali: attività di volontariato in una struttura per anziani, obbligo di restare in Lombardia con facoltà di recarsi a Roma dal martedì al giovedì",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
+   },
+   {
     "anno": 2015,
     "circa": false,
-    "data": "2015",
-    "testo": "Termina di scontare la pena con l'affidamento in prova ai servizi sociali, ridotta di 45 giorni per buona condotta",
+    "data": "2015-03-08",
+    "testo": "Scade l'affidamento in prova ai servizi sociali, ridotto di 45 giorni per buona condotta (liberazione anticipata concessa il 2 febbraio); il 14 aprile 2015 il Tribunale di sorveglianza dichiara estinta la pena",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/berlusconi/05-carriera-politica-1994-2023.md"
    },
@@ -3835,10 +3819,34 @@
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
    {
+    "anno": 2004,
+    "circa": false,
+    "data": "2004-05-03",
+    "testo": "Nella causa civile di risarcimento promossa da Previti contro Nando Dalla Chiesa (vedi [[CAS]]), sono contestati tre articoli di Dalla Chiesa, datati 2004-05-03, 2004-05-05 e 2004-07-14, che Previti sostiene contengano notizie false e diffamatorie; secondo l'ordinanza della Corte costituzionale sono usciti su L'Unità",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
+    "anno": 2005,
+    "circa": false,
+    "data": "2005-03-23",
+    "testo": "Il Senato delibera che le opinioni di Dalla Chiesa, senatore, sono state espresse nell'esercizio delle funzioni parlamentari e sono insindacabili ai sensi dell'art. 68, primo comma, della Costituzione (Doc. IV-quater, n. 26)",
+    "stato": "✅",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
     "anno": 2005,
     "circa": false,
     "data": "2005-05-23",
     "testo": "Corte d'appello di Milano: 7 anni per IMI-SIR; assolto per il Lodo Mondadori",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
+    "anno": 2005,
+    "circa": false,
+    "data": "2005-11-03",
+    "testo": "Il Tribunale civile di Roma, sezione prima civile, solleva conflitto di attribuzione tra poteri dello Stato nei confronti del Senato sulla delibera del 2005-03-23, sostenendo l'assenza di nesso funzionale tra gli articoli e l'attività parlamentare (ordinanza-ricorso depositata il 2006-03-02)",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },
@@ -3877,6 +3885,14 @@
    {
     "anno": 2006,
     "circa": false,
+    "data": "2006-07-18",
+    "testo": "Corte costituzionale, ordinanza n. 321/2006: dichiara ammissibile il conflitto proposto dal Tribunale di Roma contro il Senato, limitandosi a verificarne i requisiti senza decidere nel merito",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
+    "anno": 2006,
+    "circa": false,
     "data": "2006-11",
     "testo": "Processo SME: la Cassazione annulla le condanne perché il Tribunale di Milano non era competente; competente è Perugia",
     "stato": "✅ ⚖️",
@@ -3887,6 +3903,14 @@
     "circa": false,
     "data": "2007-02-14",
     "testo": "Il Tribunale di sorveglianza di Roma gli concede l'affidamento in prova ai servizi sociali",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/persone/previti-cesare.md"
+   },
+   {
+    "anno": 2007,
+    "circa": false,
+    "data": "2007-06-20",
+    "testo": "Corte costituzionale, sentenza n. 247/2007: dichiara inammissibile il ricorso per conflitto di attribuzione proposto dal Tribunale civile di Roma nei confronti del Senato",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    },

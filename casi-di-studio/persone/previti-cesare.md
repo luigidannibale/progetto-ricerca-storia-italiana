@@ -20,13 +20,18 @@
 | 2001 | Rieletto deputato (XIV legislatura) per Forza Italia | ✅ | [4] [7] |
 | 2003-04-29 | Tribunale di Milano, processo riunito IMI-SIR e Lodo Mondadori: condannato a 11 anni | ✅ ⚖️ | [9] [10] [11] |
 | 2003-11 | Processo SME, primo grado: condannato a 5 anni per corruzione (pagamenti al giudice Renato Squillante) | ✅ ⚖️ | [9] [26] |
+| 2004-05-03 | Nella causa civile di risarcimento promossa da Previti contro Nando Dalla Chiesa (vedi [[CAS]]), sono contestati tre articoli di Dalla Chiesa, datati 2004-05-03, 2004-05-05 e 2004-07-14, che Previti sostiene contengano notizie false e diffamatorie; secondo l'ordinanza della Corte costituzionale sono usciti su L'Unità | ✅ ⚖️ | [32] [33] |
+| 2005-03-23 | Il Senato delibera che le opinioni di Dalla Chiesa, senatore, sono state espresse nell'esercizio delle funzioni parlamentari e sono insindacabili ai sensi dell'art. 68, primo comma, della Costituzione (Doc. IV-quater, n. 26) | ✅ | [32] [33] |
 | 2005-05-23 | Corte d'appello di Milano: 7 anni per IMI-SIR; assolto per il Lodo Mondadori | ✅ ⚖️ | [5] [12] [13] |
+| 2005-11-03 | Il Tribunale civile di Roma, sezione prima civile, solleva conflitto di attribuzione tra poteri dello Stato nei confronti del Senato sulla delibera del 2005-03-23, sostenendo l'assenza di nesso funzionale tra gli articoli e l'attività parlamentare (ordinanza-ricorso depositata il 2006-03-02) | ✅ ⚖️ | [32] |
 | 2005-12 | Processo SME, appello: confermata la condanna a 5 anni | ✅ ⚖️ | [14] [21] |
 | 2006-04-21 | Proclamato deputato nella circoscrizione Lazio 1, lista Forza Italia | ✅ | [5] |
 | 2006-05-04 | Cassazione, sez. VI (sentenza n. 33435/2006): condanna definitiva per IMI-SIR a 6 anni per corruzione in atti giudiziari, con interdizione perpetua dai pubblici uffici; per il Lodo Mondadori annulla l'assoluzione e dispone un nuovo appello | ✅ ⚖️ | [5] [11] [15] [16] |
 | 2006-05 | Si costituisce nel carcere di Rebibbia, dove resta pochi giorni; sconta poi la pena a domicilio in base alla legge n. 251/2005 (ex Cirielli) | ✅ | [11] [18] [19] |
+| 2006-07-18 | Corte costituzionale, ordinanza n. 321/2006: dichiara ammissibile il conflitto proposto dal Tribunale di Roma contro il Senato, limitandosi a verificarne i requisiti senza decidere nel merito | ✅ ⚖️ | [32] |
 | 2006-11 | Processo SME: la Cassazione annulla le condanne perché il Tribunale di Milano non era competente; competente è Perugia | ✅ ⚖️ | [20] [21] |
 | 2007-02-14 | Il Tribunale di sorveglianza di Roma gli concede l'affidamento in prova ai servizi sociali | ✅ ⚖️ | [5] |
+| 2007-06-20 | Corte costituzionale, sentenza n. 247/2007: dichiara inammissibile il ricorso per conflitto di attribuzione proposto dal Tribunale civile di Roma nei confronti del Senato | ✅ ⚖️ | [33] |
 | 2007-07 | Cassazione: condanna definitiva per il Lodo Mondadori a 1 anno e 6 mesi | ✅ ⚖️ | [17] [22] [23] |
 | 2007-07-09 | La Giunta delle elezioni della Camera propone, con 16 voti contro 11, l'annullamento della sua elezione per ineleggibilità sopravvenuta, dovuta all'interdizione perpetua dai pubblici uffici | ✅ | [5] [16] [24] |
 | 2007-07-31 | Le sue dimissioni da deputato, annunciate in Aula durante l'esame della proposta della Giunta, sono accettate; gli subentra Angelo Santori | ✅ | [17] [25] |
@@ -74,3 +79,5 @@
 29. Blitz quotidiano, "Cassazione conferma: Previti radiato dall'avvocatura", 2011-05-09 — https://archivio.blitzquotidiano.it/agenzie/cassazione-conferma-previti-radiato-dallavvocatura-849890/
 30. LeggiOggi, S. Surano, "Cesare Previti era un avvocato", 2011-06-08 — https://www.leggioggi.it/?p=1490
 31. AGI, "Revocati 6 vitalizi, anche a Toni Negri e Cesare Previti", 2016-10-04 — https://www.agi.it/politica/2016/10/04/news/revocati_6_vitalizi_anche_toni_negri_e_cesare_previti-1135435
+32. Corte costituzionale, ordinanza n. 321/2006 (ECLI:IT:COST:2006:321), 2006-07-18 — https://www.cortecostituzionale.it/scheda-pronuncia/2006/321 (istituzionale)
+33. Corte costituzionale, sentenza n. 247/2007 (ECLI:IT:COST:2007:247), 2007-06-20 — https://www.cortecostituzionale.it/scheda-pronuncia/2007/247 (istituzionale)

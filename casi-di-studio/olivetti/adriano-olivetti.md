@@ -38,43 +38,43 @@
 | 1944-02 | Ripara in Svizzera, da dove rientra nel maggio 1945 | ✅ | [1] [13] [16] |
 | 1945 | Finita la guerra torna alla guida della società | ✅ | [4] [2] |
 | 1947 | Fonda il Movimento Comunità | ✅ | [1] [7] |
-| 1948 | Escono la macchina per scrivere Lexikon 80 e la calcolatrice Divisumma 14, progettata da Natale Capellaro | ✅ | [4] [2] [29] [16] |
+| 1948 | Escono la macchina per scrivere Lexikon 80 e la calcolatrice Divisumma 14, progettata da Natale Capellaro; la Divisumma 14 è descritta come la prima calcolatrice meccanica stampante al mondo capace delle quattro operazioni | ✅ | [4] [2] [29] [16] [30] |
 | 1949 | Enrico Fermi, in visita all'Olivetti, richiama la sua attenzione sull'elettronica | ✅ | [5] [6] |
-| 1950 | Esce la portatile Lettera 22, disegnata da Marcello Nizzoli | ✅ | [4] [30] [15] |
-| 1952 | L'Olivetti apre un laboratorio di ricerca elettronica a New Canaan, negli Stati Uniti | ✅ | [31] [5] |
-| 1954 | Apre il negozio Olivetti sulla Fifth Avenue a New York | ✅ | [2] [32] |
-| 1954 | Mario Tchou, nato a Roma nel 1924 da un diplomatico cinese e docente di ingegneria elettronica alla Columbia University, incontra Adriano Olivetti, che lo chiama in Italia | ✅ | [31] [33] |
+| 1950 | Esce la portatile Lettera 22, disegnata da Marcello Nizzoli | ✅ | [4] [31] [15] |
+| 1952 | L'Olivetti apre un laboratorio di ricerca elettronica a New Canaan, negli Stati Uniti | ✅ | [32] [5] |
+| 1954 | Apre il negozio Olivetti sulla Fifth Avenue a New York, con un grande bassorilievo di Costantino Nivola | ✅ | [2] [33] [34] |
+| 1954 | Mario Tchou, nato a Roma nel 1924 da un diplomatico cinese e docente di ingegneria elettronica alla Columbia University, incontra Adriano Olivetti, che lo chiama in Italia | ✅ | [32] [35] |
 | 1955 | Riceve il Compasso d'Oro per i meriti nell'estetica industriale | ✅ | [2] [18] |
-| 1955 | Si inaugura lo stabilimento di Pozzuoli, progettato da Luigi Cosenza | ✅ | [4] [2] [34] |
-| 1955 | L'Olivetti firma una convenzione con l'Università di Pisa per il progetto di un calcolatore scientifico, avviato nel 1954 su suggerimento di Fermi | ✅ | [5] [33] [6] |
+| 1955 | Si inaugura lo stabilimento di Pozzuoli, progettato da Luigi Cosenza | ✅ | [4] [2] [36] |
+| 1955 | L'Olivetti firma una convenzione con l'Università di Pisa per il progetto di un calcolatore scientifico, avviato nel 1954 su suggerimento di Fermi | ✅ | [5] [35] [6] |
 | 1955-11 | A Barbaricina, presso Pisa, nasce il Laboratorio di Ricerche Elettroniche Olivetti, diretto da Tchou | ✅ | [4] [5] |
-| 1956 | L'orario scende da 48 a 45 ore settimanali a parità di salario, prima del contratto nazionale | ✅ | [4] [35] [10] |
+| 1956 | L'orario scende da 48 a 45 ore settimanali a parità di salario, prima del contratto nazionale | ✅ | [4] [37] [10] |
 | 1956 | Esce la calcolatrice Divisumma 24 | ✅ | [4] [2] |
 | 1956 | È eletto sindaco di Ivrea | ✅ | [1] [7] |
-| 1957 | Il laboratorio realizza un primo prototipo a valvole, la "Macchina zero" (Elea 9001) | ✅ | [31] [5] |
-| 1957 | Olivetti e Telettra costituiscono la Società Generale Semiconduttori (SGS), all'origine di STMicroelectronics | ✅ | [31] [5] [36] |
-| 1957-10-24 | Chiede e ottiene un colloquio con un funzionario della CIA, al quale espone le sue opinioni sulla politica italiana | ✅ | [37] |
-| 1958 | Il laboratorio si trasferisce a Borgolombardo, presso Milano | ✅ | [5] [38] |
-| 1958 | Alle elezioni Comunità ottiene alla Camera lo 0,59% dei voti e un seggio, che va a Olivetti | ✅ | [39] [7] |
-| 1958-04-01 | Un ufficio della CIA propone di sostenere il suo movimento prima delle elezioni; il documento non riporta l'esito | ✅ | [40] |
-| 1958 | Lascia la carica di amministratore delegato, in un momento di contrasti nel consiglio e in famiglia | ✅ | [1] [35] [16] |
+| 1957 | Il laboratorio realizza un primo prototipo a valvole, la "Macchina zero" (Elea 9001) | ✅ | [32] [5] |
+| 1957 | Olivetti e Telettra costituiscono la Società Generale Semiconduttori (SGS), all'origine di STMicroelectronics | ✅ | [32] [5] [38] |
+| 1957-10-24 | Chiede e ottiene un colloquio con un funzionario della CIA, al quale espone le sue opinioni sulla politica italiana | ✅ | [39] |
+| 1958 | Il laboratorio si trasferisce a Borgolombardo, presso Milano | ✅ | [5] [40] |
+| 1958 | Alle elezioni Comunità ottiene alla Camera lo 0,59% dei voti e un seggio, che va a Olivetti | ✅ | [41] [7] |
+| 1958-04-01 | Un ufficio della CIA propone di sostenere il suo movimento prima delle elezioni; il documento non riporta l'esito | ✅ | [42] |
+| 1958 | Lascia la carica di amministratore delegato, in un momento di contrasti nel consiglio e in famiglia | ✅ | [1] [37] [16] |
 | 1959 | Si dimette da deputato; gli subentra Franco Ferrarotti | ✅ | [1] [7] |
-| 1959-10 | La Olivetti acquista circa un terzo della statunitense Underwood per 8,7 milioni di dollari | ✅ | [41] [9] [42] |
-| 1959-11-08 | È presentato al presidente Giovanni Gronchi l'Elea 9003, primo calcolatore elettronico progettato e costruito in Italia e tra i primi al mondo interamente a transistor | ✅ | [5] [6] [38] |
-| 1960-02-27 | Muore in seguito a un malore sul treno da Milano a Losanna, nei pressi di Aigle | ✅ | [1] [43] [44] |
-| 1960 | La Olivetti Corporation of America è unita alla Underwood, il cui risanamento si rivela molto oneroso | ✅ | [41] [42] [4] |
-| 1961-11-09 | Mario Tchou muore a 37 anni, con il suo autista, in un incidente stradale presso Santhià | ✅ | [33] [45] |
+| 1959-10 | La Olivetti acquista circa un terzo della statunitense Underwood per 8,7 milioni di dollari | ✅ | [43] [9] [44] |
+| 1959-11-08 | È presentato al presidente Giovanni Gronchi l'Elea 9003, primo calcolatore elettronico progettato e costruito in Italia e tra i primi al mondo interamente a transistor | ✅ | [5] [6] [40] |
+| 1960-02-27 | Muore in seguito a un malore sul treno da Milano a Losanna, nei pressi di Aigle | ✅ | [1] [45] [46] |
+| 1960 | La Olivetti Corporation of America è unita alla Underwood, il cui risanamento si rivela molto oneroso | ✅ | [43] [44] [4] |
+| 1961-11-09 | Mario Tchou muore a 37 anni, con il suo autista, in un incidente stradale presso Santhià | ✅ | [35] [47] |
 | 1964 | Nella crisi finanziaria dell'azienda entra nel capitale un gruppo di intervento formato da Fiat, Pirelli, IMI, Mediobanca e La Centrale | ✅ | [4] [5] |
-| 1964-04-30 | Il presidente della Fiat Vittorio Valletta definisce l'ingresso nell'elettronica "un neo da estirpare" | ✅ | [4] [46] [6] |
-| 1964 | Il 75% della Divisione elettronica è ceduto alla General Electric; nasce la Olivetti-General Electric | ✅ | [31] [4] [5] |
-| 1965-10 | A New York è presentata la Programma 101, calcolatrice elettronica programmabile da tavolo, realizzata dal gruppo di Pier Giorgio Perotto | ✅ | [47] [48] |
-| 1968 | La Olivetti cede il restante 25% ed esce dalla Olivetti-General Electric | ✅ | [31] [4] [5] |
+| 1964-04-30 | Il presidente della Fiat Vittorio Valletta definisce l'ingresso nell'elettronica "un neo da estirpare" | ✅ | [4] [48] [6] |
+| 1964 | Il 75% della Divisione elettronica è ceduto alla General Electric; nasce la Olivetti-General Electric | ✅ | [32] [4] [5] |
+| 1965-10 | A New York è presentata la Programma 101, calcolatrice elettronica programmabile da tavolo, realizzata dal gruppo di Pier Giorgio Perotto | ✅ | [49] [50] |
+| 1968 | La Olivetti cede il restante 25% ed esce dalla Olivetti-General Electric | ✅ | [32] [4] [5] |
 
 ## Note
-- La Programma 101 è considerata da diverse fonti tra i primi personal computer. [49] [50]
-- Costava 3.200 dollari e ne furono venduti circa 44.000 esemplari, in gran parte negli Stati Uniti. [47] [49]
-- La NASA ne acquistò alcuni esemplari, usati dagli ingegneri della missione Apollo 11. [48] [50] [51]
-- La Hewlett-Packard pagò alla Olivetti circa 900.000 dollari per soluzioni brevettate riprese nel calcolatore HP 9100. [47] [49] [48]
+- La Programma 101 è considerata da diverse fonti tra i primi personal computer. [51] [52]
+- Costava 3.200 dollari e ne furono venduti circa 44.000 esemplari, in gran parte negli Stati Uniti. [49] [51]
+- La NASA ne acquistò alcuni esemplari, usati dagli ingegneri della missione Apollo 11. [50] [52] [53]
+- La Hewlett-Packard pagò alla Olivetti circa 900.000 dollari per soluzioni brevettate riprese nel calcolatore HP 9100. [49] [51] [50]
 
 ## Fonti
 1. Treccani, G. Gemelli, "Olivetti, Adriano", Dizionario Biografico degli Italiani, 2013 — https://www.treccani.it/enciclopedia/adriano-olivetti_(Dizionario-Biografico)/
@@ -106,25 +106,27 @@
 27. Risveglio Popolare, F. Dassano, "Una rara T1 Olivetti del 1938…", 2023-04-06 — https://www.risvegliopopolare.it/una-rara-t1-olivetti-del-1938-donata-da-enzo-actis-dana-al-laboratorio-museo-tecnologicmente-di-ivrea/
 28. Avvenire, V. Grienti, "Adriano Olivetti agente segreto contro Mussolini", 2024-10-16 — https://www.avvenire.it/agora/cultura/adriano-olivetti-agente-segreto-contro-mussolini_81854
 29. Associazione Archivio Storico Olivetti, "Natale Capellaro" — https://www.storiaolivetti.it/articolo/38-natale-capellaro-la-genialita-di-un-autodidatta/
-30. Ministero delle Imprese e del Made in Italy, comunicato sui francobolli Lettera 22 e Adriano Olivetti, 2020 — https://www.mimit.gov.it/it/comunicati-emissioni-francobolli/comunicato-stampa-emissione-di-francobolli-dedicati-alla-macchina-per-scrivere-portatile-olivetti-lettera-22-nel-70-anniversario-di-produzione-e-ad-adriano-olivetti-nel-60-anniversario-della-scomparsa (istituzionale)
-31. Treccani, T. Detti, "Tchou, Mario", Dizionario Biografico degli Italiani, 2019 — https://www.treccani.it/enciclopedia/mario-tchou_(Dizionario-Biografico)/
-32. PRINT Magazine, S. Heller, "I Lost My Heart at Olivetti on Fifth Avenue" — https://www.printmag.com/daily-heller/the-daily-heller-i-lost-my-heart-at-olivetti-on-fifth-avenue/
-33. Associazione Archivio Storico Olivetti, "Mario Tchou e il progetto del primo elaboratore italiano" — https://www.storiaolivetti.it/articolo/128-mario-tchou-e-il-progetto-del-primo-elaborator/
-34. Ministero della Cultura, Atlante architettura contemporanea, "Complesso Olivetti" — https://atlantearchitetturacontemporanea.cultura.gov.it/itinerari/un-paese-industrioso/stabilimento-olivetti/ (istituzionale)
-35. Associazione Archivio Storico Olivetti, "Comunità di Fabbrica e Autonomia Aziendale" — https://www.storiaolivetti.it/articolo/75-comunita-di-fabbrica-e-autonomia-aziendale/
-36. ComputerHistory.it, L. Serrantoni, "SGS", 2019 — https://www.computerhistory.it/index.php?option=com_content&view=article&id=525:sgs-history&catid=16&Itemid=102
-37. CIA Reading Room, CIA-RDP80-01446R000100050006-6 — https://www.cia.gov/readingroom/document/cia-rdp80-01446r000100050006-6 (istituzionale)
-38. ComputerHistory.it, L. Serrantoni, "Elea 9003" — https://www.computerhistory.it/index.php?option=com_content&view=article&id=19&Itemid=130
-39. Ministero dell'Interno, Eligendo Archivio, Camera dei deputati, 1958-05-25 — https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=25/05/1958&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
-40. CIA Reading Room, CIA-RDP80-01446R000100060015-5 — https://www.cia.gov/readingroom/document/cia-rdp80-01446r000100060015-5 (istituzionale)
-41. Associazione Archivio Storico Olivetti, "Alla conquista dell'America: l'operazione Underwood" — https://www.storiaolivetti.it/articolo/78-alla-conquista-dellamerica-loperazione-underwoo/
-42. TIME, "Corporations: Olivetti Moves In", 1960-04-25 — https://time.com/archive/6622486/corporations-olivetti-moves-in/
-43. TIME, "Milestones", 1960-03-07 — https://time.com/archive/6829751/milestones-mar-7-1960/
-44. Fanpage.it, "Adriano Olivetti moriva 60 anni fa…", 2020-02-27 — https://www.fanpage.it/cultura/adriano-olivetti-moriva-60-anni-fa-il-il-capitalista-che-amava-welfare-e-ambiente/
-45. Università Bocconi, B4Math, J. De Tullio, "Mario Tchou e l'elettronica italiana" — https://matematica.unibocconi.eu/articoli/mario-tchou-e-lelettronica-italiana
-46. Il Sole 24 Ore, Econopoly, B. Piccone, "Adriano Olivetti, Umberto Eco…", 2016-02-23 — https://www.econopoly.ilsole24ore.com/2016/02/23/adriano-olivetti-umberto-eco-e-la-classe-dirigente-inadeguata/
-47. Associazione Archivio Storico Olivetti, "Alle origini del personal computer" — https://www.storiaolivetti.it/articolo/87-alle-origini-del-personal-computer-lolivetti-pr/
-48. IEEE Spectrum, E. Mori, "The Calculator That Helped Land Men on the Moon", 2019-05-21 — https://spectrum.ieee.org/the-calculator-that-helped-land-men-on-the-moon
-49. Treccani, M. Pacifico, "Perotto, Pier Giorgio", Dizionario Biografico degli Italiani, 2015 — https://www.treccani.it/enciclopedia/pier-giorgio-perotto_(Dizionario-Biografico)/
-50. Università di Pisa, Museo degli Strumenti per il Calcolo, "The Programma 101" — https://audioguide.sma.unipi.it/en/tour/msc/programma-101
-51. Home Computer Museum, "Olivetti Programma 101" — https://www.homecomputermuseum.nl/en/collectie/olivetti/olivetti-programma-101/
+30. Regione Lombardia, Lombardia Beni Culturali, scheda SIRBeC ST140-00007, "Olivetti Divisumma 14" (Museo Nazionale della Scienza e della Tecnologia) — https://www.lombardiabeniculturali.it/scienza-tecnologia/schede/ST140-00007/ (istituzionale)
+31. Ministero delle Imprese e del Made in Italy, comunicato sui francobolli Lettera 22 e Adriano Olivetti, 2020 — https://www.mimit.gov.it/it/comunicati-emissioni-francobolli/comunicato-stampa-emissione-di-francobolli-dedicati-alla-macchina-per-scrivere-portatile-olivetti-lettera-22-nel-70-anniversario-di-produzione-e-ad-adriano-olivetti-nel-60-anniversario-della-scomparsa (istituzionale)
+32. Treccani, T. Detti, "Tchou, Mario", Dizionario Biografico degli Italiani, 2019 — https://www.treccani.it/enciclopedia/mario-tchou_(Dizionario-Biografico)/
+33. PRINT Magazine, S. Heller, "I Lost My Heart at Olivetti on Fifth Avenue" — https://www.printmag.com/daily-heller/the-daily-heller-i-lost-my-heart-at-olivetti-on-fifth-avenue/
+34. Firenze Architettura, G. Cosentino, "Tracce di mediterraneo a New York. Il negozio Olivetti sulla Fifth Avenue", n. 2, 2018, pp. 74-81 — https://doi.org/10.13128/FiAr-24827
+35. Associazione Archivio Storico Olivetti, "Mario Tchou e il progetto del primo elaboratore italiano" — https://www.storiaolivetti.it/articolo/128-mario-tchou-e-il-progetto-del-primo-elaborator/
+36. Ministero della Cultura, Atlante architettura contemporanea, "Complesso Olivetti" — https://atlantearchitetturacontemporanea.cultura.gov.it/itinerari/un-paese-industrioso/stabilimento-olivetti/ (istituzionale)
+37. Associazione Archivio Storico Olivetti, "Comunità di Fabbrica e Autonomia Aziendale" — https://www.storiaolivetti.it/articolo/75-comunita-di-fabbrica-e-autonomia-aziendale/
+38. ComputerHistory.it, L. Serrantoni, "SGS", 2019 — https://www.computerhistory.it/index.php?option=com_content&view=article&id=525:sgs-history&catid=16&Itemid=102
+39. CIA Reading Room, CIA-RDP80-01446R000100050006-6 — https://www.cia.gov/readingroom/document/cia-rdp80-01446r000100050006-6 (istituzionale)
+40. ComputerHistory.it, L. Serrantoni, "Elea 9003" — https://www.computerhistory.it/index.php?option=com_content&view=article&id=19&Itemid=130
+41. Ministero dell'Interno, Eligendo Archivio, Camera dei deputati, 1958-05-25 — https://elezionistorico.interno.gov.it/index.php?tpel=C&dtel=25/05/1958&tpa=I&tpe=A&lev0=0&levsut0=0&es0=S&ms=S (istituzionale)
+42. CIA Reading Room, CIA-RDP80-01446R000100060015-5 — https://www.cia.gov/readingroom/document/cia-rdp80-01446r000100060015-5 (istituzionale)
+43. Associazione Archivio Storico Olivetti, "Alla conquista dell'America: l'operazione Underwood" — https://www.storiaolivetti.it/articolo/78-alla-conquista-dellamerica-loperazione-underwoo/
+44. TIME, "Corporations: Olivetti Moves In", 1960-04-25 — https://time.com/archive/6622486/corporations-olivetti-moves-in/
+45. TIME, "Milestones", 1960-03-07 — https://time.com/archive/6829751/milestones-mar-7-1960/
+46. Fanpage.it, "Adriano Olivetti moriva 60 anni fa…", 2020-02-27 — https://www.fanpage.it/cultura/adriano-olivetti-moriva-60-anni-fa-il-il-capitalista-che-amava-welfare-e-ambiente/
+47. Università Bocconi, B4Math, J. De Tullio, "Mario Tchou e l'elettronica italiana" — https://matematica.unibocconi.eu/articoli/mario-tchou-e-lelettronica-italiana
+48. Il Sole 24 Ore, Econopoly, B. Piccone, "Adriano Olivetti, Umberto Eco…", 2016-02-23 — https://www.econopoly.ilsole24ore.com/2016/02/23/adriano-olivetti-umberto-eco-e-la-classe-dirigente-inadeguata/
+49. Associazione Archivio Storico Olivetti, "Alle origini del personal computer" — https://www.storiaolivetti.it/articolo/87-alle-origini-del-personal-computer-lolivetti-pr/
+50. IEEE Spectrum, E. Mori, "The Calculator That Helped Land Men on the Moon", 2019-05-21 — https://spectrum.ieee.org/the-calculator-that-helped-land-men-on-the-moon
+51. Treccani, M. Pacifico, "Perotto, Pier Giorgio", Dizionario Biografico degli Italiani, 2015 — https://www.treccani.it/enciclopedia/pier-giorgio-perotto_(Dizionario-Biografico)/
+52. Università di Pisa, Museo degli Strumenti per il Calcolo, "The Programma 101" — https://audioguide.sma.unipi.it/en/tour/msc/programma-101
+53. Home Computer Museum, "Olivetti Programma 101" — https://www.homecomputermuseum.nl/en/collectie/olivetti/olivetti-programma-101/

@@ -1,0 +1,82 @@
+{
+ "sigla": "SIN",
+ "titolo": "Sindona, Michele",
+ "alias": [],
+ "periodo": "1920–1986",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-11",
+ "file": [
+  {
+   "percorso": "casi-di-studio/sindona/michele-sindona.md",
+   "titolo": "Sindona, Michele",
+   "pubblicatoIl": ""
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Sindona, Michele",
+   "Ambrosoli, Giorgio",
+   "Cuccia, Enrico",
+   "Carli, Guido",
+   "Andreotti, Giulio",
+   "Gelli, Licio",
+   "Calvi, Roberto"
+  ],
+  "organizzazioni": [
+   "Banca Privata Italiana",
+   "Franklin National Bank",
+   "Banca d'Italia",
+   "IOR",
+   "Mediobanca",
+   "Società Generale Immobiliare",
+   "Loggia P2",
+   "Cosa Nostra",
+   "Democrazia Cristiana"
+  ],
+  "luoghi": [
+   "Patti",
+   "Messina",
+   "Milano",
+   "New York",
+   "Palermo",
+   "Voghera"
+  ],
+  "eventi": [
+   "OPA Bastogi",
+   "crac Franklin",
+   "omicidio Ambrosoli",
+   "finto sequestro Sindona"
+  ],
+  "temi": [
+   "banche",
+   "economia",
+   "mafia",
+   "politica",
+   "giustizia",
+   "massoneria"
+  ]
+ },
+ "fili": [
+  {
+   "id": "SIN-AMB",
+   "a": "caso:AMB",
+   "certezza": "accertato",
+   "motivo": "Condannato in primo grado (1986) come mandante dell'omicidio di Giorgio Ambrosoli, liquidatore della sua banca",
+   "file": "casi-di-studio/sindona/michele-sindona.md"
+  },
+  {
+   "id": "SIN-AND",
+   "a": "caso:AND",
+   "certezza": "accertato",
+   "motivo": "Pranzo a New York nel 1973 e interessamento ai piani di salvataggio",
+   "file": "casi-di-studio/sindona/michele-sindona.md"
+  },
+  {
+   "id": "SIN-GEL",
+   "a": "caso:GEL",
+   "certezza": "accertato",
+   "motivo": "Dichiarazione giurata di Gelli a favore di Sindona (1976) e scoperta degli elenchi P2 nelle indagini su Sindona (1981)",
+   "file": "casi-di-studio/sindona/michele-sindona.md"
+  }
+ ]
+}

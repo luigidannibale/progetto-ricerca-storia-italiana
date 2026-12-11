@@ -3994,6 +3994,376 @@
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/persone/previti-cesare.md"
    }
+  ],
+  "SIN": [
+   {
+    "anno": 1920,
+    "circa": false,
+    "data": "1920-05-08",
+    "testo": "Nasce a Patti, in provincia di Messina",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1946,
+    "circa": false,
+    "data": "1946",
+    "testo": "Si trasferisce a Milano, dove si afferma come consulente fiscale",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1967,
+    "circa": false,
+    "data": "1967-11-01",
+    "testo": "L'Interpol di Washington lo segnala per traffico di stupefacenti; la questura di Milano risponde di non avere elementi a conferma",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1960,
+    "circa": true,
+    "data": "anni '60",
+    "testo": "Acquisisce il controllo della Banca Privata Finanziaria",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1960,
+    "circa": true,
+    "data": "anni '60",
+    "testo": "Nella banca entrano come soci Hambros Bank (Londra) e Continental Illinois (Chicago)",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1960,
+    "circa": true,
+    "data": "anni '60",
+    "testo": "Rileva dallo IOR il controllo della Società Generale Immobiliare, che aveva costruito il complesso Watergate a Washington",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1968,
+    "circa": false,
+    "data": "1968",
+    "testo": "Rileva la Banca Unione dalla famiglia Feltrinelli",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1971,
+    "circa": false,
+    "data": "1971-09-13",
+    "testo": "Lancia sulle azioni Bastogi la prima offerta pubblica di acquisto in Italia",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1971,
+    "circa": false,
+    "data": "1971",
+    "testo": "L'offerta fallisce; il governatore della Banca d'Italia Guido Carli, forte di un pacchetto di azioni della società, contribuisce a farla fallire",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1971,
+    "circa": false,
+    "data": "1971–1972",
+    "testo": "Le ispezioni della Banca d'Italia rilevano gravi irregolarità nelle due banche italiane",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1972,
+    "circa": false,
+    "data": "1972-06-05",
+    "testo": "Carli decide di non sciogliere gli organi della banca; i fatti penali erano già stati segnalati alla magistratura",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1972,
+    "circa": false,
+    "data": "1972",
+    "testo": "Compra il 21,6% della Franklin National Bank per 40 milioni di dollari, con denaro delle sue banche italiane fatto uscire attraverso depositi occultati",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1973,
+    "circa": false,
+    "data": "1973-12",
+    "testo": "A New York Giulio Andreotti partecipa a un pranzo offerto da Sindona; secondo la relazione di minoranza, Andreotti lo elogiò come benefattore della lira",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1973,
+    "circa": false,
+    "data": "1973–1974",
+    "testo": "Finanzia la Democrazia Cristiana con 15 milioni di lire al mese (circa 200 milioni in tutto) e, nell'aprile 1974, con 2 miliardi, che la DC definisce un prestito poi restituito; la restituzione non è provata. Per la maggioranza della Commissione non sono provate contropartite illecite",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-01",
+    "testo": "L'ambasciatore degli Stati Uniti John Volpe gli consegna il riconoscimento di uomo dell'anno 1973",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-05",
+    "testo": "La Franklin, in forte perdita sui cambi, non distribuisce il dividendo e subisce un massiccio ritiro di depositi",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-06",
+    "testo": "Ottiene dal Banco di Roma un prestito di 100 milioni di dollari",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1973,
+    "circa": false,
+    "data": "1973–1974",
+    "testo": "Il ministro del Tesoro Ugo La Malfa non dà corso all'aumento di capitale della finanziaria Finambro, che non va in porto",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-08-01",
+    "testo": "Banca Privata Finanziaria e Banca Unione si fondono nella Banca Privata Italiana, secondo un progetto avviato nel 1972",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-09-27",
+    "testo": "Un decreto del ministro del Tesoro mette la Banca Privata Italiana in liquidazione coatta; commissario liquidatore è l'avvocato Giorgio Ambrosoli",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-09-27",
+    "testo": "Un secondo decreto consente anticipazioni agevolate della Banca d'Italia: i depositanti vengono rimborsati per intero",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-10-04",
+    "testo": "Primo mandato di cattura per false comunicazioni sociali; il 24 ottobre segue quello per bancarotta fraudolenta",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-10-08",
+    "testo": "La Franklin è dichiarata insolvente",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974-10-14",
+    "testo": "Il Tribunale di Milano dichiara lo stato di insolvenza della Banca Privata Italiana",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
+    "data": "1974",
+    "testo": "Latitante per la giustizia italiana, vive a New York, all'Hotel Pierre",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1976,
+    "circa": false,
+    "data": "1976-09",
+    "testo": "Negli Stati Uniti è arrestato per l'estradizione chiesta dall'Italia e rilasciato su cauzione",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1976,
+    "circa": false,
+    "data": "1976-12-13",
+    "testo": "Sono depositate alla corte federale di New York nove dichiarazioni giurate a suo favore, tra cui quella di Licio Gelli",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1978,
+    "circa": false,
+    "data": "1978-05-18",
+    "testo": "Il giudice federale concede l'estradizione; bloccata nel luglio 1979, è riaffermata il 25 marzo 1980 ed eseguita solo nel 1984",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1978,
+    "circa": false,
+    "data": "1978",
+    "testo": "Suoi emissari promuovono piani di salvataggio, di cui si interessa anche Andreotti; la Banca d'Italia dà parere negativo e Ambrosoli si oppone",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1978,
+    "circa": false,
+    "data": "1978-11-17",
+    "testo": "È incendiato il portone di casa di Enrico Cuccia, amministratore delegato di Mediobanca, da lui avversato",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1978,
+    "circa": false,
+    "data": "1978–1979",
+    "testo": "Ambrosoli riceve telefonate anonime di minaccia, tra dicembre e il 12 gennaio, attribuite a Giacomo Vitale",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-03-24",
+    "testo": "La magistratura romana incrimina il governatore Paolo Baffi e fa arrestare il vicedirettore generale della Banca d'Italia Mario Sarcinelli; saranno prosciolti l'11 giugno 1981",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-04",
+    "testo": "A New York incontra Cuccia e gli preannuncia di voler far scomparire Ambrosoli",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-07-11",
+    "testo": "Ambrosoli è ucciso a Milano con quattro colpi di pistola dal sicario William Aricò",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-08-02",
+    "testo": "Sparisce da New York sotto il falso nome di Joseph Bonamico e, passando per Vienna e Atene, raggiunge la Sicilia: è il finto sequestro",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-08",
+    "testo": "In Sicilia è nascosto e assistito da uomini legati a Cosa Nostra e alla massoneria, e invia messaggi ricattatori a esponenti politici e finanziari",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-09-25",
+    "testo": "Il medico Joseph Miceli Crimi gli provoca una ferita a una gamba per rendere credibile il sequestro",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-10-16",
+    "testo": "Ricompare a New York",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1980,
+    "circa": false,
+    "data": "1980",
+    "testo": "Negli Stati Uniti è condannato a 25 anni per il crac Franklin; la condanna è confermata in appello il 18 dicembre",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1980,
+    "circa": false,
+    "data": "1980-05-22",
+    "testo": "Una legge istituisce la Commissione parlamentare d'inchiesta sul caso Sindona",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1981,
+    "circa": false,
+    "data": "1981-03-17",
+    "testo": "Nell'ambito delle indagini su Sindona sono scoperti a Castiglion Fibocchi gli elenchi della loggia P2",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1982,
+    "circa": false,
+    "data": "1982-03-24",
+    "testo": "La Commissione approva la relazione di maggioranza; sono presentate tre relazioni di minoranza",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1984,
+    "circa": false,
+    "data": "1984-09-25",
+    "testo": "È estradato in Italia",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1985,
+    "circa": false,
+    "data": "1985-03-15",
+    "testo": "Il Tribunale di Milano lo condanna a 15 anni per bancarotta fraudolenta (primo grado)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1986,
+    "circa": false,
+    "data": "1986-03-18",
+    "testo": "La Corte d'assise di Milano lo condanna all'ergastolo come mandante dell'omicidio Ambrosoli (primo grado)",
+    "stato": "✅ ⚖️",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1986,
+    "circa": false,
+    "data": "1986-03-22",
+    "testo": "Muore nell'ospedale di Voghera, due giorni dopo aver bevuto in carcere un caffè al cianuro; la magistratura archivia il caso come suicidio",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   }
   ]
  }
 }

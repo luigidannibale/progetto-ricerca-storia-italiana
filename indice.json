@@ -126,6 +126,24 @@
    ]
   },
   {
+   "sigla": "PER",
+   "titolo": "Pertini, Sandro",
+   "alias": [
+    "Sandro Pertini",
+    "Alessandro Pertini"
+   ],
+   "periodo": "1896–1990",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-11",
+   "file": [
+    {
+     "percorso": "casi-di-studio/persone/pertini-sandro.md",
+     "titolo": "Pertini, Sandro",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "PRE",
    "titolo": "Previti, Cesare",
    "alias": [],
@@ -319,6 +337,49 @@
     "stragi del 1993",
     "sequestro Di Matteo",
     "arresto del 2023"
+   ]
+  },
+  "PER": {
+   "persone": [
+    "Pertini, Sandro",
+    "Voltolina, Carla",
+    "Turati, Filippo",
+    "Saragat, Giuseppe",
+    "Craxi, Bettino",
+    "Andreotti, Giulio",
+    "Spadolini, Giovanni"
+   ],
+   "organizzazioni": [
+    "PSI",
+    "PSIUP",
+    "Tribunale speciale",
+    "Camera dei deputati",
+    "Senato della Repubblica",
+    "Presidenza della Repubblica"
+   ],
+   "luoghi": [
+    "Stella",
+    "Savona",
+    "Nizza",
+    "Pisa",
+    "Santo Stefano",
+    "Pianosa",
+    "Ponza",
+    "Ventotene",
+    "Roma",
+    "Milano"
+   ],
+   "eventi": [
+    "Resistenza",
+    "terremoto dell'Irpinia",
+    "via Rasella"
+   ],
+   "temi": [
+    "antifascismo",
+    "Resistenza",
+    "politica",
+    "istituzioni",
+    "giustizia"
    ]
   },
   "PRE": {

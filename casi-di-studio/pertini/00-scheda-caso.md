@@ -115,10 +115,10 @@ Non controllate: nascita del CLN il 9/9/1943, Nenni salvo con un documento falso
 
 ## 6. Nodi aperti e controversie
 Fatti omessi dal video e controversie, con chi sostiene cosa:
-- **Elogio di Stalin** in Senato, 6/3/1953: testo riprodotto da siti di orientamento diverso, resoconto ufficiale non aperto (D34, D35, F21, F22). Linea di Pertini dopo il 1948: autonomista per la Camera, frontista fino al 1956 per lo storico Scroccu (D1, D13) ⚠️.
+- **Elogio di Stalin** in Senato, 6/3/1953: l'intervento di elogio è nel resoconto del Senato (https://www.senato.it/service/PDF/PDFServer/BGT/487877.pdf, p. 39136; letto solo l'inizio) ed è riprodotto da siti di orientamento diverso (D34, D35, F21, F22). Linea di Pertini dopo il 1948: autonomista per la Camera, frontista fino al 1956 per lo storico Scroccu (D1, D13) ⚠️.
 - **Grazia a Mario Toffanin** («Giacca», eccidio di Porzûs), 1978: fatto riportato da stampa e siti, atto non visto (C12, C13, E24, E32, F23).
 - **Valenti e Ferida** (1945): l'accusa che Pertini ordinò la fucilazione si basa sulla deposizione di G. Marozin, parte interessata; nessun accertamento giudiziario su Pertini trovato (C14, C15, C16, F18, F19) ⚠️.
-- **Via Rasella:** domanda civile contro Pertini, Amendola e Bauer respinta (Tribunale 1950, Appello 1954, Cassazione 1957: azione di guerra) (C19). Informazione preventiva di Pertini: non verificata.
+- **Via Rasella:** domanda civile contro Pertini, Amendola e Bauer respinta (Tribunale 1950, Appello 1954, Cassazione 1957: azione ritenuta legittima, parte della lotta partigiana) (C19). Informazione preventiva di Pertini: non verificata.
 - **Mussolini e piazzale Loreto:** parole di Pertini per la fucilazione (C11, C12, D23) e sua condanna dello scempio dei corpi (C17, C18).
 - **Interventismo al Quirinale:** lettura storiografica di un'interpretazione più attiva della carica (E7); critiche dei costituzionalisti non cercate.
 - **Dati discordanti:** chiamata alle armi (1915/1916); sede della laurea in legge (Modena/Genova); PSU nel 1922 o 1924; condanna del 1925 (amnistia, appello o scarcerazione); morte di Eugenio (20 o 25/4/1945); date di Turi e Pianosa.

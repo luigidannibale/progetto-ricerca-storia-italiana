@@ -1,0 +1,77 @@
+{
+ "sigla": "PER",
+ "titolo": "Pertini, Sandro",
+ "alias": [
+  "Sandro Pertini",
+  "Alessandro Pertini"
+ ],
+ "periodo": "1896–1990",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-11",
+ "file": [
+  {
+   "percorso": "casi-di-studio/persone/pertini-sandro.md",
+   "titolo": "Pertini, Sandro",
+   "pubblicatoIl": ""
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Pertini, Sandro",
+   "Voltolina, Carla",
+   "Turati, Filippo",
+   "Saragat, Giuseppe",
+   "Craxi, Bettino",
+   "Andreotti, Giulio",
+   "Spadolini, Giovanni"
+  ],
+  "organizzazioni": [
+   "PSI",
+   "PSIUP",
+   "Tribunale speciale",
+   "Camera dei deputati",
+   "Senato della Repubblica",
+   "Presidenza della Repubblica"
+  ],
+  "luoghi": [
+   "Stella",
+   "Savona",
+   "Nizza",
+   "Pisa",
+   "Santo Stefano",
+   "Pianosa",
+   "Ponza",
+   "Ventotene",
+   "Roma",
+   "Milano"
+  ],
+  "eventi": [
+   "Resistenza",
+   "terremoto dell'Irpinia",
+   "via Rasella"
+  ],
+  "temi": [
+   "antifascismo",
+   "Resistenza",
+   "politica",
+   "istituzioni",
+   "giustizia"
+  ]
+ },
+ "fili": [
+  {
+   "id": "PER-AND",
+   "a": "caso:AND",
+   "certezza": "accertato",
+   "motivo": "Nomina Giulio Andreotti presidente del Consiglio (20/3/1979)",
+   "file": "casi-di-studio/persone/pertini-sandro.md"
+  },
+  {
+   "id": "PER-CRA",
+   "a": "caso:CRA",
+   "certezza": "accertato",
+   "motivo": "Nomina Bettino Craxi presidente del Consiglio (4/8/1983)",
+   "file": "casi-di-studio/persone/pertini-sandro.md"
+  }
+ ]
+}

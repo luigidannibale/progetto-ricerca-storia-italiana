@@ -35,4 +35,4 @@ Regole
 
 `casi/SIGLA.json` (formato già esistente): sigla, titolo, alias[], periodo, pubblicatoIl, verificatoIl, file[{percorso,titolo,pubblicatoIl}], tag{persone,organizzazioni,luoghi,eventi,temi}, fili[] (solo certezza "accertato").
 
-Sigle note per i rimandi: BER Berlusconi, Silvio · AND Andreotti, Giulio · CRA Craxi, Bettino · RIN Riina, Salvatore · MMD Messina Denaro, Matteo · DEL Dell'Utri, Marcello · PRE Previti, Cesare · TRA Trattativa Stato-mafia · IMS IMI-SIR e SME · GEL Gelli, Licio · MOR Moro, Aldo · LIM Lima, Salvo · CAS Casati Stampa, delitto e eredità.
+Sigle note per i rimandi: BER Berlusconi, Silvio · AND Andreotti, Giulio · CRA Craxi, Bettino · RIN Riina, Salvatore · MMD Messina Denaro, Matteo · DEL Dell'Utri, Marcello · PRE Previti, Cesare · TRA Trattativa Stato-mafia · IMS IMI-SIR e SME · GEL Gelli, Licio · MOR Moro, Aldo · LIM Lima, Salvo · CAS Casati Stampa, delitto e eredità · OLI Olivetti, Adriano.

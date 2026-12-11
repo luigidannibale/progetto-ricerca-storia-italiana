@@ -1,0 +1,21 @@
+{
+ "sigla": "GEL",
+ "titolo": "Gelli, Licio",
+ "alias": ["P2", "Propaganda 2"],
+ "periodo": "1919–2015",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-11",
+ "file": [
+  {"percorso": "casi-di-studio/gelli/licio-gelli.md", "titolo": "Gelli, Licio", "pubblicatoIl": ""}
+ ],
+ "tag": {
+  "persone": ["Gelli, Licio", "Anselmi, Tina", "Berlusconi, Silvio", "Calvi, Roberto", "Bellini, Paolo", "Salvini, Lino"],
+  "organizzazioni": ["Loggia P2", "Grande Oriente d'Italia", "Banco Ambrosiano", "Corte di Cassazione"],
+  "luoghi": ["Pistoia", "Arezzo", "Roma", "Milano", "Bologna", "Ginevra"],
+  "temi": ["massoneria", "politica", "giustizia", "stragi", "servizi segreti", "economia"],
+  "eventi": []
+ },
+ "fili": [
+  {"id": "GEL-BER", "a": "caso:BER", "certezza": "accertato", "motivo": "Iscrizione di Berlusconi alla loggia P2 di Gelli (1978)", "file": "casi-di-studio/gelli/licio-gelli.md"}
+ ]
+}

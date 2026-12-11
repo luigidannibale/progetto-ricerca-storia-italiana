@@ -80,6 +80,24 @@
    ]
   },
   {
+   "sigla": "GEL",
+   "titolo": "Gelli, Licio",
+   "alias": [
+    "P2",
+    "Propaganda 2"
+   ],
+   "periodo": "1919–2015",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-11",
+   "file": [
+    {
+     "percorso": "casi-di-studio/gelli/licio-gelli.md",
+     "titolo": "Gelli, Licio",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "MMD",
    "titolo": "Messina Denaro, Matteo",
    "alias": [],
@@ -273,6 +291,39 @@
     "stragi del 1993"
    ]
   },
+  "GEL": {
+   "persone": [
+    "Gelli, Licio",
+    "Anselmi, Tina",
+    "Berlusconi, Silvio",
+    "Calvi, Roberto",
+    "Bellini, Paolo",
+    "Salvini, Lino"
+   ],
+   "organizzazioni": [
+    "Loggia P2",
+    "Grande Oriente d'Italia",
+    "Banco Ambrosiano",
+    "Corte di Cassazione"
+   ],
+   "luoghi": [
+    "Pistoia",
+    "Arezzo",
+    "Roma",
+    "Milano",
+    "Bologna",
+    "Ginevra"
+   ],
+   "temi": [
+    "massoneria",
+    "politica",
+    "giustizia",
+    "stragi",
+    "servizi segreti",
+    "economia"
+   ],
+   "eventi": []
+  },
   "MMD": {
    "persone": [
     "Messina Denaro, Matteo",
@@ -387,6 +438,15 @@
    "origine": "scheda"
   },
   {
+   "id": "BER-GEL",
+   "a": "caso:GEL",
+   "certezza": "accertato",
+   "motivo": "Iscrizione di Berlusconi alla loggia P2 di Gelli (1978)",
+   "file": "casi-di-studio/berlusconi/berlusconi-silvio.md",
+   "da": "caso:BER",
+   "origine": "scheda"
+  },
+  {
    "id": "BER-CAS",
    "a": "caso:CAS",
    "certezza": "accertato",
@@ -420,6 +480,15 @@
    "motivo": "Sentenza definitiva (Cass. sez. I, n. 28225/2014): Dell'Utri mediò un accordo di protezione tra Cosa Nostra e Berlusconi risalente al 1974; condanna per i fatti fino al 1992",
    "file": "casi-di-studio/persone/dell-utri-marcello.md",
    "da": "caso:DEL",
+   "origine": "scheda"
+  },
+  {
+   "id": "GEL-BER",
+   "a": "caso:BER",
+   "certezza": "accertato",
+   "motivo": "Iscrizione di Berlusconi alla loggia P2 di Gelli (1978)",
+   "file": "casi-di-studio/gelli/licio-gelli.md",
+   "da": "caso:GEL",
    "origine": "scheda"
   },
   {

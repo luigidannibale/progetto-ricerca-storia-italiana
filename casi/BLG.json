@@ -1,5 +1,5 @@
 {
- "sigla": "BRL",
+ "sigla": "BLG",
  "titolo": "Berlinguer, Enrico",
  "alias": [],
  "periodo": "1922–1984",
@@ -72,14 +72,14 @@
  },
  "fili": [
   {
-   "id": "BRL-MOR",
+   "id": "BLG-MOR",
    "a": "caso:MOR",
    "certezza": "accertato",
    "motivo": "Il 16 marzo 1978, giorno in cui il governo Andreotti sostenuto anche dal PCI doveva presentarsi alle Camere, le Brigate Rosse rapirono Aldo Moro, che sosteneva l'apertura al PCI; con la sua morte finì la possibilità del compromesso storico (Il Post 2024, Civiltà Cattolica 1984)",
    "file": "casi-di-studio/persone/berlinguer-enrico.md"
   },
   {
-   "id": "BRL-AND",
+   "id": "BLG-AND",
    "a": "caso:AND",
    "certezza": "accertato",
    "motivo": "Dal 1976 il PCI di Berlinguer garantì l'astensione e poi il voto di fiducia ai governi Andreotti della «non sfiducia» e della solidarietà nazionale, fino al 1979 (Il Post 2013, Il Post 2024, Civiltà Cattolica 1984)",

@@ -1,0 +1,68 @@
+{
+ "sigla": "PAS",
+ "titolo": "Pasolini, Pier Paolo",
+ "alias": [],
+ "periodo": "1922–1975 (indagini fino al 2026)",
+ "pubblicatoIl": "",
+ "verificatoIl": "2026-12-12",
+ "file": [
+  {
+   "percorso": "casi-di-studio/pasolini/pasolini-pier-paolo.md",
+   "titolo": "Pasolini, Pier Paolo",
+   "pubblicatoIl": ""
+  }
+ ],
+ "tag": {
+  "persone": [
+   "Pasolini, Pier Paolo",
+   "Pelosi, Giuseppe",
+   "Fallaci, Oriana",
+   "Colombo, Furio",
+   "Maccioni, Stefano",
+   "Dell'Utri, Marcello",
+   "Cefis, Eugenio",
+   "Mattei, Enrico",
+   "Moravia, Alberto"
+  ],
+  "organizzazioni": [
+   "Partito comunista italiano",
+   "Corriere della Sera",
+   "L'Europeo",
+   "Procura di Roma",
+   "Cassazione",
+   "Commissione parlamentare antimafia",
+   "Eni",
+   "Einaudi",
+   "Garzanti"
+  ],
+  "luoghi": [
+   "Roma",
+   "Ostia (Idroscalo)",
+   "Bologna",
+   "Bascapè"
+  ],
+  "eventi": [
+   "omicidio di Pier Paolo Pasolini",
+   "Cos'è questo golpe? Io so",
+   "furto delle pellicole di Salò",
+   "Petrolio (romanzo incompiuto)",
+   "morte di Enrico Mattei"
+  ],
+  "temi": [
+   "giustizia",
+   "cronaca",
+   "cultura",
+   "eversione",
+   "politica"
+  ]
+ },
+ "fili": [
+  {
+   "id": "PAS-DEL",
+   "a": "caso:DEL",
+   "certezza": "accertato",
+   "motivo": "Nel marzo 2010 Marcello Dell'Utri annunciò il ritrovamento di un dattiloscritto che sarebbe un capitolo mancante di Petrolio; pochi giorni dopo disse di averlo avuto in mano solo per alcuni minuti (Il Giornale 2010, Il Fatto Quotidiano 2011)",
+   "file": "casi-di-studio/pasolini/pasolini-pier-paolo.md"
+  }
+ ]
+}

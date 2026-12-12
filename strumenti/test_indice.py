@@ -193,7 +193,7 @@ class Controlli(unittest.TestCase):
 
     def test_rimandi_del_repository(self):
         r = json.loads((Path(__file__).parent.parent / 'casi/rimandi.json').read_text(encoding='utf-8'))
-        self.assertEqual(sorted(r), sorted('BER AND CRA RIN MMD DEL PRE TRA IMS GEL MOR LIM CAS'.split()))
+        self.assertEqual(sorted(r), sorted('BER AND CRA RIN MMD DEL PRE TRA IMS GEL MOR LIM CAS PAS'.split()))
 
 if __name__ == '__main__':
     unittest.main()

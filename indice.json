@@ -50,6 +50,21 @@
    ]
   },
   {
+   "sigla": "BRL",
+   "titolo": "Berlinguer, Enrico",
+   "alias": [],
+   "periodo": "1922–1984",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-12",
+   "file": [
+    {
+     "percorso": "casi-di-studio/persone/berlinguer-enrico.md",
+     "titolo": "Berlinguer, Enrico",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "CAS",
    "titolo": "Casati Stampa, delitto e eredità",
    "alias": [],
@@ -195,6 +210,64 @@
     "P2"
    ],
    "eventi": []
+  },
+  "BRL": {
+   "persone": [
+    "Berlinguer, Enrico",
+    "Togliatti, Palmiro",
+    "Longo, Luigi",
+    "Moro, Aldo",
+    "Andreotti, Giulio",
+    "Breznev, Leonid",
+    "Gorbačëv, Michail",
+    "Almirante, Giorgio",
+    "Pertini, Sandro",
+    "Marchais, Georges",
+    "Carrillo, Santiago",
+    "Kruscev, Nikita",
+    "Dubcek, Alexander",
+    "Jaruzelski, Wojciech",
+    "Scalfari, Eugenio"
+   ],
+   "organizzazioni": [
+    "Partito Comunista Italiano",
+    "Federazione giovanile comunista italiana",
+    "Federazione mondiale della gioventù democratica",
+    "PCUS",
+    "Democrazia Cristiana",
+    "Movimento Sociale Italiano",
+    "Brigate Rosse",
+    "Solidarnosc"
+   ],
+   "luoghi": [
+    "Sassari",
+    "Salerno",
+    "Mosca",
+    "Praga",
+    "Padova",
+    "Roma",
+    "Milano",
+    "Torino",
+    "Budapest"
+   ],
+   "temi": [
+    "politica",
+    "comunismo",
+    "eurocomunismo",
+    "compromesso storico",
+    "questione morale",
+    "Unione Sovietica",
+    "guerra fredda"
+   ],
+   "eventi": [
+    "XX congresso del PCUS",
+    "Primavera di Praga",
+    "golpe in Cile 1973",
+    "solidarietà nazionale",
+    "rapimento Moro",
+    "invasione sovietica dell'Afghanistan",
+    "elezioni europee 1984"
+   ]
   },
   "CAS": {
    "persone": [

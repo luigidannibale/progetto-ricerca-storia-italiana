@@ -126,6 +126,23 @@
    ]
   },
   {
+   "sigla": "OLI",
+   "titolo": "Olivetti, Adriano",
+   "alias": [],
+   "periodo": "1901–1960",
+   "foto": "casi-di-studio/olivetti/foto.jpg",
+   "fotoCredito": "Ritratto con firma autografa, 1925, autore ignoto — Archivi d'impresa (SAN), pubblico dominio, via Wikimedia Commons",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-25",
+   "file": [
+    {
+     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md",
+     "titolo": "Olivetti, Adriano",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "PRE",
    "titolo": "Previti, Cesare",
    "alias": [],
@@ -319,6 +336,53 @@
     "stragi del 1993",
     "sequestro Di Matteo",
     "arresto del 2023"
+   ]
+  },
+  "OLI": {
+   "persone": [
+    "Olivetti, Adriano",
+    "Olivetti, Camillo",
+    "Tchou, Mario",
+    "Perotto, Pier Giorgio",
+    "Olivetti, Roberto",
+    "Turati, Filippo",
+    "Fermi, Enrico",
+    "Valletta, Vittorio",
+    "Capellaro, Natale",
+    "Nivola, Costantino"
+   ],
+   "organizzazioni": [
+    "Olivetti",
+    "Movimento Comunità",
+    "Underwood",
+    "General Electric",
+    "Fiat",
+    "Mediobanca",
+    "Università di Pisa",
+    "CIA",
+    "OSS"
+   ],
+   "luoghi": [
+    "Ivrea",
+    "Pozzuoli",
+    "Pisa",
+    "Borgolombardo",
+    "New York",
+    "Aigle",
+    "Santhià"
+   ],
+   "eventi": [
+    "acquisizione Underwood",
+    "Elea 9003",
+    "cessione della Divisione elettronica",
+    "Programma 101"
+   ],
+   "temi": [
+    "economia",
+    "industria",
+    "informatica",
+    "politica",
+    "servizi segreti"
    ]
   },
   "PRE": {

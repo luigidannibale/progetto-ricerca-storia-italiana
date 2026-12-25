@@ -1,5 +1,5 @@
 """Anteprima: sito di prova in una cartella temporanea, a 390 e 1280 px."""
-import json, shutil, sys, tempfile, threading, functools
+import json, os, shutil, sys, tempfile, threading, functools
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -27,7 +27,7 @@ def verifica(nome, ok):
     print('ok ' if ok else 'NO ', nome)
     if not ok: falliti.append(nome)
 with sync_playwright() as p:
-    b = p.chromium.launch(executable_path='/usr/bin/google-chrome')
+    b = p.chromium.launch(executable_path=next(filter(os.path.exists, ['/usr/bin/google-chrome']), None))
     def pagina(w=1280):
         g = b.new_page(viewport={'width': w, 'height': 800}); g.on('pageerror', lambda e: errori.append(str(e)))
         g.route('https://**', lambda r: r.abort()); return g

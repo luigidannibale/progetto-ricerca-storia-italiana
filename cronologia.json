@@ -2053,6 +2053,14 @@
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
    {
+    "anno": 1960,
+    "circa": false,
+    "data": "1960-02",
+    "testo": "Diventa responsabile dell'organizzazione del PCI, al posto di Giorgio Amendola",
+    "stato": "✅",
+    "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
+   },
+   {
     "anno": 1964,
     "circa": false,
     "data": "1964-08-21",
@@ -2063,8 +2071,16 @@
    {
     "anno": 1968,
     "circa": false,
+    "data": "1968",
+    "testo": "È eletto deputato per la prima volta",
+    "stato": "✅",
+    "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
+   },
+   {
+    "anno": 1968,
+    "circa": false,
     "data": "1968-05",
-    "testo": "Luigi Longo si reca a Praga, in segno di solidarietà con la politica di Alexander Dubcek",
+    "testo": "Luigi Longo si reca a Praga ed esprime la solidarietà del PCI alla nuova direzione cecoslovacca",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2143,6 +2159,14 @@
    {
     "anno": 1976,
     "circa": false,
+    "data": "1976-06-15",
+    "testo": "Intervistato da Giampaolo Pansa per il Corriere della Sera, dichiara di sentirsi più sicuro restando nel Patto atlantico",
+    "stato": "✅",
+    "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
+   },
+   {
+    "anno": 1976,
+    "circa": false,
     "data": "1976-06-20",
     "testo": "Elezioni politiche: il PCI ottiene il 34,37% dei voti e 228 seggi, il risultato più alto della sua storia",
     "stato": "✅",
@@ -2168,7 +2192,7 @@
     "anno": 1978,
     "circa": false,
     "data": "1978-03-16",
-    "testo": "Le Brigate Rosse rapiscono [[MOR]], il giorno in cui il governo Andreotti sostenuto dal PCI doveva presentarsi alle Camere; sarà ucciso il 9 maggio",
+    "testo": "Le Brigate Rosse rapiscono [[MOR]], il giorno in cui il governo Andreotti sostenuto dal PCI doveva presentarsi alle Camere; il corpo è ritrovato il 9 maggio",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2176,7 +2200,7 @@
     "anno": 1979,
     "circa": false,
     "data": "1979-06-03",
-    "testo": "Elezioni politiche: il PCI scende al 30,38% dei voti e a 201 seggi, contro il 34,37% e i 228 seggi del 1976",
+    "testo": "Elezioni politiche: il PCI scende al 30,38% dei voti e a 201 seggi, contro il 34,37% e i 228 seggi del 1976, e perde circa un milione e mezzo di voti",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2200,7 +2224,7 @@
     "anno": 1980,
     "circa": false,
     "data": "1980-08-31",
-    "testo": "Accordo di Danzica: nasce il sindacato libero Solidarnosc",
+    "testo": "Accordo di Danzica tra il governo polacco e gli scioperanti: per la prima volta nel blocco sovietico sono ammessi sindacati liberi, e nasce Solidarnosc",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2239,8 +2263,8 @@
    {
     "anno": 1981,
     "circa": false,
-    "data": "1981-12 / 1982-01",
-    "testo": "Dichiara esaurita la «spinta propulsiva» della Rivoluzione d'ottobre; le fonti collocano la dichiarazione a metà dicembre 1981 o nel gennaio 1982",
+    "data": "1981-12",
+    "testo": "Dopo il colpo di mano in Polonia dichiara esaurita la «spinta propulsiva» della Rivoluzione d'ottobre",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2248,7 +2272,7 @@
     "anno": 1984,
     "circa": false,
     "data": "1984-02-14",
-    "testo": "Partecipa a Mosca ai funerali di Jurij Andropov",
+    "testo": "Partecipa a Mosca ai funerali di Jurij Andropov, alla guida di una delegazione del PCI con Paolo Bufalini e Massimo D'Alema",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    },
@@ -2288,7 +2312,7 @@
     "anno": 1984,
     "circa": false,
     "data": "1984-06-17",
-    "testo": "Elezioni europee: il PCI è il primo partito con il 33,32% dei voti, davanti alla DC con il 33,02%; accade per la prima e unica volta nella sua storia",
+    "testo": "Elezioni europee: il PCI è il primo partito con il 33,32% dei voti, davanti alla DC con il 33,02% (dati del territorio nazionale, senza il voto dall'estero); accade per la prima e unica volta nella sua storia",
     "stato": "✅",
     "percorso": "casi-di-studio/persone/berlinguer-enrico.md"
    }

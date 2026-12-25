@@ -3774,7 +3774,7 @@
     "anno": 1901,
     "circa": false,
     "data": "1901-04-11",
-    "testo": "Nasce a Ivrea da Camillo Olivetti, di famiglia ebraica, e Luisa Revel, valdese",
+    "testo": "Nasce a Ivrea da Camillo Olivetti, di origine ebraica, e Luisa Revel, valdese",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -3894,6 +3894,14 @@
     "anno": 1937,
     "circa": false,
     "data": "1937",
+    "testo": "Fonda la rivista \"Tecnica e organizzazione\"",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1937,
+    "circa": false,
+    "data": "1937",
     "testo": "Il piano regolatore della Valle d'Aosta, da lui promosso, non ottiene il favore di Mussolini",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
@@ -3958,7 +3966,23 @@
     "anno": 1945,
     "circa": false,
     "data": "1945",
+    "testo": "In primavera è stampato in Svizzera il suo libro \"L'ordine politico delle Comunità\"",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1945,
+    "circa": false,
+    "data": "1945",
     "testo": "Finita la guerra torna alla guida della società",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1946,
+    "circa": false,
+    "data": "1946",
+    "testo": "Le Nuove Edizioni Ivrea, da lui fondate, diventano le Edizioni di Comunità",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -3987,6 +4011,30 @@
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
    {
+    "anno": 1949,
+    "circa": false,
+    "data": "1949",
+    "testo": "Diventa direttore della rivista \"Urbanistica\"",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1950,
+    "circa": false,
+    "data": "1950",
+    "testo": "Diventa presidente dell'Istituto Nazionale di Urbanistica (INU)",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1950,
+    "circa": false,
+    "data": "1950",
+    "testo": "L'Istituto Nazionale per le Applicazioni del Calcolo propone all'Olivetti di realizzare un calcolatore elettronico",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
     "anno": 1950,
     "circa": false,
     "data": "1950",
@@ -3999,6 +4047,14 @@
     "circa": false,
     "data": "1952",
     "testo": "L'Olivetti apre un laboratorio di ricerca elettronica a New Canaan, negli Stati Uniti",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1952,
+    "circa": false,
+    "data": "1952",
+    "testo": "Il Museum of Modern Art di New York dedica all'azienda la mostra \"Olivetti: Design in Industry\"",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4110,7 +4166,7 @@
     "anno": 1958,
     "circa": false,
     "data": "1958",
-    "testo": "Alle elezioni Comunità ottiene alla Camera lo 0,59% dei voti e un seggio, che va a Olivetti",
+    "testo": "Alle elezioni Comunità ottiene alla Camera circa lo 0,6% dei voti e un seggio, che va a Olivetti",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4158,7 +4214,7 @@
     "anno": 1960,
     "circa": false,
     "data": "1960-02-27",
-    "testo": "Muore in seguito a un malore sul treno da Milano a Losanna, nei pressi di Aigle",
+    "testo": "Muore in seguito a un malore sul treno da Milano a Losanna, ad Aigle, in Svizzera",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4166,7 +4222,7 @@
     "anno": 1960,
     "circa": false,
     "data": "1960",
-    "testo": "La Olivetti Corporation of America è unita alla Underwood, il cui risanamento si rivela molto oneroso",
+    "testo": "La Olivetti Corporation of America è unita alla Underwood, il cui risanamento si rivela più oneroso del previsto",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4215,6 +4271,14 @@
     "circa": false,
     "data": "1968",
     "testo": "La Olivetti cede il restante 25% ed esce dalla Olivetti-General Electric",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 2018,
+    "circa": false,
+    "data": "2018-07-01",
+    "testo": "Ivrea, \"città industriale del XX secolo\", è iscritta nella Lista del patrimonio mondiale UNESCO",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    }

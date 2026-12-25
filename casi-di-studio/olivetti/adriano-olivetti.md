@@ -3,12 +3,12 @@
 **Ultima verifica:** 2026-12-25
 
 ## Profilo
-- Imprenditore di Ivrea, nato nel 1901 e morto nel 1960, guidò la Olivetti, l'azienda di macchine per scrivere fondata dal padre Camillo. [1] [2] [3]
+- Imprenditore di Ivrea, nato nel 1901 e morto nel 1960, guidò la Olivetti, l'azienda di macchine per scrivere fondata dal padre Camillo. [1] [2] [3] [8]
 - Estese la produzione alle calcolatrici e avviò l'ingresso dell'azienda nell'elettronica. [1] [4] [5] [6]
 - Fondò il Movimento Comunità, fu sindaco di Ivrea e deputato. [1] [7] [8]
 - Alla fine degli anni '50 oltre metà della produzione era venduta all'estero. [2] [9]
 - L'azienda offriva ai dipendenti mense, ambulatori, asili e biblioteche. [7] [10] [11]
-- Il regolamento introdotto nel 1941 garantiva alle dipendenti nove mesi e mezzo di congedo di maternità all'80% della retribuzione. [11] [12]
+- Il regolamento introdotto nel 1941, poi più volte riadattato, garantiva alle dipendenti nove mesi e mezzo di congedo di maternità all'80% della retribuzione. [11] [12]
 
 ## Cronologia
 | Data | Evento | Stato | Fonti |
@@ -16,7 +16,7 @@
 | 1901-04-11 | Nasce a Ivrea da Camillo Olivetti, di origine ebraica, e Luisa Revel, valdese | ✅ | [1] [13] |
 | 1908-10-29 | Camillo Olivetti fonda a Ivrea la fabbrica di macchine per scrivere | ✅ | [3] [14] |
 | 1911 | La prima macchina, la M1, è presentata all'Esposizione di Torino | ✅ | [3] [15] [2] |
-| 1914 | A tredici anni lavora per un periodo in fabbrica | ✅ | [16] [17] |
+| 1914 | Secondo il suo racconto, a tredici anni è mandato dal padre a lavorare in fabbrica | ✅ | [16] [17] |
 | 1920 | Esce la M20 | ✅ | [3] [15] [2] [4] |
 | 1924 | Si laurea in chimica industriale al Politecnico di Torino ed entra in azienda come operaio | ✅ | [1] [18] |
 | 1924 | La Olivetti produce circa 4.000 macchine l'anno con 400 dipendenti | ✅ | [15] [19] [16] |
@@ -28,7 +28,7 @@
 | 1933 | Si iscrive al Partito nazionale fascista; le fonti la descrivono come una scelta di opportunità | ✅ | [13] [24] |
 | 1933 | La Olivetti raggiunge circa metà del mercato italiano delle macchine per scrivere | ✅ | [16] [18] |
 | 1934 | Gli architetti Luigi Figini e Gino Pollini cominciano ad ampliare le officine di Ivrea | ✅ | [25] [26] |
-| 1937 | Fonda la rivista "Tecnica e organizzazione" | ✅ | [1] [7] |
+| 1937 | Fonda la rivista "Tecnica e organizzazione" | ✅ | [1] [7] [34] |
 | 1937 | Il piano regolatore della Valle d'Aosta, da lui promosso, non ottiene il favore di Mussolini | ✅ | [13] [16] [24] |
 | anni '30 | La Olivetti avvia la produzione della telescrivente T1 | ✅ | [2] [27] [16] |
 | 1938 | Diventa presidente al posto di Camillo, che con le leggi razziali lascia la carica | ✅ | [3] [14] |
@@ -39,13 +39,14 @@
 | 1944-02 | Ripara in Svizzera, da dove rientra nel maggio 1945 | ✅ | [1] [13] [16] |
 | 1945 | In primavera è stampato in Svizzera il suo libro "L'ordine politico delle Comunità" | ✅ | [4] [16] |
 | 1945 | Finita la guerra torna alla guida della società | ✅ | [16] [4] [2] |
-| 1946 | Le Nuove Edizioni Ivrea, da lui fondate, diventano le Edizioni di Comunità | ✅ | [1] [7] |
-| 1947 | Fonda il Movimento Comunità | ✅ | [1] [7] |
+| 1946 | Le Nuove Edizioni Ivrea, da lui fondate, diventano le Edizioni di Comunità | ✅ | [1] [7] [34] |
+| 1947 | Fonda il Movimento Comunità | ✅ | [1] [7] [13] |
+| 1948 | Nello stabilimento di Ivrea è costituito il Consiglio di gestione, organo paritetico con poteri consultivi | ✅ | [1] [13] [54] |
 | 1948 | Escono la macchina per scrivere Lexikon 80 e la calcolatrice Divisumma 14, progettata da Natale Capellaro; la Divisumma 14 è descritta come la prima calcolatrice meccanica stampante al mondo capace delle quattro operazioni | ✅ | [4] [2] [29] [16] [30] |
 | 1949 | Enrico Fermi, in visita all'Olivetti, richiama la sua attenzione sull'elettronica | ✅ | [5] [6] |
 | 1949 | Diventa direttore della rivista "Urbanistica" | ✅ | [4] [34] |
 | 1950 | Diventa presidente dell'Istituto Nazionale di Urbanistica (INU) | ✅ | [4] [7] |
-| 1950 | L'Istituto Nazionale per le Applicazioni del Calcolo propone all'Olivetti di realizzare un calcolatore elettronico | ✅ | [5] [6] |
+| 1950 | L'Olivetti e l'Istituto Nazionale per le Applicazioni del Calcolo avviano contatti per realizzare un calcolatore elettronico | ✅ | [5] [6] [55] |
 | 1950 | Esce la portatile Lettera 22, disegnata da Marcello Nizzoli | ✅ | [4] [31] [15] |
 | 1952 | L'Olivetti apre un laboratorio di ricerca elettronica a New Canaan, negli Stati Uniti | ✅ | [32] [5] |
 | 1952 | Il Museum of Modern Art di New York dedica all'azienda la mostra "Olivetti: Design in Industry" | ✅ | [9] [34] |
@@ -53,11 +54,12 @@
 | 1954 | Mario Tchou, nato a Roma nel 1924 da un diplomatico cinese e docente di ingegneria elettronica alla Columbia University, incontra Adriano Olivetti, che lo chiama in Italia | ✅ | [32] [35] |
 | 1955 | Riceve il Compasso d'Oro per i meriti nell'estetica industriale | ✅ | [2] [18] |
 | 1955 | Si inaugura lo stabilimento di Pozzuoli, progettato da Luigi Cosenza | ✅ | [4] [2] [36] |
-| 1955 | L'Olivetti firma una convenzione con l'Università di Pisa per il progetto di un calcolatore scientifico, avviato nel 1954 su suggerimento di Fermi | ✅ | [5] [35] [6] |
+| 1955 | L'Olivetti firma una convenzione con l'Università di Pisa per il progetto di un calcolatore scientifico, avviato nel 1954 su suggerimento di Fermi | ✅ | [4] [5] [35] [6] |
 | 1955-11 | A Barbaricina, presso Pisa, nasce il Laboratorio di Ricerche Elettroniche Olivetti, diretto da Tchou | ✅ | [4] [5] |
 | 1956 | L'orario scende da 48 a 45 ore settimanali a parità di salario, prima del contratto nazionale | ✅ | [4] [37] [10] |
 | 1956 | Esce la calcolatrice Divisumma 24 | ✅ | [4] [2] |
-| 1956 | È eletto sindaco di Ivrea | ✅ | [1] [7] |
+| 1956 | È eletto sindaco di Ivrea | ✅ | [1] [7] [17] |
+| 1957 | La settimana lavorativa passa da sei a cinque giorni | ✅ | [4] [16] |
 | 1957 | Il laboratorio realizza un primo prototipo a valvole, la "Macchina zero" (Elea 9001) | ✅ | [32] [5] |
 | 1957 | Olivetti e Telettra costituiscono la Società Generale Semiconduttori (SGS), all'origine di STMicroelectronics | ✅ | [32] [5] [38] |
 | 1957-10-24 | Chiede e ottiene un colloquio con un funzionario della CIA, al quale espone le sue opinioni sulla politica italiana | ✅ | [39] |
@@ -65,15 +67,16 @@
 | 1958 | Alle elezioni Comunità ottiene alla Camera circa lo 0,6% dei voti e un seggio, che va a Olivetti | ✅ | [7] [9] [13] [16] |
 | 1958-04-01 | Un ufficio della CIA propone di sostenere il suo movimento prima delle elezioni; il documento non riporta l'esito | ✅ | [42] |
 | 1958 | Lascia la carica di amministratore delegato, in un momento di contrasti nel consiglio e in famiglia | ✅ | [1] [37] [16] |
-| 1959 | Si dimette da deputato; gli subentra Franco Ferrarotti | ✅ | [1] [7] |
+| 1959 | Si dimette da deputato; gli subentra Franco Ferrarotti | ✅ | [1] [7] [13] |
 | 1959-10 | La Olivetti acquista circa un terzo della statunitense Underwood per 8,7 milioni di dollari | ✅ | [43] [9] [44] |
-| 1959-11-08 | È presentato al presidente Giovanni Gronchi l'Elea 9003, primo calcolatore elettronico progettato e costruito in Italia e tra i primi al mondo interamente a transistor | ✅ | [5] [6] [40] |
-| 1960-02-27 | Muore in seguito a un malore sul treno da Milano a Losanna, ad Aigle, in Svizzera | ✅ | [1] [45] |
+| 1959-11-08 | È presentato al presidente Giovanni Gronchi l'Elea 9003, primo calcolatore elettronico progettato e costruito in Italia e tra i primi al mondo interamente a transistor | ✅ | [4] [5] [6] [47] |
+| 1960-02-27 | Muore in seguito a un malore sul treno da Milano a Losanna, ad Aigle, in Svizzera | ✅ | [1] [16] [45] |
 | 1960 | La Olivetti Corporation of America è unita alla Underwood, il cui risanamento si rivela più oneroso del previsto | ✅ | [9] [43] |
 | 1961-11-09 | Mario Tchou muore a 37 anni, con il suo autista, in un incidente stradale presso Santhià | ✅ | [35] [47] |
-| 1964 | Nella crisi finanziaria dell'azienda entra nel capitale un gruppo di intervento formato da Fiat, Pirelli, IMI, Mediobanca e La Centrale | ✅ | [4] [5] |
+| 1962 | È costituita a Ivrea la Fondazione Adriano Olivetti | ✅ | [37] [56] |
+| 1964 | Nella crisi finanziaria dell'azienda entra nel capitale un gruppo di intervento formato da Fiat, Pirelli, IMI, Mediobanca e La Centrale; Bruno Visentini diventa presidente e Aurelio Peccei amministratore delegato | ✅ | [2] [4] [5] |
 | 1964-04-30 | Il presidente della Fiat Vittorio Valletta definisce l'ingresso nell'elettronica "un neo da estirpare" | ✅ | [4] [48] [6] |
-| 1964 | Il 75% della Divisione elettronica è ceduto alla General Electric; nasce la Olivetti-General Electric | ✅ | [32] [4] [5] |
+| 1964 | Il 75% della Divisione elettronica è ceduto alla General Electric; ne deriva la società Olivetti-General Electric | ✅ | [32] [4] [5] |
 | 1965-10 | A New York è presentata la Programma 101, calcolatrice elettronica programmabile da tavolo, realizzata dal gruppo di Pier Giorgio Perotto | ✅ | [49] [50] |
 | 1968 | La Olivetti cede il restante 25% ed esce dalla Olivetti-General Electric | ✅ | [32] [4] [5] |
 | 2018-07-01 | Ivrea, "città industriale del XX secolo", è iscritta nella Lista del patrimonio mondiale UNESCO | ✅ | [26] [46] |
@@ -112,7 +115,7 @@
 25. Associazione Archivio Storico Olivetti, "Le officine Olivetti a Ivrea: 1896-1958" — https://storiaolivetti.it/articolo/44-le-officine-olivetti-a-ivrea-1896-1958/
 26. Ministero della Cultura, Atlante architettura contemporanea, "Officine Olivetti ICO" — https://atlantearchitetturacontemporanea.cultura.gov.it/itinerari/un-paese-industrioso/officine-olivetti-ico-di-ivrea/ (istituzionale)
 27. Risveglio Popolare, F. Dassano, "Una rara T1 Olivetti del 1938…", 2023-04-06 — https://www.risvegliopopolare.it/una-rara-t1-olivetti-del-1938-donata-da-enzo-actis-dana-al-laboratorio-museo-tecnologicmente-di-ivrea/
-28. Avvenire, V. Grienti, "Adriano Olivetti agente segreto contro Mussolini", 2024-10-16 — https://www.avvenire.it/agora/cultura/adriano-olivetti-agente-segreto-contro-mussolini_81854
+28. Avvenire, V. Grienti, "Adriano Olivetti agente segreto contro Mussolini", 2024-10-17 — https://www.avvenire.it/agora/cultura/adriano-olivetti-agente-segreto-contro-mussolini_81854
 29. Associazione Archivio Storico Olivetti, "Natale Capellaro" — https://www.storiaolivetti.it/articolo/38-natale-capellaro-la-genialita-di-un-autodidatta/
 30. Regione Lombardia, Lombardia Beni Culturali, scheda SIRBeC ST140-00007, "Olivetti Divisumma 14" (Museo Nazionale della Scienza e della Tecnologia) — https://www.lombardiabeniculturali.it/scienza-tecnologia/schede/ST140-00007/ (istituzionale)
 31. Ministero delle Imprese e del Made in Italy, comunicato sui francobolli Lettera 22 e Adriano Olivetti, 2020 — https://www.mimit.gov.it/it/comunicati-emissioni-francobolli/comunicato-stampa-emissione-di-francobolli-dedicati-alla-macchina-per-scrivere-portatile-olivetti-lettera-22-nel-70-anniversario-di-produzione-e-ad-adriano-olivetti-nel-60-anniversario-della-scomparsa (istituzionale)
@@ -138,3 +141,6 @@
 51. Treccani, M. Pacifico, "Perotto, Pier Giorgio", Dizionario Biografico degli Italiani, 2015 — https://www.treccani.it/enciclopedia/pier-giorgio-perotto_(Dizionario-Biografico)/
 52. Università di Pisa, Museo degli Strumenti per il Calcolo, "The Programma 101" — https://audioguide.sma.unipi.it/en/tour/msc/programma-101
 53. Home Computer Museum, "Olivetti Programma 101" — https://www.homecomputermuseum.nl/en/collectie/olivetti/olivetti-programma-101/
+54. Futura Editrice, Quaderni di Rassegna Sindacale, M. P. Del Rossi, "L'esperienza dei Consigli di gestione all'Olivetti", 2014 — https://futura-editrice.it/wp-content/uploads/2020/05/QRS-1-2014-Del-Rossi-Montali.pdf
+55. Università Bocconi, R. Mauro, "Il modello Olivetti: tecnologia e cultura come assi dello sviluppo aziendale (1946-1960)", tesi di dottorato — https://iris.unibocconi.it/bitstream/11565/4053889/1/1125970.pdf
+56. Fondazione Adriano Olivetti, "Massimo Fichera. La Fondazione Adriano Olivetti dal 1962 al 1975", a cura di V. Roghi — https://www.fondazioneadrianolivetti.it/wp-content/uploads/2021/02/Collana-Intangibili_Massimo-Fichera.pdf

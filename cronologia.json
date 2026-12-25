@@ -3798,7 +3798,7 @@
     "anno": 1914,
     "circa": false,
     "data": "1914",
-    "testo": "A tredici anni lavora per un periodo in fabbrica",
+    "testo": "Secondo il suo racconto, a tredici anni è mandato dal padre a lavorare in fabbrica",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -3998,6 +3998,14 @@
     "anno": 1948,
     "circa": false,
     "data": "1948",
+    "testo": "Nello stabilimento di Ivrea è costituito il Consiglio di gestione, organo paritetico con poteri consultivi",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1948,
+    "circa": false,
+    "data": "1948",
     "testo": "Escono la macchina per scrivere Lexikon 80 e la calcolatrice Divisumma 14, progettata da Natale Capellaro; la Divisumma 14 è descritta come la prima calcolatrice meccanica stampante al mondo capace delle quattro operazioni",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
@@ -4030,7 +4038,7 @@
     "anno": 1950,
     "circa": false,
     "data": "1950",
-    "testo": "L'Istituto Nazionale per le Applicazioni del Calcolo propone all'Olivetti di realizzare un calcolatore elettronico",
+    "testo": "L'Olivetti e l'Istituto Nazionale per le Applicazioni del Calcolo avviano contatti per realizzare un calcolatore elettronico",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4127,6 +4135,14 @@
     "circa": false,
     "data": "1956",
     "testo": "È eletto sindaco di Ivrea",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
+    "anno": 1957,
+    "circa": false,
+    "data": "1957",
+    "testo": "La settimana lavorativa passa da sei a cinque giorni",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4235,10 +4251,18 @@
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
    {
+    "anno": 1962,
+    "circa": false,
+    "data": "1962",
+    "testo": "È costituita a Ivrea la Fondazione Adriano Olivetti",
+    "stato": "✅",
+    "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
+   },
+   {
     "anno": 1964,
     "circa": false,
     "data": "1964",
-    "testo": "Nella crisi finanziaria dell'azienda entra nel capitale un gruppo di intervento formato da Fiat, Pirelli, IMI, Mediobanca e La Centrale",
+    "testo": "Nella crisi finanziaria dell'azienda entra nel capitale un gruppo di intervento formato da Fiat, Pirelli, IMI, Mediobanca e La Centrale; Bruno Visentini diventa presidente e Aurelio Peccei amministratore delegato",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },
@@ -4254,7 +4278,7 @@
     "anno": 1964,
     "circa": false,
     "data": "1964",
-    "testo": "Il 75% della Divisione elettronica è ceduto alla General Electric; nasce la Olivetti-General Electric",
+    "testo": "Il 75% della Divisione elettronica è ceduto alla General Electric; ne deriva la società Olivetti-General Electric",
     "stato": "✅",
     "percorso": "casi-di-studio/olivetti/adriano-olivetti.md"
    },

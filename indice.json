@@ -80,6 +80,21 @@
    ]
   },
   {
+   "sigla": "MAT",
+   "titolo": "Mattei, Enrico",
+   "alias": [],
+   "periodo": "1906–1962",
+   "pubblicatoIl": "",
+   "verificatoIl": "2026-12-25",
+   "file": [
+    {
+     "percorso": "casi-di-studio/mattei/mattei-enrico.md",
+     "titolo": "Mattei, Enrico",
+     "pubblicatoIl": ""
+    }
+   ]
+  },
+  {
    "sigla": "MMD",
    "titolo": "Messina Denaro, Matteo",
    "alias": [],
@@ -271,6 +286,48 @@
    "eventi": [
     "trattativa Stato-mafia",
     "stragi del 1993"
+   ]
+  },
+  "MAT": {
+   "persone": [
+    "Mattei, Enrico",
+    "Bertuzzi, Irnerio",
+    "McHale, William",
+    "Calia, Vincenzo",
+    "De Mauro, Mauro",
+    "Riina, Salvatore",
+    "Buscetta, Tommaso",
+    "Iannì, Gaetano"
+   ],
+   "organizzazioni": [
+    "ENI",
+    "AGIP",
+    "Democrazia Cristiana",
+    "Cosa Nostra",
+    "Cassazione"
+   ],
+   "luoghi": [
+    "Acqualagna",
+    "Milano",
+    "Bascapè",
+    "Pavia",
+    "Catania",
+    "Palermo",
+    "Iran",
+    "Egitto",
+    "URSS"
+   ],
+   "temi": [
+    "energia",
+    "economia",
+    "politica",
+    "politica estera",
+    "giustizia",
+    "mafia"
+   ],
+   "eventi": [
+    "caduta dell'aereo di Bascapè",
+    "delitto De Mauro"
    ]
   },
   "MMD": {

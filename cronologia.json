@@ -4013,10 +4013,10 @@
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
    {
-    "anno": 1967,
+    "anno": 1960,
     "circa": false,
-    "data": "1967-11-01",
-    "testo": "L'Interpol di Washington lo segnala per traffico di stupefacenti; la questura di Milano risponde di non avere elementi a conferma",
+    "data": "1960",
+    "testo": "Diventa vicepresidente della Banca Privata Finanziaria; ne sarà presidente dal settembre 1973",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4037,9 +4037,17 @@
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
    {
-    "anno": 1960,
-    "circa": true,
-    "data": "anni '60",
+    "anno": 1967,
+    "circa": false,
+    "data": "1967-11-01",
+    "testo": "L'Interpol di Washington lo segnala per traffico di «sedativi, stimolanti e allucinogeni»; la questura di Milano risponde di non avere elementi a conferma",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1968,
+    "circa": false,
+    "data": "1968",
     "testo": "Rileva dallo IOR il controllo della Società Generale Immobiliare, che aveva costruito il complesso Watergate a Washington",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
@@ -4064,7 +4072,7 @@
     "anno": 1971,
     "circa": false,
     "data": "1971",
-    "testo": "L'offerta fallisce; il governatore della Banca d'Italia Guido Carli, forte di un pacchetto di azioni della società, contribuisce a farla fallire",
+    "testo": "L'offerta fallisce; il governatore della Banca d'Italia Guido Carli contribuisce a farla fallire",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4111,7 +4119,7 @@
    {
     "anno": 1974,
     "circa": false,
-    "data": "1974-01",
+    "data": "1974",
     "testo": "L'ambasciatore degli Stati Uniti John Volpe gli consegna il riconoscimento di uomo dell'anno 1973",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
@@ -4120,7 +4128,7 @@
     "anno": 1974,
     "circa": false,
     "data": "1974-05",
-    "testo": "La Franklin, in forte perdita sui cambi, non distribuisce il dividendo e subisce un massiccio ritiro di depositi",
+    "testo": "La Franklin, in forte perdita sui cambi, non distribuisce il dividendo e perde depositi",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4151,6 +4159,14 @@
    {
     "anno": 1974,
     "circa": false,
+    "data": "1974-09",
+    "testo": "Sfuma la cessione della Banca Privata Italiana al Banco di Roma per una lira: Sindona si oppone nella riunione dell'11 settembre e il giorno dopo arriva il parere negativo dell'IRI",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1974,
+    "circa": false,
     "data": "1974-09-27",
     "testo": "Un decreto del ministro del Tesoro mette la Banca Privata Italiana in liquidazione coatta; commissario liquidatore è l'avvocato Giorgio Ambrosoli",
     "stato": "✅",
@@ -4168,7 +4184,7 @@
     "anno": 1974,
     "circa": false,
     "data": "1974-10-04",
-    "testo": "Primo mandato di cattura per false comunicazioni sociali; il 24 ottobre segue quello per bancarotta fraudolenta",
+    "testo": "Primo mandato di cattura per false comunicazioni sociali; il 24 ottobre segue l'ordine di cattura per bancarotta fraudolenta",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4193,6 +4209,14 @@
     "circa": false,
     "data": "1974",
     "testo": "Latitante per la giustizia italiana, vive a New York, all'Hotel Pierre",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1975,
+    "circa": false,
+    "data": "1975",
+    "testo": "Ambrosoli comincia a ricevere intimidazioni e minacce di morte",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4224,7 +4248,7 @@
     "anno": 1978,
     "circa": false,
     "data": "1978",
-    "testo": "Suoi emissari promuovono piani di salvataggio, di cui si interessa anche Andreotti; la Banca d'Italia dà parere negativo e Ambrosoli si oppone",
+    "testo": "Suoi emissari promuovono piani di salvataggio, di cui si interessa anche Andreotti; la Banca d'Italia e Ambrosoli si oppongono",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4232,15 +4256,15 @@
     "anno": 1978,
     "circa": false,
     "data": "1978-11-17",
-    "testo": "È incendiato il portone di casa di Enrico Cuccia, amministratore delegato di Mediobanca, da lui avversato",
+    "testo": "Nella notte è incendiato il portone di casa di Enrico Cuccia, amministratore delegato di Mediobanca, da lui avversato",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
    {
     "anno": 1978,
     "circa": false,
-    "data": "1978–1979",
-    "testo": "Ambrosoli riceve telefonate anonime di minaccia, tra dicembre e il 12 gennaio, attribuite a Giacomo Vitale",
+    "data": "1978-12-28",
+    "testo": "Ambrosoli riceve la prima di una serie di telefonate anonime di minaccia, che prosegue fino al 12 gennaio 1979; il telefonista sarà identificato in Giacomo Vitale",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4256,7 +4280,7 @@
     "anno": 1979,
     "circa": false,
     "data": "1979-04",
-    "testo": "A New York incontra Cuccia e gli preannuncia di voler far scomparire Ambrosoli",
+    "testo": "Incontra Cuccia a New York il 10 e l'11 aprile; secondo il resoconto di Cuccia, ritenuto attendibile dalla Corte d'assise, gli dice di volersi assumere la responsabilità di fare «scomparire» Ambrosoli; al processo Sindona lo negò",
     "stato": "✅ ⚖️",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4280,7 +4304,7 @@
     "anno": 1979,
     "circa": false,
     "data": "1979-08",
-    "testo": "In Sicilia è nascosto e assistito da uomini legati a Cosa Nostra e alla massoneria, e invia messaggi ricattatori a esponenti politici e finanziari",
+    "testo": "In Sicilia è nascosto e assistito da uomini legati a Cosa Nostra e alla massoneria; ai suoi avvocati e a Cuccia arrivano lettere minatorie. Per una relazione di minoranza della Commissione il finto sequestro era un ricatto alla classe politica",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4288,7 +4312,15 @@
     "anno": 1979,
     "circa": false,
     "data": "1979-09-25",
-    "testo": "Il medico Joseph Miceli Crimi gli provoca una ferita a una gamba per rendere credibile il sequestro",
+    "testo": "Il medico Giuseppe Miceli Crimi gli provoca una ferita a una gamba per rendere credibile il sequestro",
+    "stato": "✅",
+    "percorso": "casi-di-studio/sindona/michele-sindona.md"
+   },
+   {
+    "anno": 1979,
+    "circa": false,
+    "data": "1979-10-05",
+    "testo": "È data alle fiamme la porta dell'abitazione milanese di Cuccia, secondo incendio dopo quello del 1978",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4327,8 +4359,8 @@
    {
     "anno": 1982,
     "circa": false,
-    "data": "1982-03-24",
-    "testo": "La Commissione approva la relazione di maggioranza; sono presentate tre relazioni di minoranza",
+    "data": "1982-03-23",
+    "testo": "La Commissione approva la relazione di maggioranza, comunicata alle Camere il giorno dopo; sono presentate tre relazioni di minoranza",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    },
@@ -4360,7 +4392,7 @@
     "anno": 1986,
     "circa": false,
     "data": "1986-03-22",
-    "testo": "Muore nell'ospedale di Voghera, due giorni dopo aver bevuto in carcere un caffè al cianuro; la magistratura archivia il caso come suicidio",
+    "testo": "Muore nell'ospedale di Voghera, due giorni dopo aver bevuto in carcere un caffè al cianuro; in seguito la magistratura archivia il caso come suicidio",
     "stato": "✅",
     "percorso": "casi-di-studio/sindona/michele-sindona.md"
    }

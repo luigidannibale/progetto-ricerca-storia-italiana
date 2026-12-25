@@ -2276,7 +2276,7 @@
     "anno": 1953,
     "circa": false,
     "data": "1953-02-10",
-    "testo": "È istituito l'Ente Nazionale Idrocarburi (ENI), di cui Mattei diventa presidente",
+    "testo": "La legge n. 136 istituisce l'Ente Nazionale Idrocarburi (ENI); Mattei ne è il primo presidente",
     "stato": "✅",
     "percorso": "casi-di-studio/mattei/mattei-enrico.md"
    },
@@ -2325,6 +2325,14 @@
     "circa": false,
     "data": "1962-10-27",
     "testo": "L'aereo in volo da Catania a Milano cade a Bascapè: muoiono Mattei, il pilota Irnerio Bertuzzi e il giornalista William McHale",
+    "stato": "✅",
+    "percorso": "casi-di-studio/mattei/mattei-enrico.md"
+   },
+   {
+    "anno": 1963,
+    "circa": false,
+    "data": "1963",
+    "testo": "La commissione d'inchiesta del ministero della Difesa conclude per un incidente, senza segni di sabotaggio; secondo Il Giorno non cercò tracce di esplosivo",
     "stato": "✅",
     "percorso": "casi-di-studio/mattei/mattei-enrico.md"
    },

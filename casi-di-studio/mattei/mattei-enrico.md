@@ -4,6 +4,7 @@
 
 ## Profilo
 - Imprenditore e deputato democristiano, guidò l'AGIP nel dopoguerra e poi l'ENI, l'ente pubblico degli idrocarburi. [1] [3]
+- Primo di cinque figli di un sottufficiale dei carabinieri, lavorò da giovane in una conceria di Matelica, dove diventò direttore. [2] [3]
 - Partecipò alla Resistenza ed entrò nel comando militare del Comitato di liberazione nazionale in rappresentanza della Democrazia Cristiana. [2] [3]
 - Alla guida dell'AGIP sviluppò la ricerca di gas e petrolio nella Val Padana, anche a Cortemaggiore. [2] [3]
 - All'estero offrì ai paesi produttori condizioni più favorevoli di quelle delle grandi compagnie petrolifere, che chiamò le «sette sorelle». [2] [3]

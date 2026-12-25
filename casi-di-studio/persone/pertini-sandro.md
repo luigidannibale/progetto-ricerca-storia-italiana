@@ -1,6 +1,6 @@
 # Pertini, Sandro
 
-**Ultima verifica:** 2026-12-11
+**Ultima verifica:** 2026-12-26
 
 ## Profilo
 - Alessandro (Sandro) Pertini nasce a Stella, in provincia di Savona, il 25 settembre 1896. [1] [2]
@@ -21,14 +21,14 @@
 | 1926-12-04 | Ordinanza di confino per 5 anni, alla quale si sottrae | ✅ | [1] [3] |
 | 1926-12 | Espatria con Filippo Turati da Savona in Corsica | ✅ | [14] [15] |
 | 1927-09-14 | Condannato a Savona in contumacia a 10 mesi per l'espatrio | ✅ ⚖️ | [3] [7] [16] |
-| 1929-04-14 | Rientrato clandestinamente in Italia, è arrestato a Pisa | ✅ | [3] [5] [4] |
-| 1929-11-30 | Il Tribunale speciale lo condanna a 10 anni e 9 mesi | ✅ ⚖️ | [3] [5] [4] |
+| 1929-04-14 | Rientrato clandestinamente in Italia, è arrestato a Pisa | ✅ | [3] [4] [5] |
+| 1929-11-30 | Il Tribunale speciale lo condanna a 10 anni e 9 mesi | ✅ ⚖️ | [3] [4] [5] |
 | 1933-02 | Respinge la domanda di grazia presentata dalla madre | ✅ | [3] [17] [18] |
-| 1935 | Terminata la pena, è mandato al confino a Ponza | ✅ | [5] [4] |
-| 1943-08 | Lascia il confino di Ventotene | ✅ | [3] [5] [4] |
+| 1935 | Terminata la pena, è mandato al confino a Ponza | ✅ | [4] [5] |
+| 1943-08 | Lascia il confino di Ventotene | ✅ | [3] [4] [5] |
 | 1943-10 | Arrestato a Roma con Giuseppe Saragat; è poi condannato a morte | ✅ | [6] |
-| 1944-01-24 | Evade da Regina Coeli con Saragat e altri detenuti | ✅ | [6] |
-| 1944-08 | Partecipa all'insurrezione di Firenze | ✅ | [3] [7] [19] |
+| 1944-01-24 | Evade da Regina Coeli con Saragat e altri detenuti | ✅ | [5] [6] |
+| 1944-08 | Partecipa all'insurrezione di Firenze | ✅ | [3] [7] [19] [33] [34] |
 | 1945-04 | È tra i dirigenti dell'insurrezione di Milano | ✅ | [1] [5] [19] |
 | 1945 | È segretario del PSIUP | ✅ | [1] [7] |
 | 1946-06-02 | Eletto all'Assemblea costituente | ✅ | [7] |
@@ -40,9 +40,9 @@
 | 1976-07-05 | Gli succede alla presidenza della Camera Pietro Ingrao | ✅ | [9] |
 | 1978-07-08 | Eletto presidente della Repubblica al 16° scrutinio con 832 voti su 995 | ✅ | [10] |
 | 1980-11 | Dopo il terremoto in Irpinia denuncia in televisione i ritardi dei soccorsi | ✅ | [5] [21] |
-| 1983-11-04 | Visita i militari italiani in Libano | ✅ | [22] |
+| 1983-11-04 | Visita i militari italiani in Libano | ✅ | [22] [35] |
 | 1985-06-29 | Si dimette; è senatore a vita | ✅ | [11] |
-| 1990-02-24 | Muore a Roma | ✅ | [11] [5] |
+| 1990-02-24 | Muore a Roma | ✅ | [5] [11] |
 
 ## Processi
 | Procedimento | Esito | Stato | Fonti |
@@ -66,8 +66,9 @@
 | 1983-08-04 | Bettino Craxi (I) | ✅ | [24] |
 
 ## Note
-- Nel 1978 concede la grazia a Mario Toffanin, condannato all'ergastolo per l'eccidio di Porzûs. [25] [26] [27]
-- Da presidente non si trasferisce al Quirinale e vive nell'appartamento di piazza di Trevi. [28] [29] [5]
+- È decorato con la medaglia d'oro al valor militare per la partecipazione alla Resistenza. [5] [7] [19]
+- Nel 1978 concede la grazia a Mario Toffanin, condannato all'ergastolo per l'eccidio di Porzûs. [25] [26] [27] [36]
+- Da presidente non si trasferisce al Quirinale e vive nell'appartamento di piazza di Trevi. [5] [28] [29]
 - Nel 1982, tornando dalla Spagna dopo la vittoria ai Mondiali, gioca a carte in aereo con Enzo Bearzot, Dino Zoff e Franco Causio. [30] [31]
 - Il 6 marzo 1953 interviene in Senato, con parole di elogio, alla commemorazione di Stalin. [32]
 
@@ -104,3 +105,7 @@
 30. ANSA, "Mundial 82, il pilota: sull'aereo con Pertini", 2022-06-27 — https://www.ansa.it/sito/notizie/sport/2022/06/27/mundial-82-pilota-sullaereo-con-pertini-la-partita-piu-bella_018ec169-cc19-4c38-b8d0-c70e057661e9.html
 31. il Giornale, "12-7-'82: la partita di scopone più famosa della storia d'Italia", 2026-07-12 — https://www.ilgiornale.it/news/calcio/12-7-82-partita-scopone-pi-famosa-storia-ditalia-2692419.html
 32. Senato della Repubblica, "Resoconto della seduta del 6 marzo 1953" — https://www.senato.it/service/PDF/PDFServer/BGT/487877.pdf (istituzionale)
+33. Fondazione di studi storici Filippo Turati, "Sandro Pertini. Una storia per immagini", catalogo — https://www.fondazionestudistoriciturati.it/wp-content/uploads/2015/03/Pertini_Oblate_catalogo32p_150dpi.pdf
+34. La Nazione, "Agosto 1944. Quella notte con Pertini", 2022-08-04 — https://www.lanazione.it/firenze/cronaca/agosto-1944-quella-notte-con-pertini-1.7949346
+35. Presidenza della Repubblica, Archivio storico, diario del Presidente Pertini, 1983-11-01/15 — https://archivio.quirinale.it/diari-pdf/1983_11_01-11_15-PE.pdf (istituzionale)
+36. Messaggero Veneto, "Mario Toffanin", 2015-02-06 — https://www.messaggeroveneto.it/cultura-e-spettacoli/mario-toffanin-pddqihfn

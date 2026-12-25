@@ -133,8 +133,10 @@
     "Alessandro Pertini"
    ],
    "periodo": "1896–1990",
+   "foto": "casi-di-studio/persone/pertini-sandro-foto.jpg",
+   "fotoCredito": "Pertini (al centro) con l'editore Giorgio Mondadori, prima del 1986 — Archivi Mondadori, CC BY-SA 4.0, via Wikimedia Commons",
    "pubblicatoIl": "",
-   "verificatoIl": "2026-12-11",
+   "verificatoIl": "2026-12-26",
    "file": [
     {
      "percorso": "casi-di-studio/persone/pertini-sandro.md",
@@ -347,7 +349,18 @@
     "Saragat, Giuseppe",
     "Craxi, Bettino",
     "Andreotti, Giulio",
-    "Spadolini, Giovanni"
+    "Spadolini, Giovanni",
+    "Cossiga, Francesco",
+    "Forlani, Arnaldo",
+    "Fanfani, Amintore",
+    "Ingrao, Pietro",
+    "Amendola, Giorgio",
+    "Bauer, Riccardo",
+    "Toffanin, Mario",
+    "Bearzot, Enzo",
+    "Zoff, Dino",
+    "Causio, Franco",
+    "Stalin, Iosif"
    ],
    "organizzazioni": [
     "PSI",
@@ -360,13 +373,12 @@
    "luoghi": [
     "Stella",
     "Savona",
-    "Nizza",
     "Pisa",
-    "Santo Stefano",
     "Pianosa",
     "Ponza",
     "Ventotene",
     "Roma",
+    "Firenze",
     "Milano"
    ],
    "eventi": [
